@@ -50,7 +50,7 @@ def process_markdown_file(file_path, base_directory):
 def main(markdown_directory, base_directory):
     if not os.path.isdir(markdown_directory):
         print(f"Error: {markdown_directory} is not a valid directory.")
-        return
+        sys.exit(1)
 
     for filename in os.listdir(markdown_directory):
         if filename.endswith('.md'):
@@ -59,10 +59,11 @@ def main(markdown_directory, base_directory):
                 process_markdown_file(file_path, base_directory)
             except Exception as e:
                 print(f"Error processing file {file_path}: {e}")
-                return
+                sys.exit(1)
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:
         print("Usage: python script.py <markdown_directory> <base_directory>")
+        sys.exit(1)
     else:
         main(sys.argv[1], sys.argv[2])
