@@ -47,22 +47,22 @@ def process_markdown_file(file_path, base_directory):
     with open(file_path, 'w') as file:
         file.write(''.join(new_content))
 
-def main(directory_path):
-    if not os.path.isdir(directory_path):
-        print(f"Error: {directory_path} is not a valid directory.")
+def main(markdown_directory, base_directory):
+    if not os.path.isdir(markdown_directory):
+        print(f"Error: {markdown_directory} is not a valid directory.")
         return
 
-    for filename in os.listdir(directory_path):
+    for filename in os.listdir(markdown_directory):
         if filename.endswith('.md'):
-            file_path = os.path.join(directory_path, filename)
+            file_path = os.path.join(markdown_directory, filename)
             try:
-                process_markdown_file(file_path, directory_path)
+                process_markdown_file(file_path, base_directory)
             except Exception as e:
                 print(f"Error processing file {file_path}: {e}")
                 return
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        print("Usage: python script.py <directory_path>")
+    if len(sys.argv) != 3:
+        print("Usage: python script.py <markdown_directory> <base_directory>")
     else:
-        main(sys.argv[1])
+        main(sys.argv[1], sys.argv[2])
