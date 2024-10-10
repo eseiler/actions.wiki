@@ -1,28 +1,13 @@
-toc::[]
-
-# GCC 11
+# GCC 14
 <details><summary>Manually Installed Packages</summary>
 
-<!-- CONTENT:START (./gcc-11/manually_installed_packages.version) -->
+<!-- CONTENT:START (./gcc-14/manually_installed_packages.version) -->
 <!-- CONTENT:END -->
 </details>
 
 <details><summary>All Installed Packages</summary>
 
-<!-- CONTENT:START (./gcc-11/installed_packages.version) -->
-<!-- CONTENT:END -->
-</details>
-
-# GCC 12
-<details><summary>Manually Installed Packages</summary>
-
-<!-- CONTENT:START (./gcc-12/manually_installed_packages.version) -->
-<!-- CONTENT:END -->
-</details>
-
-<details><summary>All Installed Packages</summary>
-
-<!-- CONTENT:START (./gcc-12/installed_packages.version) -->
+<!-- CONTENT:START (./gcc-14/installed_packages.version) -->
 <!-- CONTENT:END -->
 </details>
 
@@ -39,15 +24,28 @@ toc::[]
 <!-- CONTENT:END -->
 </details>
 
-# GCC 14
+# GCC 12
 <details><summary>Manually Installed Packages</summary>
 
-<!-- CONTENT:START (./gcc-14/manually_installed_packages.version) -->
+<!-- CONTENT:START (./gcc-12/manually_installed_packages.version) -->
 <!-- CONTENT:END -->
 </details>
 
 <details><summary>All Installed Packages</summary>
 
-<!-- CONTENT:START (./gcc-14/installed_packages.version) -->
+<!-- CONTENT:START (./gcc-12/installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
+
+# GCC 11
+<details><summary>Manually Installed Packages</summary>
+
+<!-- CONTENT:START (./gcc-11/manually_installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
+
+<details><summary>All Installed Packages</summary>
+
+<!-- CONTENT:START (./gcc-11/installed_packages.version) -->
 <!-- CONTENT:END -->
 </details>

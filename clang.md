@@ -1,15 +1,13 @@
-toc::[]
-
-# Clang 16
+# Clang 18
 <details><summary>Manually Installed Packages</summary>
 
-<!-- CONTENT:START (./clang-16/manually_installed_packages.version) -->
+<!-- CONTENT:START (./clang-18/manually_installed_packages.version) -->
 <!-- CONTENT:END -->
 </details>
 
 <details><summary>All Installed Packages</summary>
 
-<!-- CONTENT:START (./clang-16/installed_packages.version) -->
+<!-- CONTENT:START (./clang-18/installed_packages.version) -->
 <!-- CONTENT:END -->
 </details>
 
@@ -26,15 +24,15 @@ toc::[]
 <!-- CONTENT:END -->
 </details>
 
-# Clang 18
+# Clang 16
 <details><summary>Manually Installed Packages</summary>
 
-<!-- CONTENT:START (./clang-18/manually_installed_packages.version) -->
+<!-- CONTENT:START (./clang-16/manually_installed_packages.version) -->
 <!-- CONTENT:END -->
 </details>
 
 <details><summary>All Installed Packages</summary>
 
-<!-- CONTENT:START (./clang-18/installed_packages.version) -->
+<!-- CONTENT:START (./clang-16/installed_packages.version) -->
 <!-- CONTENT:END -->
 </details>

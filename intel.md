@@ -1,5 +1,3 @@
-toc::[]
-
 # Intel
 <details><summary>Manually Installed Packages</summary>
 
