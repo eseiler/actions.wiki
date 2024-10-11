@@ -1,3 +1,5 @@
+`*` denotes packages that are available in the image, but have not been installed by a package manager (for example, Intel's SDE).
+
 # Clang 18
 <details><summary>Manually Installed Packages</summary>
 
