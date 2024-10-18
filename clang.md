@@ -861,3 +861,16 @@ zlib1g | 1:1.3.dfsg+really1.3.1-1
 zlib1g-dev | 1:1.3.dfsg+really1.3.1-1
 <!-- CONTENT:END -->
 </details>
+
+# Clang 15
+<details><summary>Manually Installed Packages</summary>
+
+<!-- CONTENT:START (./clang-15/manually_installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
+
+<details><summary>All Installed Packages</summary>
+
+<!-- CONTENT:START (./clang-15/installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
