@@ -176,7 +176,7 @@ libsframe1 | 2.43.1-5
 libsmartcols1 | 2.40.2-9
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.1-1
-libssh2-1t64 | 1.11.0-7
+libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.3.2-1
 libstdc++-14-dev | 14.2.0-6
 libstdc++6 | 14.2.0-6
@@ -424,7 +424,7 @@ libsframe1 | 2.43.1-5
 libsmartcols1 | 2.40.2-9
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.1-1
-libssh2-1t64 | 1.11.0-7
+libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.3.2-1
 libstdc++-13-dev | 13.3.0-8
 libstdc++6 | 14.2.0-6
@@ -668,7 +668,7 @@ libsframe1 | 2.43.1-5
 libsmartcols1 | 2.40.2-9
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.1-1
-libssh2-1t64 | 1.11.0-7
+libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.3.2-1
 libstdc++-12-dev | 12.4.0-2
 libstdc++6 | 14.2.0-6
@@ -912,7 +912,7 @@ libsframe1 | 2.43.1-5
 libsmartcols1 | 2.40.2-9
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.1-1
-libssh2-1t64 | 1.11.0-7
+libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.3.2-1
 libstdc++-11-dev | 11.5.0-1
 libstdc++6 | 14.2.0-6
