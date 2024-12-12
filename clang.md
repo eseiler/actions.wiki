@@ -44,9 +44,9 @@ apt | 2.9.16
 base-files | 13.6
 base-passwd | 3.6.5
 bash | 5.2.32-1+b2
-binutils | 2.43.50.20241204-2
-binutils-common | 2.43.50.20241204-2
-binutils-x86-64-linux-gnu | 2.43.50.20241204-2
+binutils | 2.43.50.20241210-1
+binutils-common | 2.43.50.20241210-1
+binutils-x86-64-linux-gnu | 2.43.50.20241210-1
 bsdutils | 1:2.40.2-11
 ca-certificates | 20240203
 ccache | 4.10.2-1+b1
@@ -91,7 +91,7 @@ libatomic1 | 14.2.0-8
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2
-libbinutils | 2.43.50.20241204-2
+libbinutils | 2.43.50.20241210-1
 libblkid1 | 2.40.2-11
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -116,8 +116,8 @@ libclang1-19 | 1:19.1.5-1
 libcom-err2 | 1.47.2~rc1-1
 libcrypt-dev | 1:4.4.36-5
 libcrypt1 | 1:4.4.36-5
-libctf-nobfd0 | 2.43.50.20241204-2
-libctf0 | 2.43.50.20241204-2
+libctf-nobfd0 | 2.43.50.20241210-1
+libctf0 | 2.43.50.20241210-1
 libcurl3t64-gnutls | 8.11.0-1
 libcurl4t64 | 8.11.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -139,7 +139,7 @@ libgmp10 | 2:6.3.0+dfsg-2+b2
 libgnutls30t64 | 3.8.8-2
 libgomp1 | 14.2.0-8
 libgpg-error0 | 1.51-2
-libgprofng0 | 2.43.50.20241204-2
+libgprofng0 | 2.43.50.20241210-1
 libgssapi-krb5-2 | 1.21.3-3
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -169,7 +169,7 @@ libnghttp2-14 | 1.64.0-1
 libnghttp3-9 | 1.6.0-2
 libngtcp2-16 | 1.9.1-1
 libngtcp2-crypto-gnutls8 | 1.9.1-1
-libnpth0t64 | 1.6-3.1+b1
+libnpth0t64 | 1.8-1
 libnsl2 | 1.3.0-3+b3
 libobjc-14-dev | 14.2.0-8
 libobjc4 | 14.2.0-8
@@ -200,7 +200,7 @@ libselinux1 | 3.7-3+b1
 libsemanage-common | 3.7-2
 libsemanage2 | 3.7-2+b1
 libsepol2 | 3.7-1
-libsframe1 | 2.43.50.20241204-2
+libsframe1 | 2.43.50.20241210-1
 libsmartcols1 | 2.40.2-11
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2~rc1-1
@@ -333,9 +333,9 @@ apt | 2.9.16
 base-files | 13.6
 base-passwd | 3.6.5
 bash | 5.2.32-1+b2
-binutils | 2.43.50.20241204-2
-binutils-common | 2.43.50.20241204-2
-binutils-x86-64-linux-gnu | 2.43.50.20241204-2
+binutils | 2.43.50.20241210-1
+binutils-common | 2.43.50.20241210-1
+binutils-x86-64-linux-gnu | 2.43.50.20241210-1
 bsdutils | 1:2.40.2-11
 ca-certificates | 20240203
 ccache | 4.10.2-1+b1
@@ -380,7 +380,7 @@ libatomic1 | 14.2.0-8
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2
-libbinutils | 2.43.50.20241204-2
+libbinutils | 2.43.50.20241210-1
 libblkid1 | 2.40.2-11
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -405,8 +405,8 @@ libclang1-18 | 1:18.1.8-12
 libcom-err2 | 1.47.2~rc1-1
 libcrypt-dev | 1:4.4.36-5
 libcrypt1 | 1:4.4.36-5
-libctf-nobfd0 | 2.43.50.20241204-2
-libctf0 | 2.43.50.20241204-2
+libctf-nobfd0 | 2.43.50.20241210-1
+libctf0 | 2.43.50.20241210-1
 libcurl3t64-gnutls | 8.11.0-1
 libcurl4t64 | 8.11.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -428,7 +428,7 @@ libgmp10 | 2:6.3.0+dfsg-2+b2
 libgnutls30t64 | 3.8.8-2
 libgomp1 | 14.2.0-8
 libgpg-error0 | 1.51-2
-libgprofng0 | 2.43.50.20241204-2
+libgprofng0 | 2.43.50.20241210-1
 libgssapi-krb5-2 | 1.21.3-3
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -458,7 +458,7 @@ libnghttp2-14 | 1.64.0-1
 libnghttp3-9 | 1.6.0-2
 libngtcp2-16 | 1.9.1-1
 libngtcp2-crypto-gnutls8 | 1.9.1-1
-libnpth0t64 | 1.6-3.1+b1
+libnpth0t64 | 1.8-1
 libnsl2 | 1.3.0-3+b3
 libobjc-14-dev | 14.2.0-8
 libobjc4 | 14.2.0-8
@@ -489,7 +489,7 @@ libselinux1 | 3.7-3+b1
 libsemanage-common | 3.7-2
 libsemanage2 | 3.7-2+b1
 libsepol2 | 3.7-1
-libsframe1 | 2.43.50.20241204-2
+libsframe1 | 2.43.50.20241210-1
 libsmartcols1 | 2.40.2-11
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2~rc1-1
@@ -621,9 +621,9 @@ apt | 2.9.16
 base-files | 13.6
 base-passwd | 3.6.5
 bash | 5.2.32-1+b2
-binutils | 2.43.50.20241204-2
-binutils-common | 2.43.50.20241204-2
-binutils-x86-64-linux-gnu | 2.43.50.20241204-2
+binutils | 2.43.50.20241210-1
+binutils-common | 2.43.50.20241210-1
+binutils-x86-64-linux-gnu | 2.43.50.20241210-1
 bsdutils | 1:2.40.2-11
 ca-certificates | 20240203
 ccache | 4.10.2-1+b1
@@ -666,7 +666,7 @@ libatomic1 | 14.2.0-8
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2
-libbinutils | 2.43.50.20241204-2
+libbinutils | 2.43.50.20241210-1
 libblkid1 | 2.40.2-11
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -690,8 +690,8 @@ libclang1-17t64 | 1:17.0.6-18
 libcom-err2 | 1.47.2~rc1-1
 libcrypt-dev | 1:4.4.36-5
 libcrypt1 | 1:4.4.36-5
-libctf-nobfd0 | 2.43.50.20241204-2
-libctf0 | 2.43.50.20241204-2
+libctf-nobfd0 | 2.43.50.20241210-1
+libctf0 | 2.43.50.20241210-1
 libcurl3t64-gnutls | 8.11.0-1
 libcurl4t64 | 8.11.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -713,7 +713,7 @@ libgmp10 | 2:6.3.0+dfsg-2+b2
 libgnutls30t64 | 3.8.8-2
 libgomp1 | 14.2.0-8
 libgpg-error0 | 1.51-2
-libgprofng0 | 2.43.50.20241204-2
+libgprofng0 | 2.43.50.20241210-1
 libgssapi-krb5-2 | 1.21.3-3
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -743,7 +743,7 @@ libnghttp2-14 | 1.64.0-1
 libnghttp3-9 | 1.6.0-2
 libngtcp2-16 | 1.9.1-1
 libngtcp2-crypto-gnutls8 | 1.9.1-1
-libnpth0t64 | 1.6-3.1+b1
+libnpth0t64 | 1.8-1
 libnsl2 | 1.3.0-3+b3
 libobjc-14-dev | 14.2.0-8
 libobjc4 | 14.2.0-8
@@ -774,7 +774,7 @@ libselinux1 | 3.7-3+b1
 libsemanage-common | 3.7-2
 libsemanage2 | 3.7-2+b1
 libsepol2 | 3.7-1
-libsframe1 | 2.43.50.20241204-2
+libsframe1 | 2.43.50.20241210-1
 libsmartcols1 | 2.40.2-11
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2~rc1-1
@@ -906,9 +906,9 @@ apt | 2.9.16
 base-files | 13.6
 base-passwd | 3.6.5
 bash | 5.2.32-1+b2
-binutils | 2.43.50.20241204-2
-binutils-common | 2.43.50.20241204-2
-binutils-x86-64-linux-gnu | 2.43.50.20241204-2
+binutils | 2.43.50.20241210-1
+binutils-common | 2.43.50.20241210-1
+binutils-x86-64-linux-gnu | 2.43.50.20241210-1
 bsdutils | 1:2.40.2-11
 ca-certificates | 20240203
 ccache | 4.10.2-1+b1
@@ -954,7 +954,7 @@ libatomic1 | 14.2.0-8
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2
-libbinutils | 2.43.50.20241204-2
+libbinutils | 2.43.50.20241210-1
 libblkid1 | 2.40.2-11
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -979,8 +979,8 @@ libclang1-16 | 1:16.0.6~++20231112112722+7cbf1a259152-1~exp1~20231112112735.116
 libcom-err2 | 1.47.2~rc1-1
 libcrypt-dev | 1:4.4.36-5
 libcrypt1 | 1:4.4.36-5
-libctf-nobfd0 | 2.43.50.20241204-2
-libctf0 | 2.43.50.20241204-2
+libctf-nobfd0 | 2.43.50.20241210-1
+libctf0 | 2.43.50.20241210-1
 libcurl3t64-gnutls | 8.11.0-1
 libcurl4t64 | 8.11.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -1002,7 +1002,7 @@ libgmp10 | 2:6.3.0+dfsg-2+b2
 libgnutls30t64 | 3.8.8-2
 libgomp1 | 14.2.0-8
 libgpg-error0 | 1.51-2
-libgprofng0 | 2.43.50.20241204-2
+libgprofng0 | 2.43.50.20241210-1
 libgssapi-krb5-2 | 1.21.3-3
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -1032,7 +1032,7 @@ libnghttp2-14 | 1.64.0-1
 libnghttp3-9 | 1.6.0-2
 libngtcp2-16 | 1.9.1-1
 libngtcp2-crypto-gnutls8 | 1.9.1-1
-libnpth0t64 | 1.6-3.1+b1
+libnpth0t64 | 1.8-1
 libnsl2 | 1.3.0-3+b3
 libobjc-13-dev | 13.3.0-8
 libobjc4 | 14.2.0-8
@@ -1063,7 +1063,7 @@ libselinux1 | 3.7-3+b1
 libsemanage-common | 3.7-2
 libsemanage2 | 3.7-2+b1
 libsepol2 | 3.7-1
-libsframe1 | 2.43.50.20241204-2
+libsframe1 | 2.43.50.20241210-1
 libsmartcols1 | 2.40.2-11
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2~rc1-1
@@ -1195,9 +1195,9 @@ apt | 2.9.16
 base-files | 13.6
 base-passwd | 3.6.5
 bash | 5.2.32-1+b2
-binutils | 2.43.50.20241204-2
-binutils-common | 2.43.50.20241204-2
-binutils-x86-64-linux-gnu | 2.43.50.20241204-2
+binutils | 2.43.50.20241210-1
+binutils-common | 2.43.50.20241210-1
+binutils-x86-64-linux-gnu | 2.43.50.20241210-1
 bsdutils | 1:2.40.2-11
 ca-certificates | 20240203
 ccache | 4.10.2-1+b1
@@ -1243,7 +1243,7 @@ libatomic1 | 14.2.0-8
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2
-libbinutils | 2.43.50.20241204-2
+libbinutils | 2.43.50.20241210-1
 libblkid1 | 2.40.2-11
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -1268,8 +1268,8 @@ libclang1-15 | 1:15.0.7~++20231019083342+8dfdcc7b7bf6-1~exp1~20231019203418.130
 libcom-err2 | 1.47.2~rc1-1
 libcrypt-dev | 1:4.4.36-5
 libcrypt1 | 1:4.4.36-5
-libctf-nobfd0 | 2.43.50.20241204-2
-libctf0 | 2.43.50.20241204-2
+libctf-nobfd0 | 2.43.50.20241210-1
+libctf0 | 2.43.50.20241210-1
 libcurl3t64-gnutls | 8.11.0-1
 libcurl4t64 | 8.11.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -1292,7 +1292,7 @@ libgmp10 | 2:6.3.0+dfsg-2+b2
 libgnutls30t64 | 3.8.8-2
 libgomp1 | 14.2.0-8
 libgpg-error0 | 1.51-2
-libgprofng0 | 2.43.50.20241204-2
+libgprofng0 | 2.43.50.20241210-1
 libgssapi-krb5-2 | 1.21.3-3
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -1322,7 +1322,7 @@ libnghttp2-14 | 1.64.0-1
 libnghttp3-9 | 1.6.0-2
 libngtcp2-16 | 1.9.1-1
 libngtcp2-crypto-gnutls8 | 1.9.1-1
-libnpth0t64 | 1.6-3.1+b1
+libnpth0t64 | 1.8-1
 libnsl2 | 1.3.0-3+b3
 libobjc-13-dev | 13.3.0-8
 libobjc4 | 14.2.0-8
@@ -1352,7 +1352,7 @@ libselinux1 | 3.7-3+b1
 libsemanage-common | 3.7-2
 libsemanage2 | 3.7-2+b1
 libsepol2 | 3.7-1
-libsframe1 | 2.43.50.20241204-2
+libsframe1 | 2.43.50.20241210-1
 libsmartcols1 | 2.40.2-11
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2~rc1-1
