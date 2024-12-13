@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20240203
 ccache | 4.10.2-1+b1
 cmake | 3.31.2-1
-curl | 8.11.0-1
+curl | 8.11.1-1
 g++-14 | 14.2.0-8
 gcovr | 7.2+really-1.1
 gh | 2.46.0-1
@@ -46,7 +46,7 @@ cmake-data | 3.31.2-1
 coreutils | 9.5-1+b1
 cpp-14 | 14.2.0-8
 cpp-14-x86-64-linux-gnu | 14.2.0-8
-curl | 8.11.0-1
+curl | 8.11.1-1
 dash | 0.5.12-9
 debconf | 1.5.87
 debian-archive-keyring | 2023.4
@@ -100,8 +100,8 @@ libcrypt-dev | 1:4.4.36-5
 libcrypt1 | 1:4.4.36-5
 libctf-nobfd0 | 2.43.50.20241210-1
 libctf0 | 2.43.50.20241210-1
-libcurl3t64-gnutls | 8.11.0-1
-libcurl4t64 | 8.11.0-1
+libcurl3t64-gnutls | 8.11.1-1
+libcurl4t64 | 8.11.1-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.274
 liberror-perl | 0.17029-2
@@ -159,8 +159,8 @@ libperl5.40 | 5.40.0-8
 libproc2-0 | 2:4.0.4-6
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.12.7-1
-libpython3.12-minimal | 3.12.8-1
-libpython3.12-stdlib | 3.12.8-1
+libpython3.12-minimal | 3.12.8-2
+libpython3.12-stdlib | 3.12.8-2
 libquadmath0 | 14.2.0-8
 libreadline8t64 | 8.2-5
 librhash1 | 1.4.5-1
@@ -230,8 +230,8 @@ python3-pkg-resources | 75.2.0-1
 python3-pygments | 2.18.0+dfsg-1
 python3-typeguard | 4.4.1-1
 python3-typing-extensions | 4.12.2-2
-python3.12 | 3.12.8-1
-python3.12-minimal | 3.12.8-1
+python3.12 | 3.12.8-2
+python3.12-minimal | 3.12.8-2
 readline-common | 8.2-5
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -256,7 +256,7 @@ Package | Version
 ca-certificates | 20240203
 ccache | 4.10.2-1+b1
 cmake | 3.31.2-1
-curl | 8.11.0-1
+curl | 8.11.1-1
 g++-13 | 13.3.0-8
 gcovr | 7.2+really-1.1
 gh | 2.46.0-1
@@ -293,7 +293,7 @@ cmake-data | 3.31.2-1
 coreutils | 9.5-1+b1
 cpp-13 | 13.3.0-8
 cpp-13-x86-64-linux-gnu | 13.3.0-8
-curl | 8.11.0-1
+curl | 8.11.1-1
 dash | 0.5.12-9
 debconf | 1.5.87
 debian-archive-keyring | 2023.4
@@ -348,8 +348,8 @@ libcrypt-dev | 1:4.4.36-5
 libcrypt1 | 1:4.4.36-5
 libctf-nobfd0 | 2.43.50.20241210-1
 libctf0 | 2.43.50.20241210-1
-libcurl3t64-gnutls | 8.11.0-1
-libcurl4t64 | 8.11.0-1
+libcurl3t64-gnutls | 8.11.1-1
+libcurl4t64 | 8.11.1-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.274
 liberror-perl | 0.17029-2
@@ -407,8 +407,8 @@ libperl5.40 | 5.40.0-8
 libproc2-0 | 2:4.0.4-6
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.12.7-1
-libpython3.12-minimal | 3.12.8-1
-libpython3.12-stdlib | 3.12.8-1
+libpython3.12-minimal | 3.12.8-2
+libpython3.12-stdlib | 3.12.8-2
 libquadmath0 | 14.2.0-8
 libreadline8t64 | 8.2-5
 librhash1 | 1.4.5-1
@@ -478,8 +478,8 @@ python3-pkg-resources | 75.2.0-1
 python3-pygments | 2.18.0+dfsg-1
 python3-typeguard | 4.4.1-1
 python3-typing-extensions | 4.12.2-2
-python3.12 | 3.12.8-1
-python3.12-minimal | 3.12.8-1
+python3.12 | 3.12.8-2
+python3.12-minimal | 3.12.8-2
 readline-common | 8.2-5
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -504,7 +504,7 @@ Package | Version
 ca-certificates | 20240203
 ccache | 4.10.2-1+b1
 cmake | 3.31.2-1
-curl | 8.11.0-1
+curl | 8.11.1-1
 g++-12 | 12.4.0-2
 gcovr | 7.2+really-1.1
 gh | 2.46.0-1
@@ -540,7 +540,7 @@ cmake | 3.31.2-1
 cmake-data | 3.31.2-1
 coreutils | 9.5-1+b1
 cpp-12 | 12.4.0-2
-curl | 8.11.0-1
+curl | 8.11.1-1
 dash | 0.5.12-9
 debconf | 1.5.87
 debian-archive-keyring | 2023.4
@@ -593,8 +593,8 @@ libcrypt-dev | 1:4.4.36-5
 libcrypt1 | 1:4.4.36-5
 libctf-nobfd0 | 2.43.50.20241210-1
 libctf0 | 2.43.50.20241210-1
-libcurl3t64-gnutls | 8.11.0-1
-libcurl4t64 | 8.11.0-1
+libcurl3t64-gnutls | 8.11.1-1
+libcurl4t64 | 8.11.1-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.274
 liberror-perl | 0.17029-2
@@ -651,8 +651,8 @@ libperl5.40 | 5.40.0-8
 libproc2-0 | 2:4.0.4-6
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.12.7-1
-libpython3.12-minimal | 3.12.8-1
-libpython3.12-stdlib | 3.12.8-1
+libpython3.12-minimal | 3.12.8-2
+libpython3.12-stdlib | 3.12.8-2
 libquadmath0 | 14.2.0-8
 libreadline8t64 | 8.2-5
 librhash1 | 1.4.5-1
@@ -722,8 +722,8 @@ python3-pkg-resources | 75.2.0-1
 python3-pygments | 2.18.0+dfsg-1
 python3-typeguard | 4.4.1-1
 python3-typing-extensions | 4.12.2-2
-python3.12 | 3.12.8-1
-python3.12-minimal | 3.12.8-1
+python3.12 | 3.12.8-2
+python3.12-minimal | 3.12.8-2
 readline-common | 8.2-5
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -748,7 +748,7 @@ Package | Version
 ca-certificates | 20240203
 ccache | 4.10.2-1+b1
 cmake | 3.31.2-1
-curl | 8.11.0-1
+curl | 8.11.1-1
 g++-11 | 11.5.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-1
@@ -784,7 +784,7 @@ cmake | 3.31.2-1
 cmake-data | 3.31.2-1
 coreutils | 9.5-1+b1
 cpp-11 | 11.5.0-1
-curl | 8.11.0-1
+curl | 8.11.1-1
 dash | 0.5.12-9
 debconf | 1.5.87
 debian-archive-keyring | 2023.4
@@ -837,8 +837,8 @@ libcrypt-dev | 1:4.4.36-5
 libcrypt1 | 1:4.4.36-5
 libctf-nobfd0 | 2.43.50.20241210-1
 libctf0 | 2.43.50.20241210-1
-libcurl3t64-gnutls | 8.11.0-1
-libcurl4t64 | 8.11.0-1
+libcurl3t64-gnutls | 8.11.1-1
+libcurl4t64 | 8.11.1-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.274
 liberror-perl | 0.17029-2
@@ -895,8 +895,8 @@ libperl5.40 | 5.40.0-8
 libproc2-0 | 2:4.0.4-6
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.12.7-1
-libpython3.12-minimal | 3.12.8-1
-libpython3.12-stdlib | 3.12.8-1
+libpython3.12-minimal | 3.12.8-2
+libpython3.12-stdlib | 3.12.8-2
 libquadmath0 | 14.2.0-8
 libreadline8t64 | 8.2-5
 librhash1 | 1.4.5-1
@@ -966,8 +966,8 @@ python3-pkg-resources | 75.2.0-1
 python3-pygments | 2.18.0+dfsg-1
 python3-typeguard | 4.4.1-1
 python3-typing-extensions | 4.12.2-2
-python3.12 | 3.12.8-1
-python3.12-minimal | 3.12.8-1
+python3.12 | 3.12.8-2
+python3.12-minimal | 3.12.8-2
 readline-common | 8.2-5
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
