@@ -123,7 +123,7 @@ libcurl3t64-gnutls | 8.11.1-1+b1
 libcurl4t64 | 8.11.1-1+b1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
-libedit2 | 3.1-20240808-1
+libedit2 | 3.1-20250104-1
 liberror-perl | 0.17029-2
 libexpat1 | 2.6.4-1
 libext2fs2t64 | 1.47.2-1
@@ -227,7 +227,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.9-1
+linux-libc-dev | 6.12.10-1
 lld-19 | 1:19.1.7-1
 llvm-19 | 1:19.1.7-1
 llvm-19-dev | 1:19.1.7-1
@@ -263,7 +263,7 @@ python3-jinja2 | 3.1.3-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
-python3-more-itertools | 10.5.0-1
+python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.6.0-1
 python3-pygments | 2.18.0+dfsg-2
 python3-typeguard | 4.4.1-1
@@ -410,7 +410,7 @@ libcurl3t64-gnutls | 8.11.1-1+b1
 libcurl4t64 | 8.11.1-1+b1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
-libedit2 | 3.1-20240808-1
+libedit2 | 3.1-20250104-1
 liberror-perl | 0.17029-2
 libexpat1 | 2.6.4-1
 libext2fs2t64 | 1.47.2-1
@@ -514,7 +514,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.9-1
+linux-libc-dev | 6.12.10-1
 lld-18 | 1:18.1.8-15
 llvm-18 | 1:18.1.8-15
 llvm-18-dev | 1:18.1.8-15
@@ -550,7 +550,7 @@ python3-jinja2 | 3.1.3-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
-python3-more-itertools | 10.5.0-1
+python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.6.0-1
 python3-pygments | 2.18.0+dfsg-2
 python3-typeguard | 4.4.1-1
@@ -693,7 +693,7 @@ libcurl3t64-gnutls | 8.11.1-1+b1
 libcurl4t64 | 8.11.1-1+b1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
-libedit2 | 3.1-20240808-1
+libedit2 | 3.1-20250104-1
 liberror-perl | 0.17029-2
 libexpat1 | 2.6.4-1
 libext2fs2t64 | 1.47.2-1
@@ -797,7 +797,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.9-1
+linux-libc-dev | 6.12.10-1
 lld-17 | 1:17.0.6-20+b1
 llvm-17 | 1:17.0.6-20+b1
 llvm-17-dev | 1:17.0.6-20+b1
@@ -833,7 +833,7 @@ python3-jinja2 | 3.1.3-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
-python3-more-itertools | 10.5.0-1
+python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.6.0-1
 python3-pygments | 2.18.0+dfsg-2
 python3-typeguard | 4.4.1-1
@@ -980,7 +980,7 @@ libcurl3t64-gnutls | 8.11.1-1+b1
 libcurl4t64 | 8.11.1-1+b1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
-libedit2 | 3.1-20240808-1
+libedit2 | 3.1-20250104-1
 liberror-perl | 0.17029-2
 libexpat1 | 2.6.4-1
 libext2fs2t64 | 1.47.2-1
@@ -1089,7 +1089,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.9-1
+linux-libc-dev | 6.12.10-1
 lld-16 | 1:16.0.6~++20231112112722+7cbf1a259152-1~exp1~20231112112735.116
 llvm-16 | 1:16.0.6~++20231112112722+7cbf1a259152-1~exp1~20231112112735.116
 llvm-16-dev | 1:16.0.6~++20231112112722+7cbf1a259152-1~exp1~20231112112735.116
@@ -1125,7 +1125,7 @@ python3-jinja2 | 3.1.3-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
-python3-more-itertools | 10.5.0-1
+python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.6.0-1
 python3-pygments | 2.18.0+dfsg-2
 python3-typeguard | 4.4.1-1
@@ -1272,7 +1272,7 @@ libcurl3t64-gnutls | 8.11.1-1+b1
 libcurl4t64 | 8.11.1-1+b1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
-libedit2 | 3.1-20240808-1
+libedit2 | 3.1-20250104-1
 libelf1t64 | 0.192-4
 liberror-perl | 0.17029-2
 libexpat1 | 2.6.4-1
@@ -1376,7 +1376,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.9-1
+linux-libc-dev | 6.12.10-1
 lld-15 | 1:15.0.7~++20231019083342+8dfdcc7b7bf6-1~exp1~20231019203418.130
 llvm-15 | 1:15.0.7~++20231019083342+8dfdcc7b7bf6-1~exp1~20231019203418.130
 llvm-15-dev | 1:15.0.7~++20231019083342+8dfdcc7b7bf6-1~exp1~20231019203418.130
@@ -1412,7 +1412,7 @@ python3-jinja2 | 3.1.3-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
-python3-more-itertools | 10.5.0-1
+python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.6.0-1
 python3-pygments | 2.18.0+dfsg-2
 python3-typeguard | 4.4.1-1

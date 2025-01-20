@@ -221,7 +221,7 @@ libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.9-1
+linux-libc-dev | 6.12.10-1
 login | 1:4.16.0-2+really2.40.3-1
 login.defs | 1:4.16.0-7
 logsave | 1.47.2-1
@@ -251,7 +251,7 @@ python3-jinja2 | 3.1.3-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
-python3-more-itertools | 10.5.0-1
+python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.6.0-1
 python3-pygments | 2.18.0+dfsg-2
 python3-typeguard | 4.4.1-1
