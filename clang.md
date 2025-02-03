@@ -18,6 +18,7 @@ gh | 2.46.0-3
 git | 1:2.47.2-0.1
 gpg | 2.2.46-1+b1
 gpg-agent | 2.2.46-1+b1
+include-what-you-use* | 0.23
 intel-sde* | 9.44.0
 libbz2-dev | 1.0.8-6
 libc++-19-dev | 1:19.1.7-1+b1
@@ -79,6 +80,7 @@ grep | 3.11-4
 gzip | 1.12-1.2
 hostname | 3.25
 icu-devtools | 72.1-6
+include-what-you-use* | 0.23
 init-system-helpers | 1.68
 intel-sde* | 9.44.0
 lib32gcc-s1 | 14.2.0-16
@@ -227,7 +229,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.11-1
+linux-libc-dev | 6.12.12-1
 lld-19 | 1:19.1.7-1+b1
 llvm-19 | 1:19.1.7-1+b1
 llvm-19-dev | 1:19.1.7-1+b1
@@ -259,7 +261,7 @@ python3-colorlog | 6.9.0-1
 python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
-python3-jinja2 | 3.1.5-1
+python3-jinja2 | 3.1.5-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
@@ -305,6 +307,7 @@ gh | 2.46.0-3
 git | 1:2.47.2-0.1
 gpg | 2.2.46-1+b1
 gpg-agent | 2.2.46-1+b1
+include-what-you-use* | 0.22
 intel-sde* | 9.44.0
 libbz2-dev | 1.0.8-6
 libc++-18-dev | 1:18.1.8-16
@@ -366,6 +369,7 @@ grep | 3.11-4
 gzip | 1.12-1.2
 hostname | 3.25
 icu-devtools | 72.1-6
+include-what-you-use* | 0.22
 init-system-helpers | 1.68
 intel-sde* | 9.44.0
 lib32gcc-s1 | 14.2.0-16
@@ -514,7 +518,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.11-1
+linux-libc-dev | 6.12.12-1
 lld-18 | 1:18.1.8-16
 llvm-18 | 1:18.1.8-16
 llvm-18-dev | 1:18.1.8-16
@@ -546,7 +550,7 @@ python3-colorlog | 6.9.0-1
 python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
-python3-jinja2 | 3.1.5-1
+python3-jinja2 | 3.1.5-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
@@ -591,6 +595,7 @@ gh | 2.46.0-3
 git | 1:2.47.2-0.1
 gpg | 2.2.46-1+b1
 gpg-agent | 2.2.46-1+b1
+include-what-you-use* | 0.21
 intel-sde* | 9.44.0
 libbz2-dev | 1.0.8-6
 libc++-17-dev | 1:17.0.6-20+b2
@@ -652,6 +657,7 @@ grep | 3.11-4
 gzip | 1.12-1.2
 hostname | 3.25
 icu-devtools | 72.1-6
+include-what-you-use* | 0.21
 init-system-helpers | 1.68
 intel-sde* | 9.44.0
 libacl1 | 2.3.2-2+b1
@@ -797,7 +803,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.11-1
+linux-libc-dev | 6.12.12-1
 lld-17 | 1:17.0.6-20+b2
 llvm-17 | 1:17.0.6-20+b2
 llvm-17-dev | 1:17.0.6-20+b2
@@ -829,7 +835,7 @@ python3-colorlog | 6.9.0-1
 python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
-python3-jinja2 | 3.1.5-1
+python3-jinja2 | 3.1.5-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
@@ -874,6 +880,7 @@ gh | 2.46.0-3
 git | 1:2.47.2-0.1
 gpg | 2.2.46-1+b1
 gpg-agent | 2.2.46-1+b1
+include-what-you-use* | 0.20
 intel-sde* | 9.44.0
 libbz2-dev | 1.0.8-6
 libc++-16-dev | 1:16.0.6~++20231112112722+7cbf1a259152-1~exp1~20231112112735.116
@@ -936,6 +943,7 @@ grep | 3.11-4
 gzip | 1.12-1.2
 hostname | 3.25
 icu-devtools | 72.1-6
+include-what-you-use* | 0.20
 init-system-helpers | 1.68
 intel-sde* | 9.44.0
 lib32gcc-s1 | 14.2.0-16
@@ -1089,7 +1097,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.11-1
+linux-libc-dev | 6.12.12-1
 lld-16 | 1:16.0.6~++20231112112722+7cbf1a259152-1~exp1~20231112112735.116
 llvm-16 | 1:16.0.6~++20231112112722+7cbf1a259152-1~exp1~20231112112735.116
 llvm-16-dev | 1:16.0.6~++20231112112722+7cbf1a259152-1~exp1~20231112112735.116
@@ -1121,7 +1129,7 @@ python3-colorlog | 6.9.0-1
 python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
-python3-jinja2 | 3.1.5-1
+python3-jinja2 | 3.1.5-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
@@ -1166,6 +1174,7 @@ gh | 2.46.0-3
 git | 1:2.47.2-0.1
 gpg | 2.2.46-1+b1
 gpg-agent | 2.2.46-1+b1
+include-what-you-use* | 0.19
 intel-sde* | 9.44.0
 libbz2-dev | 1.0.8-6
 libc++-15-dev | 1:15.0.7~++20231019083342+8dfdcc7b7bf6-1~exp1~20231019203418.130
@@ -1228,6 +1237,7 @@ grep | 3.11-4
 gzip | 1.12-1.2
 hostname | 3.25
 icu-devtools | 72.1-6
+include-what-you-use* | 0.19
 init-system-helpers | 1.68
 intel-sde* | 9.44.0
 lib32gcc-s1 | 14.2.0-16
@@ -1376,7 +1386,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.11-1
+linux-libc-dev | 6.12.12-1
 lld-15 | 1:15.0.7~++20231019083342+8dfdcc7b7bf6-1~exp1~20231019203418.130
 llvm-15 | 1:15.0.7~++20231019083342+8dfdcc7b7bf6-1~exp1~20231019203418.130
 llvm-15-dev | 1:15.0.7~++20231019083342+8dfdcc7b7bf6-1~exp1~20231019203418.130
@@ -1408,7 +1418,7 @@ python3-colorlog | 6.9.0-1
 python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
-python3-jinja2 | 3.1.5-1
+python3-jinja2 | 3.1.5-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2

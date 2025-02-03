@@ -191,7 +191,7 @@ libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.11-1
+linux-libc-dev | 6.12.12-1
 login | 1:4.16.0-2+really2.40.3-1
 login.defs | 1:4.16.0-7
 logsave | 1.47.2-1
@@ -217,7 +217,7 @@ python3-colorlog | 6.9.0-1
 python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
-python3-jinja2 | 3.1.5-1
+python3-jinja2 | 3.1.5-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
@@ -435,7 +435,7 @@ libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.11-1
+linux-libc-dev | 6.12.12-1
 login | 1:4.16.0-2+really2.40.3-1
 login.defs | 1:4.16.0-7
 logsave | 1.47.2-1
@@ -461,7 +461,7 @@ python3-colorlog | 6.9.0-1
 python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
-python3-jinja2 | 3.1.5-1
+python3-jinja2 | 3.1.5-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
@@ -675,7 +675,7 @@ libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.11-1
+linux-libc-dev | 6.12.12-1
 login | 1:4.16.0-2+really2.40.3-1
 login.defs | 1:4.16.0-7
 logsave | 1.47.2-1
@@ -701,7 +701,7 @@ python3-colorlog | 6.9.0-1
 python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
-python3-jinja2 | 3.1.5-1
+python3-jinja2 | 3.1.5-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
@@ -915,7 +915,7 @@ libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.11-1
+linux-libc-dev | 6.12.12-1
 login | 1:4.16.0-2+really2.40.3-1
 login.defs | 1:4.16.0-7
 logsave | 1.47.2-1
@@ -941,7 +941,7 @@ python3-colorlog | 6.9.0-1
 python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
-python3-jinja2 | 3.1.5-1
+python3-jinja2 | 3.1.5-2
 python3-lxml | 5.3.0-1+b1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
