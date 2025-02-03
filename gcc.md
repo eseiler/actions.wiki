@@ -35,9 +35,9 @@ apt | 2.9.21
 base-files | 13.6
 base-passwd | 3.6.6
 bash | 5.2.37-1
-binutils | 2.43.90.20250202-1
-binutils-common | 2.43.90.20250202-1
-binutils-x86-64-linux-gnu | 2.43.90.20250202-1
+binutils | 2.44-1
+binutils-common | 2.44-1
+binutils-x86-64-linux-gnu | 2.44-1
 bsdutils | 1:2.40.3-1
 ca-certificates | 20241223
 ccache | 4.10.2-1+b2
@@ -81,7 +81,7 @@ libatomic1 | 14.2.0-16
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2
-libbinutils | 2.43.90.20250202-1
+libbinutils | 2.44-1
 libblkid1 | 2.40.3-1
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -97,8 +97,8 @@ libcc1-0 | 14.2.0-16
 libcom-err2 | 1.47.2-1
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
-libctf-nobfd0 | 2.43.90.20250202-1
-libctf0 | 2.43.90.20250202-1
+libctf-nobfd0 | 2.44-1
+libctf0 | 2.44-1
 libcurl3t64-gnutls | 8.11.1-1+b1
 libcurl4t64 | 8.11.1-1+b1
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -117,7 +117,7 @@ libgmp10 | 2:6.3.0+dfsg-3
 libgnutls30t64 | 3.8.8-2
 libgomp1 | 14.2.0-16
 libgpg-error0 | 1.51-3
-libgprofng0 | 2.43.90.20250202-1
+libgprofng0 | 2.44-1
 libgssapi-krb5-2 | 1.21.3-4
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -170,7 +170,7 @@ libselinux1 | 3.7-3+b1
 libsemanage-common | 3.7-2
 libsemanage2 | 3.7-2+b1
 libsepol2 | 3.7-1
-libsframe1 | 2.43.90.20250202-1
+libsframe1 | 2.44-1
 libsmartcols1 | 2.40.3-1
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2-1
@@ -186,7 +186,7 @@ libubsan1 | 14.2.0-16
 libudev1 | 257.2-1
 libunistring5 | 1.3-1
 libuuid1 | 2.40.3-1
-libuv1t64 | 1.48.0-7
+libuv1t64 | 1.50.0-1
 libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
@@ -278,9 +278,9 @@ apt | 2.9.21
 base-files | 13.6
 base-passwd | 3.6.6
 bash | 5.2.37-1
-binutils | 2.43.90.20250202-1
-binutils-common | 2.43.90.20250202-1
-binutils-x86-64-linux-gnu | 2.43.90.20250202-1
+binutils | 2.44-1
+binutils-common | 2.44-1
+binutils-x86-64-linux-gnu | 2.44-1
 bsdutils | 1:2.40.3-1
 ca-certificates | 20241223
 ccache | 4.10.2-1+b2
@@ -325,7 +325,7 @@ libatomic1 | 14.2.0-16
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2
-libbinutils | 2.43.90.20250202-1
+libbinutils | 2.44-1
 libblkid1 | 2.40.3-1
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -341,8 +341,8 @@ libcc1-0 | 14.2.0-16
 libcom-err2 | 1.47.2-1
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
-libctf-nobfd0 | 2.43.90.20250202-1
-libctf0 | 2.43.90.20250202-1
+libctf-nobfd0 | 2.44-1
+libctf0 | 2.44-1
 libcurl3t64-gnutls | 8.11.1-1+b1
 libcurl4t64 | 8.11.1-1+b1
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -361,7 +361,7 @@ libgmp10 | 2:6.3.0+dfsg-3
 libgnutls30t64 | 3.8.8-2
 libgomp1 | 14.2.0-16
 libgpg-error0 | 1.51-3
-libgprofng0 | 2.43.90.20250202-1
+libgprofng0 | 2.44-1
 libgssapi-krb5-2 | 1.21.3-4
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -414,7 +414,7 @@ libselinux1 | 3.7-3+b1
 libsemanage-common | 3.7-2
 libsemanage2 | 3.7-2+b1
 libsepol2 | 3.7-1
-libsframe1 | 2.43.90.20250202-1
+libsframe1 | 2.44-1
 libsmartcols1 | 2.40.3-1
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2-1
@@ -430,7 +430,7 @@ libubsan1 | 14.2.0-16
 libudev1 | 257.2-1
 libunistring5 | 1.3-1
 libuuid1 | 2.40.3-1
-libuv1t64 | 1.48.0-7
+libuv1t64 | 1.50.0-1
 libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
@@ -522,9 +522,9 @@ apt | 2.9.21
 base-files | 13.6
 base-passwd | 3.6.6
 bash | 5.2.37-1
-binutils | 2.43.90.20250202-1
-binutils-common | 2.43.90.20250202-1
-binutils-x86-64-linux-gnu | 2.43.90.20250202-1
+binutils | 2.44-1
+binutils-common | 2.44-1
+binutils-x86-64-linux-gnu | 2.44-1
 bsdutils | 1:2.40.3-1
 ca-certificates | 20241223
 ccache | 4.10.2-1+b2
@@ -566,7 +566,7 @@ libatomic1 | 14.2.0-16
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2
-libbinutils | 2.43.90.20250202-1
+libbinutils | 2.44-1
 libblkid1 | 2.40.3-1
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -582,8 +582,8 @@ libcc1-0 | 14.2.0-16
 libcom-err2 | 1.47.2-1
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
-libctf-nobfd0 | 2.43.90.20250202-1
-libctf0 | 2.43.90.20250202-1
+libctf-nobfd0 | 2.44-1
+libctf0 | 2.44-1
 libcurl3t64-gnutls | 8.11.1-1+b1
 libcurl4t64 | 8.11.1-1+b1
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -602,7 +602,7 @@ libgmp10 | 2:6.3.0+dfsg-3
 libgnutls30t64 | 3.8.8-2
 libgomp1 | 14.2.0-16
 libgpg-error0 | 1.51-3
-libgprofng0 | 2.43.90.20250202-1
+libgprofng0 | 2.44-1
 libgssapi-krb5-2 | 1.21.3-4
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -654,7 +654,7 @@ libselinux1 | 3.7-3+b1
 libsemanage-common | 3.7-2
 libsemanage2 | 3.7-2+b1
 libsepol2 | 3.7-1
-libsframe1 | 2.43.90.20250202-1
+libsframe1 | 2.44-1
 libsmartcols1 | 2.40.3-1
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2-1
@@ -670,7 +670,7 @@ libubsan1 | 14.2.0-16
 libudev1 | 257.2-1
 libunistring5 | 1.3-1
 libuuid1 | 2.40.3-1
-libuv1t64 | 1.48.0-7
+libuv1t64 | 1.50.0-1
 libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
@@ -762,9 +762,9 @@ apt | 2.9.21
 base-files | 13.6
 base-passwd | 3.6.6
 bash | 5.2.37-1
-binutils | 2.43.90.20250202-1
-binutils-common | 2.43.90.20250202-1
-binutils-x86-64-linux-gnu | 2.43.90.20250202-1
+binutils | 2.44-1
+binutils-common | 2.44-1
+binutils-x86-64-linux-gnu | 2.44-1
 bsdutils | 1:2.40.3-1
 ca-certificates | 20241223
 ccache | 4.10.2-1+b2
@@ -806,7 +806,7 @@ libatomic1 | 14.2.0-16
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2
-libbinutils | 2.43.90.20250202-1
+libbinutils | 2.44-1
 libblkid1 | 2.40.3-1
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -822,8 +822,8 @@ libcc1-0 | 14.2.0-16
 libcom-err2 | 1.47.2-1
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
-libctf-nobfd0 | 2.43.90.20250202-1
-libctf0 | 2.43.90.20250202-1
+libctf-nobfd0 | 2.44-1
+libctf0 | 2.44-1
 libcurl3t64-gnutls | 8.11.1-1+b1
 libcurl4t64 | 8.11.1-1+b1
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -842,7 +842,7 @@ libgmp10 | 2:6.3.0+dfsg-3
 libgnutls30t64 | 3.8.8-2
 libgomp1 | 14.2.0-16
 libgpg-error0 | 1.51-3
-libgprofng0 | 2.43.90.20250202-1
+libgprofng0 | 2.44-1
 libgssapi-krb5-2 | 1.21.3-4
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -894,7 +894,7 @@ libselinux1 | 3.7-3+b1
 libsemanage-common | 3.7-2
 libsemanage2 | 3.7-2+b1
 libsepol2 | 3.7-1
-libsframe1 | 2.43.90.20250202-1
+libsframe1 | 2.44-1
 libsmartcols1 | 2.40.3-1
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2-1
@@ -910,7 +910,7 @@ libubsan1 | 14.2.0-16
 libudev1 | 257.2-1
 libunistring5 | 1.3-1
 libuuid1 | 2.40.3-1
-libuv1t64 | 1.48.0-7
+libuv1t64 | 1.50.0-1
 libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
