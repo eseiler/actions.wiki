@@ -114,7 +114,7 @@ libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
 libgdbm6t64 | 1.24-2
 libgmp10 | 2:6.3.0+dfsg-3
-libgnutls30t64 | 3.8.8-2
+libgnutls30t64 | 3.8.9-2
 libgomp1 | 14.2.0-16
 libgpg-error0 | 1.51-3
 libgprofng0 | 2.44-1
@@ -358,7 +358,7 @@ libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
 libgdbm6t64 | 1.24-2
 libgmp10 | 2:6.3.0+dfsg-3
-libgnutls30t64 | 3.8.8-2
+libgnutls30t64 | 3.8.9-2
 libgomp1 | 14.2.0-16
 libgpg-error0 | 1.51-3
 libgprofng0 | 2.44-1
@@ -599,7 +599,7 @@ libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
 libgdbm6t64 | 1.24-2
 libgmp10 | 2:6.3.0+dfsg-3
-libgnutls30t64 | 3.8.8-2
+libgnutls30t64 | 3.8.9-2
 libgomp1 | 14.2.0-16
 libgpg-error0 | 1.51-3
 libgprofng0 | 2.44-1
@@ -839,7 +839,7 @@ libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
 libgdbm6t64 | 1.24-2
 libgmp10 | 2:6.3.0+dfsg-3
-libgnutls30t64 | 3.8.8-2
+libgnutls30t64 | 3.8.9-2
 libgomp1 | 14.2.0-16
 libgpg-error0 | 1.51-3
 libgprofng0 | 2.44-1
