@@ -205,7 +205,7 @@ libsmartcols1 | 2.40.4-2
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2-1
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.4.0-2
+libssl3t64 | 3.4.1-1
 libstdc++-14-dev | 14.2.0-16
 libstdc++6 | 14.2.0-16
 libsystemd0 | 257.2-3
@@ -232,8 +232,8 @@ mount | 2.40.4-2
 ncurses-base | 6.5+20250125-2
 ncurses-bin | 6.5+20250125-2
 netbase | 6.4
-openssl | 3.4.0-2
-openssl-provider-legacy | 3.4.0-2
+openssl | 3.4.1-1
+openssl-provider-legacy | 3.4.1-1
 passwd | 1:4.16.0-7
 patch | 2.7.6-7
 perl | 5.40.0-8
