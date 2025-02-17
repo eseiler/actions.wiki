@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20241223
 ccache | 4.10.2-1+b2
 cmake | 3.31.5-2
-curl | 8.12.0+git20250209.89ed161+ds-1
+curl | 8.12.1-2
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.47.2-0.1
@@ -49,7 +49,7 @@ cpp | 4:14.2.0-1
 cpp-14 | 14.2.0-17
 cpp-14-x86-64-linux-gnu | 14.2.0-17
 cpp-x86-64-linux-gnu | 4:14.2.0-1
-curl | 8.12.0+git20250209.89ed161+ds-1
+curl | 8.12.1-2
 dash | 0.5.12-11
 debconf | 1.5.89
 debian-archive-keyring | 2023.4
@@ -117,10 +117,10 @@ libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
 libbz2-1.0 | 1.0.8-6
 libbz2-dev | 1.0.8-6
-libc-bin | 2.40-6
-libc-dev-bin | 2.40-6
-libc6 | 2.40-6
-libc6-dev | 2.40-6
+libc-bin | 2.40-7
+libc-dev-bin | 2.40-7
+libc6 | 2.40-7
+libc6-dev | 2.40-7
 libcap-ng0 | 0.8.5-4
 libcap2 | 1:2.66-5+b1
 libcc1-0 | 14.2.0-17
@@ -129,8 +129,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-1
 libctf0 | 2.44-1
-libcurl3t64-gnutls | 8.12.0+git20250209.89ed161+ds-1
-libcurl4t64 | 8.12.0+git20250209.89ed161+ds-1
+libcurl3t64-gnutls | 8.12.1-2
+libcurl4t64 | 8.12.1-2
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
 liberror-perl | 0.17029-2
@@ -209,7 +209,7 @@ libssl3t64 | 3.4.1-1
 libstdc++-14-dev | 14.2.0-17
 libstdc++6 | 14.2.0-17
 libsystemd0 | 257.2-3
-libtasn1-6 | 4.20.0-1
+libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20250125-2
 libtsan2 | 14.2.0-17
 libubsan1 | 14.2.0-17
