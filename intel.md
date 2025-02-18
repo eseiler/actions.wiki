@@ -23,6 +23,7 @@ make | 4.4.1-1
 patch | 2.7.6-7
 wget | 1.24.5-2+b1
 xz-utils | 5.6.3-1+b1
+yq | 3.4.3-1
 zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 <!-- CONTENT:END -->
 </details>
@@ -102,6 +103,7 @@ intel-oneapi-tbb-devel-2022.0 | 2022.0.0-402
 intel-oneapi-tcm-1.2 | 1.2.0-589
 intel-oneapi-umf-0.9 | 0.9.1-6
 intel-sde* | 9.44.0
+jq | 1.7.1-3+b1
 libacl1 | 2.3.2-2+b1
 libapt-pkg6.0t64 | 2.9.26
 libarchive13t64 | 3.7.4-1.1
@@ -157,6 +159,7 @@ libidn2-0 | 2.3.7-2+b1
 libisl23 | 0.27-1
 libitm1 | 14.2.0-17
 libjansson4 | 2.14-2+b3
+libjq1 | 1.7.1-3+b1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-4
 libkeyutils1 | 1.6.3-4
@@ -177,13 +180,14 @@ libnghttp3-9 | 1.6.0-2
 libngtcp2-16 | 1.9.1-1
 libngtcp2-crypto-gnutls8 | 1.9.1-1
 libnpth0t64 | 1.8-2
+libonig5 | 6.9.9-1+b1
 libp11-kit0 | 0.25.5-3
 libpam-modules | 1.7.0-2
 libpam-modules-bin | 1.7.0-2
 libpam-runtime | 1.7.0-2
 libpam0g | 1.7.0-2
 libpcre2-8-0 | 10.44-5
-libperl5.40 | 5.40.0-8
+libperl5.40 | 5.40.1-2
 libproc2-0 | 2:4.0.4-7
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.1-2
@@ -220,6 +224,7 @@ libuv1t64 | 1.50.0-2
 libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
+libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.6+dfsg-2
 linux-libc-dev | 6.12.13-1
 login | 1:4.16.0-2+really2.40.4-2
@@ -236,12 +241,13 @@ openssl | 3.4.1-1
 openssl-provider-legacy | 3.4.1-1
 passwd | 1:4.16.0-7
 patch | 2.7.6-7
-perl | 5.40.0-8
-perl-base | 5.40.0-8
-perl-modules-5.40 | 5.40.0-8
+perl | 5.40.1-2
+perl-base | 5.40.1-2
+perl-modules-5.40 | 5.40.1-2
 pinentry-curses | 1.3.1-2
 procps | 2:4.0.4-7
 python3 | 3.13.1-2
+python3-argcomplete | 3.5.3-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
 python3-inflect | 7.3.1-2
@@ -254,8 +260,11 @@ python3-minimal | 3.13.1-2
 python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.6.0-1
 python3-pygments | 2.18.0+dfsg-2
+python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.1-1
 python3-typing-extensions | 4.12.2-2
+python3-xmltodict | 0.13.0-1
+python3-yaml | 6.0.2-1+b1
 python3.13 | 3.13.2-1
 python3.13-minimal | 3.13.2-1
 readline-common | 8.2-6
@@ -268,6 +277,7 @@ tzdata | 2025a-1
 util-linux | 2.40.4-2
 wget | 1.24.5-2+b1
 xz-utils | 5.6.3-1+b1
+yq | 3.4.3-1
 zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
 zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 <!-- CONTENT:END -->
