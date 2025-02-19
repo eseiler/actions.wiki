@@ -36,9 +36,9 @@ apt | 2.9.26
 base-files | 13.6
 base-passwd | 3.6.6
 bash | 5.2.37-1
-binutils | 2.44-1
-binutils-common | 2.44-1
-binutils-x86-64-linux-gnu | 2.44-1
+binutils | 2.44-2
+binutils-common | 2.44-2
+binutils-x86-64-linux-gnu | 2.44-2
 bsdutils | 1:2.40.4-2
 ca-certificates | 20241223
 ccache | 4.10.2-1+b2
@@ -83,7 +83,7 @@ libatomic1 | 14.2.0-17
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2+b1
-libbinutils | 2.44-1
+libbinutils | 2.44-2
 libblkid1 | 2.40.4-2
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -99,8 +99,8 @@ libcc1-0 | 14.2.0-17
 libcom-err2 | 1.47.2-1
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
-libctf-nobfd0 | 2.44-1
-libctf0 | 2.44-1
+libctf-nobfd0 | 2.44-2
+libctf0 | 2.44-2
 libcurl3t64-gnutls | 8.12.1-2
 libcurl4t64 | 8.12.1-2
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -119,7 +119,7 @@ libgmp10 | 2:6.3.0+dfsg-3
 libgnutls30t64 | 3.8.9-2
 libgomp1 | 14.2.0-17
 libgpg-error0 | 1.51-3
-libgprofng0 | 2.44-1
+libgprofng0 | 2.44-2
 libgssapi-krb5-2 | 1.21.3-4
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -143,7 +143,7 @@ libmd0 | 1.1.0-2+b1
 libmount1 | 2.40.4-2
 libmpc3 | 1.3.1-1+b3
 libmpfr6 | 4.2.1-1+b2
-libncursesw6 | 6.5+20250125-2
+libncursesw6 | 6.5+20250216-1
 libnettle8t64 | 3.10-1+b1
 libnghttp2-14 | 1.64.0-1
 libnghttp3-9 | 1.6.0-2
@@ -174,7 +174,7 @@ libselinux1 | 3.7-3.1
 libsemanage-common | 3.7-2.1
 libsemanage2 | 3.7-2.1
 libsepol2 | 3.7-1
-libsframe1 | 2.44-1
+libsframe1 | 2.44-2
 libsmartcols1 | 2.40.4-2
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2-1
@@ -184,7 +184,7 @@ libstdc++-14-dev | 14.2.0-17
 libstdc++6 | 14.2.0-17
 libsystemd0 | 257.2-3
 libtasn1-6 | 4.20.0-2
-libtinfo6 | 6.5+20250125-2
+libtinfo6 | 6.5+20250216-1
 libtsan2 | 14.2.0-17
 libubsan1 | 14.2.0-17
 libudev1 | 257.2-3
@@ -196,7 +196,7 @@ libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.13-1
+linux-libc-dev | 6.12.15-1
 login | 1:4.16.0-2+really2.40.4-2
 login.defs | 1:4.16.0-7
 logsave | 1.47.2-1
@@ -204,8 +204,8 @@ make | 4.4.1-1
 mawk | 1.3.4.20240905-1
 media-types | 11.0.0
 mount | 2.40.4-2
-ncurses-base | 6.5+20250125-2
-ncurses-bin | 6.5+20250125-2
+ncurses-base | 6.5+20250216-1
+ncurses-bin | 6.5+20250216-1
 netbase | 6.4
 openssl | 3.4.1-1
 openssl-provider-legacy | 3.4.1-1
@@ -228,7 +228,7 @@ python3-lxml | 5.3.1-1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
 python3-more-itertools | 10.6.0-1
-python3-pkg-resources | 75.6.0-1
+python3-pkg-resources | 75.8.0-1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.1-1
@@ -289,9 +289,9 @@ apt | 2.9.26
 base-files | 13.6
 base-passwd | 3.6.6
 bash | 5.2.37-1
-binutils | 2.44-1
-binutils-common | 2.44-1
-binutils-x86-64-linux-gnu | 2.44-1
+binutils | 2.44-2
+binutils-common | 2.44-2
+binutils-x86-64-linux-gnu | 2.44-2
 bsdutils | 1:2.40.4-2
 ca-certificates | 20241223
 ccache | 4.10.2-1+b2
@@ -337,7 +337,7 @@ libatomic1 | 14.2.0-17
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2+b1
-libbinutils | 2.44-1
+libbinutils | 2.44-2
 libblkid1 | 2.40.4-2
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -353,8 +353,8 @@ libcc1-0 | 14.2.0-17
 libcom-err2 | 1.47.2-1
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
-libctf-nobfd0 | 2.44-1
-libctf0 | 2.44-1
+libctf-nobfd0 | 2.44-2
+libctf0 | 2.44-2
 libcurl3t64-gnutls | 8.12.1-2
 libcurl4t64 | 8.12.1-2
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -373,7 +373,7 @@ libgmp10 | 2:6.3.0+dfsg-3
 libgnutls30t64 | 3.8.9-2
 libgomp1 | 14.2.0-17
 libgpg-error0 | 1.51-3
-libgprofng0 | 2.44-1
+libgprofng0 | 2.44-2
 libgssapi-krb5-2 | 1.21.3-4
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -397,7 +397,7 @@ libmd0 | 1.1.0-2+b1
 libmount1 | 2.40.4-2
 libmpc3 | 1.3.1-1+b3
 libmpfr6 | 4.2.1-1+b2
-libncursesw6 | 6.5+20250125-2
+libncursesw6 | 6.5+20250216-1
 libnettle8t64 | 3.10-1+b1
 libnghttp2-14 | 1.64.0-1
 libnghttp3-9 | 1.6.0-2
@@ -428,7 +428,7 @@ libselinux1 | 3.7-3.1
 libsemanage-common | 3.7-2.1
 libsemanage2 | 3.7-2.1
 libsepol2 | 3.7-1
-libsframe1 | 2.44-1
+libsframe1 | 2.44-2
 libsmartcols1 | 2.40.4-2
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2-1
@@ -438,7 +438,7 @@ libstdc++-13-dev | 13.3.0-12
 libstdc++6 | 14.2.0-17
 libsystemd0 | 257.2-3
 libtasn1-6 | 4.20.0-2
-libtinfo6 | 6.5+20250125-2
+libtinfo6 | 6.5+20250216-1
 libtsan2 | 14.2.0-17
 libubsan1 | 14.2.0-17
 libudev1 | 257.2-3
@@ -450,7 +450,7 @@ libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.13-1
+linux-libc-dev | 6.12.15-1
 login | 1:4.16.0-2+really2.40.4-2
 login.defs | 1:4.16.0-7
 logsave | 1.47.2-1
@@ -458,8 +458,8 @@ make | 4.4.1-1
 mawk | 1.3.4.20240905-1
 media-types | 11.0.0
 mount | 2.40.4-2
-ncurses-base | 6.5+20250125-2
-ncurses-bin | 6.5+20250125-2
+ncurses-base | 6.5+20250216-1
+ncurses-bin | 6.5+20250216-1
 netbase | 6.4
 openssl | 3.4.1-1
 openssl-provider-legacy | 3.4.1-1
@@ -482,7 +482,7 @@ python3-lxml | 5.3.1-1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
 python3-more-itertools | 10.6.0-1
-python3-pkg-resources | 75.6.0-1
+python3-pkg-resources | 75.8.0-1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.1-1
@@ -543,9 +543,9 @@ apt | 2.9.26
 base-files | 13.6
 base-passwd | 3.6.6
 bash | 5.2.37-1
-binutils | 2.44-1
-binutils-common | 2.44-1
-binutils-x86-64-linux-gnu | 2.44-1
+binutils | 2.44-2
+binutils-common | 2.44-2
+binutils-x86-64-linux-gnu | 2.44-2
 bsdutils | 1:2.40.4-2
 ca-certificates | 20241223
 ccache | 4.10.2-1+b2
@@ -588,7 +588,7 @@ libatomic1 | 14.2.0-17
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2+b1
-libbinutils | 2.44-1
+libbinutils | 2.44-2
 libblkid1 | 2.40.4-2
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -604,8 +604,8 @@ libcc1-0 | 14.2.0-17
 libcom-err2 | 1.47.2-1
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
-libctf-nobfd0 | 2.44-1
-libctf0 | 2.44-1
+libctf-nobfd0 | 2.44-2
+libctf0 | 2.44-2
 libcurl3t64-gnutls | 8.12.1-2
 libcurl4t64 | 8.12.1-2
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -624,7 +624,7 @@ libgmp10 | 2:6.3.0+dfsg-3
 libgnutls30t64 | 3.8.9-2
 libgomp1 | 14.2.0-17
 libgpg-error0 | 1.51-3
-libgprofng0 | 2.44-1
+libgprofng0 | 2.44-2
 libgssapi-krb5-2 | 1.21.3-4
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -647,7 +647,7 @@ libmd0 | 1.1.0-2+b1
 libmount1 | 2.40.4-2
 libmpc3 | 1.3.1-1+b3
 libmpfr6 | 4.2.1-1+b2
-libncursesw6 | 6.5+20250125-2
+libncursesw6 | 6.5+20250216-1
 libnettle8t64 | 3.10-1+b1
 libnghttp2-14 | 1.64.0-1
 libnghttp3-9 | 1.6.0-2
@@ -678,7 +678,7 @@ libselinux1 | 3.7-3.1
 libsemanage-common | 3.7-2.1
 libsemanage2 | 3.7-2.1
 libsepol2 | 3.7-1
-libsframe1 | 2.44-1
+libsframe1 | 2.44-2
 libsmartcols1 | 2.40.4-2
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2-1
@@ -688,7 +688,7 @@ libstdc++-12-dev | 12.4.0-4
 libstdc++6 | 14.2.0-17
 libsystemd0 | 257.2-3
 libtasn1-6 | 4.20.0-2
-libtinfo6 | 6.5+20250125-2
+libtinfo6 | 6.5+20250216-1
 libtsan2 | 14.2.0-17
 libubsan1 | 14.2.0-17
 libudev1 | 257.2-3
@@ -700,7 +700,7 @@ libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.13-1
+linux-libc-dev | 6.12.15-1
 login | 1:4.16.0-2+really2.40.4-2
 login.defs | 1:4.16.0-7
 logsave | 1.47.2-1
@@ -708,8 +708,8 @@ make | 4.4.1-1
 mawk | 1.3.4.20240905-1
 media-types | 11.0.0
 mount | 2.40.4-2
-ncurses-base | 6.5+20250125-2
-ncurses-bin | 6.5+20250125-2
+ncurses-base | 6.5+20250216-1
+ncurses-bin | 6.5+20250216-1
 netbase | 6.4
 openssl | 3.4.1-1
 openssl-provider-legacy | 3.4.1-1
@@ -732,7 +732,7 @@ python3-lxml | 5.3.1-1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
 python3-more-itertools | 10.6.0-1
-python3-pkg-resources | 75.6.0-1
+python3-pkg-resources | 75.8.0-1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.1-1
@@ -793,9 +793,9 @@ apt | 2.9.26
 base-files | 13.6
 base-passwd | 3.6.6
 bash | 5.2.37-1
-binutils | 2.44-1
-binutils-common | 2.44-1
-binutils-x86-64-linux-gnu | 2.44-1
+binutils | 2.44-2
+binutils-common | 2.44-2
+binutils-x86-64-linux-gnu | 2.44-2
 bsdutils | 1:2.40.4-2
 ca-certificates | 20241223
 ccache | 4.10.2-1+b2
@@ -838,7 +838,7 @@ libatomic1 | 14.2.0-17
 libattr1 | 1:2.5.2-2
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2+b1
-libbinutils | 2.44-1
+libbinutils | 2.44-2
 libblkid1 | 2.40.4-2
 libbrotli1 | 1.1.0-2+b6
 libbsd0 | 0.12.2-2
@@ -854,8 +854,8 @@ libcc1-0 | 14.2.0-17
 libcom-err2 | 1.47.2-1
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
-libctf-nobfd0 | 2.44-1
-libctf0 | 2.44-1
+libctf-nobfd0 | 2.44-2
+libctf0 | 2.44-2
 libcurl3t64-gnutls | 8.12.1-2
 libcurl4t64 | 8.12.1-2
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -874,7 +874,7 @@ libgmp10 | 2:6.3.0+dfsg-3
 libgnutls30t64 | 3.8.9-2
 libgomp1 | 14.2.0-17
 libgpg-error0 | 1.51-3
-libgprofng0 | 2.44-1
+libgprofng0 | 2.44-2
 libgssapi-krb5-2 | 1.21.3-4
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10-1+b1
@@ -897,7 +897,7 @@ libmd0 | 1.1.0-2+b1
 libmount1 | 2.40.4-2
 libmpc3 | 1.3.1-1+b3
 libmpfr6 | 4.2.1-1+b2
-libncursesw6 | 6.5+20250125-2
+libncursesw6 | 6.5+20250216-1
 libnettle8t64 | 3.10-1+b1
 libnghttp2-14 | 1.64.0-1
 libnghttp3-9 | 1.6.0-2
@@ -928,7 +928,7 @@ libselinux1 | 3.7-3.1
 libsemanage-common | 3.7-2.1
 libsemanage2 | 3.7-2.1
 libsepol2 | 3.7-1
-libsframe1 | 2.44-1
+libsframe1 | 2.44-2
 libsmartcols1 | 2.40.4-2
 libsqlite3-0 | 3.46.1-1
 libss2 | 1.47.2-1
@@ -938,7 +938,7 @@ libstdc++-11-dev | 11.5.0-2
 libstdc++6 | 14.2.0-17
 libsystemd0 | 257.2-3
 libtasn1-6 | 4.20.0-2
-libtinfo6 | 6.5+20250125-2
+libtinfo6 | 6.5+20250216-1
 libtsan0 | 11.5.0-2
 libubsan1 | 14.2.0-17
 libudev1 | 257.2-3
@@ -950,7 +950,7 @@ libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.13-1
+linux-libc-dev | 6.12.15-1
 login | 1:4.16.0-2+really2.40.4-2
 login.defs | 1:4.16.0-7
 logsave | 1.47.2-1
@@ -958,8 +958,8 @@ make | 4.4.1-1
 mawk | 1.3.4.20240905-1
 media-types | 11.0.0
 mount | 2.40.4-2
-ncurses-base | 6.5+20250125-2
-ncurses-bin | 6.5+20250125-2
+ncurses-base | 6.5+20250216-1
+ncurses-bin | 6.5+20250216-1
 netbase | 6.4
 openssl | 3.4.1-1
 openssl-provider-legacy | 3.4.1-1
@@ -982,7 +982,7 @@ python3-lxml | 5.3.1-1
 python3-markupsafe | 2.1.5-1+b2
 python3-minimal | 3.13.1-2
 python3-more-itertools | 10.6.0-1
-python3-pkg-resources | 75.6.0-1
+python3-pkg-resources | 75.8.0-1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.1-1
