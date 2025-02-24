@@ -226,13 +226,13 @@ libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.6+dfsg-2
-linux-libc-dev | 6.12.15-1
+linux-libc-dev | 6.12.16-1
 login | 1:4.16.0-2+really2.40.4-2
 login.defs | 1:4.16.0-7
 logsave | 1.47.2-1
 make | 4.4.1-1
 mawk | 1.3.4.20240905-1
-media-types | 11.0.0
+media-types | 12.0.0
 mount | 2.40.4-2
 ncurses-base | 6.5+20250216-1
 ncurses-bin | 6.5+20250216-1
@@ -261,7 +261,7 @@ python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.8.0-1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.2-1
-python3-typeguard | 4.4.1-1
+python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.12.2-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b1
