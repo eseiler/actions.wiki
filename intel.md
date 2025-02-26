@@ -13,8 +13,8 @@ curl | 8.12.1-3
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.47.2-0.1
-gpg | 2.2.46-1+b1
-gpg-agent | 2.2.46-1+b1
+gpg | 2.2.46-2
+gpg-agent | 2.2.46-2
 intel-oneapi-compiler-dpcpp-cpp-2025.0 | 2025.0.4-1519
 intel-sde* | 9.44.0
 libbz2-dev | 1.0.8-6
@@ -71,9 +71,9 @@ gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.47.2-0.1
 git-man | 1:2.47.2-0.1
-gpg | 2.2.46-1+b1
-gpg-agent | 2.2.46-1+b1
-gpgconf | 2.2.46-1+b1
+gpg | 2.2.46-2
+gpg-agent | 2.2.46-2
+gpgconf | 2.2.46-2
 grep | 3.11-4
 gzip | 1.13-1
 hostname | 3.25
