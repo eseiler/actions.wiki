@@ -84,7 +84,7 @@ libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2+b1
 libbinutils | 2.44-2
 libblkid1 | 2.40.4-4
-libbrotli1 | 1.1.0-2+b6
+libbrotli1 | 1.1.0-2+b7
 libbsd0 | 0.12.2-2
 libbz2-1.0 | 1.0.8-6
 libbz2-dev | 1.0.8-6
@@ -188,7 +188,7 @@ libudev1 | 257.3-1
 libunistring5 | 1.3-1
 libuuid1 | 2.40.4-4
 libuv1t64 | 1.50.0-2
-libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
+libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b2
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
@@ -220,8 +220,8 @@ python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.5-2
-python3-lxml | 5.3.1-1
-python3-markupsafe | 2.1.5-1+b2
+python3-lxml | 5.3.1-1+b1
+python3-markupsafe | 2.1.5-1+b3
 python3-minimal | 3.13.2-1
 python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.8.0-1
@@ -230,7 +230,7 @@ python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.12.2-2
 python3-xmltodict | 0.13.0-1
-python3-yaml | 6.0.2-1+b1
+python3-yaml | 6.0.2-1+b2
 python3.13 | 3.13.2-1
 python3.13-minimal | 3.13.2-1
 readline-common | 8.2-6
@@ -334,7 +334,7 @@ libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2+b1
 libbinutils | 2.44-2
 libblkid1 | 2.40.4-4
-libbrotli1 | 1.1.0-2+b6
+libbrotli1 | 1.1.0-2+b7
 libbsd0 | 0.12.2-2
 libbz2-1.0 | 1.0.8-6
 libbz2-dev | 1.0.8-6
@@ -438,7 +438,7 @@ libudev1 | 257.3-1
 libunistring5 | 1.3-1
 libuuid1 | 2.40.4-4
 libuv1t64 | 1.50.0-2
-libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
+libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b2
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
@@ -470,8 +470,8 @@ python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.5-2
-python3-lxml | 5.3.1-1
-python3-markupsafe | 2.1.5-1+b2
+python3-lxml | 5.3.1-1+b1
+python3-markupsafe | 2.1.5-1+b3
 python3-minimal | 3.13.2-1
 python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.8.0-1
@@ -480,7 +480,7 @@ python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.12.2-2
 python3-xmltodict | 0.13.0-1
-python3-yaml | 6.0.2-1+b1
+python3-yaml | 6.0.2-1+b2
 python3.13 | 3.13.2-1
 python3.13-minimal | 3.13.2-1
 readline-common | 8.2-6
@@ -581,7 +581,7 @@ libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2+b1
 libbinutils | 2.44-2
 libblkid1 | 2.40.4-4
-libbrotli1 | 1.1.0-2+b6
+libbrotli1 | 1.1.0-2+b7
 libbsd0 | 0.12.2-2
 libbz2-1.0 | 1.0.8-6
 libbz2-dev | 1.0.8-6
@@ -684,7 +684,7 @@ libudev1 | 257.3-1
 libunistring5 | 1.3-1
 libuuid1 | 2.40.4-4
 libuv1t64 | 1.50.0-2
-libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
+libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b2
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
@@ -716,8 +716,8 @@ python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.5-2
-python3-lxml | 5.3.1-1
-python3-markupsafe | 2.1.5-1+b2
+python3-lxml | 5.3.1-1+b1
+python3-markupsafe | 2.1.5-1+b3
 python3-minimal | 3.13.2-1
 python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.8.0-1
@@ -726,7 +726,7 @@ python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.12.2-2
 python3-xmltodict | 0.13.0-1
-python3-yaml | 6.0.2-1+b1
+python3-yaml | 6.0.2-1+b2
 python3.13 | 3.13.2-1
 python3.13-minimal | 3.13.2-1
 readline-common | 8.2-6
@@ -827,7 +827,7 @@ libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2+b1
 libbinutils | 2.44-2
 libblkid1 | 2.40.4-4
-libbrotli1 | 1.1.0-2+b6
+libbrotli1 | 1.1.0-2+b7
 libbsd0 | 0.12.2-2
 libbz2-1.0 | 1.0.8-6
 libbz2-dev | 1.0.8-6
@@ -930,7 +930,7 @@ libudev1 | 257.3-1
 libunistring5 | 1.3-1
 libuuid1 | 2.40.4-4
 libuv1t64 | 1.50.0-2
-libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b1
+libxml2 | 2.12.7+dfsg+really2.9.14-0.2+b2
 libxslt1.1 | 1.1.35-1.1+b1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
@@ -962,8 +962,8 @@ python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.0-1
 python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.5-2
-python3-lxml | 5.3.1-1
-python3-markupsafe | 2.1.5-1+b2
+python3-lxml | 5.3.1-1+b1
+python3-markupsafe | 2.1.5-1+b3
 python3-minimal | 3.13.2-1
 python3-more-itertools | 10.6.0-1
 python3-pkg-resources | 75.8.0-1
@@ -972,7 +972,7 @@ python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.12.2-2
 python3-xmltodict | 0.13.0-1
-python3-yaml | 6.0.2-1+b1
+python3-yaml | 6.0.2-1+b2
 python3.13 | 3.13.2-1
 python3.13-minimal | 3.13.2-1
 readline-common | 8.2-6
