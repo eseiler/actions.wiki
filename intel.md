@@ -148,7 +148,7 @@ libgdbm6t64 | 1.24-2
 libgmp10 | 2:6.3.0+dfsg-3
 libgnutls30t64 | 3.8.9-2
 libgomp1 | 14.2.0-19
-libgpg-error0 | 1.51-3
+libgpg-error0 | 1.51-4
 libgprofng0 | 2.44-3
 libgssapi-krb5-2 | 1.21.3-5
 libhiredis1.1.0 | 1.2.0-6+b3
@@ -225,7 +225,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.19-1
+linux-libc-dev | 6.12.20-1
 login | 1:4.16.0-2+really2.40.4-5
 login.defs | 1:4.17.3-2
 make | 4.4.1-1
