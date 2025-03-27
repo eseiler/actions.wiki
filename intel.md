@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20241223
 ccache | 4.11.2-1
 cmake | 3.31.6-1
-curl | 8.13.0\~rc2-2
+curl | 8.13.0\~rc3-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-1
@@ -50,7 +50,7 @@ cpp | 4:14.2.0-1
 cpp-14 | 14.2.0-19
 cpp-14-x86-64-linux-gnu | 14.2.0-19
 cpp-x86-64-linux-gnu | 4:14.2.0-1
-curl | 8.13.0\~rc2-2
+curl | 8.13.0\~rc3-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2023.4
@@ -132,8 +132,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0\~rc2-2
-libcurl4t64 | 8.13.0\~rc2-2
+libcurl3t64-gnutls | 8.13.0\~rc3-1
+libcurl4t64 | 8.13.0\~rc3-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
 liberror-perl | 0.17030-1
@@ -154,7 +154,6 @@ libgssapi-krb5-2 | 1.21.3-5
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.1-1
 libhwasan0 | 14.2.0-19
-libicu76 | 76.1-3
 libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
@@ -172,7 +171,7 @@ liblzma5 | 5.6.4-1
 libmd0 | 1.1.0-2+b1
 libmount1 | 2.40.4-5
 libmpc3 | 1.3.1-1+b3
-libmpfr6 | 4.2.1-1+b2
+libmpfr6 | 4.2.2-1
 libncursesw6 | 6.5+20250216-2
 libnettle8t64 | 3.10.1-1
 libnghttp2-14 | 1.64.0-1
@@ -220,7 +219,7 @@ libudev1 | 257.4-3
 libunistring5 | 1.3-2
 libuuid1 | 2.40.4-5
 libuv1t64 | 1.50.0-2
-libxml2 | 2.12.7+dfsg+really2.9.14-0.3+b1
+libxml2 | 2.12.7+dfsg+really2.9.14-0.4
 libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
@@ -245,13 +244,13 @@ perl-modules-5.40 | 5.40.1-2
 pinentry-curses | 1.3.1-2
 procps | 2:4.0.4-7
 python3 | 3.13.2-2
-python3-argcomplete | 3.5.3-1
+python3-argcomplete | 3.6.1-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
 python3-inflect | 7.3.1-2
 python3-jaraco.context | 6.0.1-1
 python3-jaraco.functools | 4.1.0-1
-python3-jinja2 | 3.1.5-2
+python3-jinja2 | 3.1.6-1
 python3-lxml | 5.3.1-1+b1
 python3-markupsafe | 2.1.5-1+b3
 python3-minimal | 3.13.2-2
