@@ -137,7 +137,7 @@ libcurl4t64 | 8.13.0\~rc3-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.0-1
+libexpat1 | 2.7.1-1
 libffi8 | 3.4.7-1
 libfmt10 | 10.1.1+ds1-4
 libgcc-14-dev | 14.2.0-19

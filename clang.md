@@ -127,7 +127,7 @@ libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
 libedit2 | 3.1-20250104-1
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.0-1
+libexpat1 | 2.7.1-1
 libffi-dev | 3.4.7-1
 libffi8 | 3.4.7-1
 libfmt10 | 10.1.1+ds1-4
@@ -417,7 +417,7 @@ libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
 libedit2 | 3.1-20250104-1
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.0-1
+libexpat1 | 2.7.1-1
 libffi-dev | 3.4.7-1
 libffi8 | 3.4.7-1
 libfmt10 | 10.1.1+ds1-4
@@ -707,7 +707,7 @@ libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
 libedit2 | 3.1-20250104-1
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.0-1
+libexpat1 | 2.7.1-1
 libffi-dev | 3.4.7-1
 libffi8 | 3.4.7-1
 libfmt10 | 10.1.1+ds1-4
@@ -993,7 +993,7 @@ libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
 libedit2 | 3.1-20250104-1
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.0-1
+libexpat1 | 2.7.1-1
 libffi-dev | 3.4.7-1
 libffi8 | 3.4.7-1
 libfmt10 | 10.1.1+ds1-4
@@ -1283,7 +1283,7 @@ libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
 libedit2 | 3.1-20250104-1
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.0-1
+libexpat1 | 2.7.1-1
 libffi-dev | 3.4.7-1
 libffi8 | 3.4.7-1
 libfmt10 | 10.1.1+ds1-4
@@ -1579,7 +1579,7 @@ libdebconfclient0 | 0.277
 libedit2 | 3.1-20250104-1
 libelf1t64 | 0.192-4
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.0-1
+libexpat1 | 2.7.1-1
 libffi-dev | 3.4.7-1
 libffi8 | 3.4.7-1
 libfmt10 | 10.1.1+ds1-4
