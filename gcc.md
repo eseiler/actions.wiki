@@ -8,7 +8,7 @@ Package | Version
 --- | ---
 ca-certificates | 20241223
 ccache | 4.11.2-1
-cmake | 3.31.6-1
+cmake | 3.31.6-2
 curl | 8.13.0\~rc3-1
 g++-14 | 14.2.0-19
 gcovr | 7.2+really-1.1
@@ -42,8 +42,8 @@ binutils-x86-64-linux-gnu | 2.44-3
 bsdutils | 1:2.40.4-5
 ca-certificates | 20241223
 ccache | 4.11.2-1
-cmake | 3.31.6-1
-cmake-data | 3.31.6-1
+cmake | 3.31.6-2
+cmake-data | 3.31.6-2
 coreutils | 9.5-1+b1
 cpp-14 | 14.2.0-19
 cpp-14-x86-64-linux-gnu | 14.2.0-19
@@ -256,7 +256,7 @@ Package | Version
 --- | ---
 ca-certificates | 20241223
 ccache | 4.11.2-1
-cmake | 3.31.6-1
+cmake | 3.31.6-2
 curl | 8.13.0\~rc3-1
 g++-13 | 13.3.0-13
 gcovr | 7.2+really-1.1
@@ -290,8 +290,8 @@ binutils-x86-64-linux-gnu | 2.44-3
 bsdutils | 1:2.40.4-5
 ca-certificates | 20241223
 ccache | 4.11.2-1
-cmake | 3.31.6-1
-cmake-data | 3.31.6-1
+cmake | 3.31.6-2
+cmake-data | 3.31.6-2
 coreutils | 9.5-1+b1
 cpp-13 | 13.3.0-13
 cpp-13-x86-64-linux-gnu | 13.3.0-13
@@ -505,7 +505,7 @@ Package | Version
 --- | ---
 ca-certificates | 20241223
 ccache | 4.11.2-1
-cmake | 3.31.6-1
+cmake | 3.31.6-2
 curl | 8.13.0\~rc3-1
 g++-12 | 12.4.0-5
 gcovr | 7.2+really-1.1
@@ -539,8 +539,8 @@ binutils-x86-64-linux-gnu | 2.44-3
 bsdutils | 1:2.40.4-5
 ca-certificates | 20241223
 ccache | 4.11.2-1
-cmake | 3.31.6-1
-cmake-data | 3.31.6-1
+cmake | 3.31.6-2
+cmake-data | 3.31.6-2
 coreutils | 9.5-1+b1
 cpp-12 | 12.4.0-5
 curl | 8.13.0\~rc3-1
@@ -750,7 +750,7 @@ Package | Version
 --- | ---
 ca-certificates | 20241223
 ccache | 4.11.2-1
-cmake | 3.31.6-1
+cmake | 3.31.6-2
 curl | 8.13.0\~rc3-1
 g++-11 | 11.5.0-2
 gcovr | 7.2+really-1.1
@@ -784,8 +784,8 @@ binutils-x86-64-linux-gnu | 2.44-3
 bsdutils | 1:2.40.4-5
 ca-certificates | 20241223
 ccache | 4.11.2-1
-cmake | 3.31.6-1
-cmake-data | 3.31.6-1
+cmake | 3.31.6-2
+cmake-data | 3.31.6-2
 coreutils | 9.5-1+b1
 cpp-11 | 11.5.0-2
 curl | 8.13.0\~rc3-1

@@ -8,7 +8,7 @@ Package | Version
 --- | ---
 ca-certificates | 20241223
 ccache | 4.11.2-1
-cmake | 3.31.6-1
+cmake | 3.31.6-2
 curl | 8.13.0\~rc3-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -43,8 +43,8 @@ binutils-x86-64-linux-gnu | 2.44-3
 bsdutils | 1:2.40.4-5
 ca-certificates | 20241223
 ccache | 4.11.2-1
-cmake | 3.31.6-1
-cmake-data | 3.31.6-1
+cmake | 3.31.6-2
+cmake-data | 3.31.6-2
 coreutils | 9.5-1+b1
 cpp | 4:14.2.0-1
 cpp-14 | 14.2.0-19
