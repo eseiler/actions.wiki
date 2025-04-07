@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20241223
 ccache | 4.11.2-1
 cmake | 3.31.6-2
-curl | 8.13.0\~rc3-1
+curl | 8.13.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-1
@@ -19,10 +19,10 @@ intel-oneapi-compiler-dpcpp-cpp-2025.0 | 2025.0.4-1519
 intel-sde* | 9.44.0
 libbz2-dev | 1.0.8-6
 libstdc++-14-dev | 14.2.0-19
-make | 4.4.1-1
+make | 4.4.1-2
 patch | 2.7.6-7
 wget | 1.25.0-2
-xz-utils | 5.6.4-1
+xz-utils | 5.8.1-1
 yq | 3.4.3-1
 zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 <!-- CONTENT:END -->
@@ -50,7 +50,7 @@ cpp | 4:14.2.0-1
 cpp-14 | 14.2.0-19
 cpp-14-x86-64-linux-gnu | 14.2.0-19
 cpp-x86-64-linux-gnu | 4:14.2.0-1
-curl | 8.13.0\~rc3-1
+curl | 8.13.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2023.4
@@ -132,8 +132,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0\~rc3-1
-libcurl4t64 | 8.13.0\~rc3-1
+libcurl3t64-gnutls | 8.13.0-1
+libcurl4t64 | 8.13.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.277
 liberror-perl | 0.17030-1
@@ -161,13 +161,13 @@ libjansson4 | 2.14-2+b3
 libjq1 | 1.7.1-3+b1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
-libkeyutils1 | 1.6.3-4
+libkeyutils1 | 1.6.3-5
 libkrb5-3 | 1.21.3-5
 libkrb5support0 | 1.21.3-5
 libldap2 | 2.6.9+dfsg-2
 liblsan0 | 14.2.0-19
 liblz4-1 | 1.10.0-4
-liblzma5 | 5.6.4-1
+liblzma5 | 5.8.1-1
 libmd0 | 1.1.0-2+b1
 libmount1 | 2.40.4-5
 libmpc3 | 1.3.1-1+b3
@@ -227,7 +227,7 @@ libzstd1 | 1.5.7+dfsg-1
 linux-libc-dev | 6.12.21-1
 login | 1:4.16.0-2+really2.40.4-5
 login.defs | 1:4.17.3-2
-make | 4.4.1-1
+make | 4.4.1-2
 mawk | 1.3.4.20250131-1
 media-types | 13.0.0
 mount | 2.40.4-5
@@ -273,7 +273,7 @@ tar | 1.35+dfsg-3.1
 tzdata | 2025a-2
 util-linux | 2.40.4-5
 wget | 1.25.0-2
-xz-utils | 5.6.4-1
+xz-utils | 5.8.1-1
 yq | 3.4.3-1
 zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
 zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
