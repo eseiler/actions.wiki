@@ -6,15 +6,15 @@
 <!-- CONTENT:START (./intel/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20241223
-ccache | 4.11.2-1
+ca-certificates | 20250419
+ccache | 4.11.2-2
 cmake | 3.31.6-2
-curl | 8.13.0-1
+curl | 8.13.0-3
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-1
-gpg | 2.4.7-14
-gpg-agent | 2.4.7-14
+gpg | 2.4.7-15
+gpg-agent | 2.4.7-15
 intel-oneapi-compiler-dpcpp-cpp-2025.0 | 2025.0.4-1519
 intel-sde* | 9.44.0
 libbz2-dev | 1.0.8-6
@@ -41,8 +41,8 @@ binutils | 2.44-3
 binutils-common | 2.44-3
 binutils-x86-64-linux-gnu | 2.44-3
 bsdutils | 1:2.41-3
-ca-certificates | 20241223
-ccache | 4.11.2-1
+ca-certificates | 20250419
+ccache | 4.11.2-2
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.6-2
@@ -50,7 +50,7 @@ cpp | 4:14.2.0-1
 cpp-14 | 14.2.0-19
 cpp-14-x86-64-linux-gnu | 14.2.0-19
 cpp-x86-64-linux-gnu | 4:14.2.0-1
-curl | 8.13.0-1
+curl | 8.13.0-3
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2023.4
@@ -71,9 +71,9 @@ gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-1
 git-man | 1:2.49.0-1
-gpg | 2.4.7-14
-gpg-agent | 2.4.7-14
-gpgconf | 2.4.7-14
+gpg | 2.4.7-15
+gpg-agent | 2.4.7-15
+gpgconf | 2.4.7-15
 grep | 3.11-4
 gzip | 1.13-1
 hostname | 3.25
@@ -132,8 +132,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0-1
-libcurl4t64 | 8.13.0-1
+libcurl3t64-gnutls | 8.13.0-3
+libcurl4t64 | 8.13.0-3
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 liberror-perl | 0.17030-1
@@ -176,7 +176,7 @@ libmpc3 | 1.3.1-1+b3
 libmpfr6 | 4.2.2-1
 libncursesw6 | 6.5+20250216-2
 libnettle8t64 | 3.10.1-1
-libnghttp2-14 | 1.64.0-1
+libnghttp2-14 | 1.64.0-1.1
 libnghttp3-9 | 1.8.0-1
 libngtcp2-16 | 1.11.0-1
 libngtcp2-crypto-gnutls8 | 1.11.0-1
@@ -189,7 +189,7 @@ libpam-runtime | 1.7.0-3
 libpam0g | 1.7.0-3
 libpcre2-8-0 | 10.45-1
 libperl5.40 | 5.40.1-3
-libproc2-0 | 2:4.0.4-7
+libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.3-1
 libpython3.13-minimal | 3.13.3-2
@@ -244,7 +244,7 @@ perl | 5.40.1-3
 perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
 pinentry-curses | 1.3.1-2
-procps | 2:4.0.4-7
+procps | 2:4.0.4-8
 python3 | 3.13.3-1
 python3-argcomplete | 3.6.2-1
 python3-autocommand | 2.2.2-3
@@ -257,7 +257,7 @@ python3-lxml | 5.3.2-1
 python3-markupsafe | 2.1.5-1+b3
 python3-minimal | 3.13.3-1
 python3-more-itertools | 10.6.0-1
-python3-pkg-resources | 78.1.0-1.1
+python3-pkg-resources | 78.1.0-1.2
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.2-1
