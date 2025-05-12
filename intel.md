@@ -226,7 +226,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.25-1
+linux-libc-dev | 6.12.27-1
 login | 1:4.16.0-2+really2.41-4
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
