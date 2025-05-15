@@ -13,17 +13,17 @@ curl | 8.13.0-5
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-1
-gpg | 2.4.7-17
-gpg-agent | 2.4.7-17
+gpg | 2.4.7-19
+gpg-agent | 2.4.7-19
 intel-oneapi-compiler-dpcpp-cpp-2025.0 | 2025.0.4-1519
-intel-sde* | 9.44.0
+intel-sde* | 9.53.0
 libbz2-dev | 1.0.8-6
 libstdc++-14-dev | 14.2.0-19
 make | 4.4.1-2
 patch | 2.8-1
 wget | 1.25.0-2
 xz-utils | 5.8.1-1
-yq | 3.4.3-1
+yq | 3.4.3-2
 zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 <!-- CONTENT:END -->
 </details>
@@ -71,9 +71,9 @@ gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-1
 git-man | 1:2.49.0-1
-gpg | 2.4.7-17
-gpg-agent | 2.4.7-17
-gpgconf | 2.4.7-17
+gpg | 2.4.7-19
+gpg-agent | 2.4.7-19
+gpgconf | 2.4.7-19
 grep | 3.11-4
 gzip | 1.13-1
 hostname | 3.25
@@ -103,7 +103,7 @@ intel-oneapi-tbb-2022.0 | 2022.0.0-402
 intel-oneapi-tbb-devel-2022.0 | 2022.0.0-402
 intel-oneapi-tcm-1.2 | 1.2.0-589
 intel-oneapi-umf-0.9 | 0.9.1-6
-intel-sde* | 9.44.0
+intel-sde* | 9.53.0
 jq | 1.7.1-5
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.1
@@ -196,7 +196,7 @@ libpython3.13-minimal | 3.13.3-2
 libpython3.13-stdlib | 3.13.3-2
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
-librhash1 | 1.4.5-1
+librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-2+b5
 libsasl2-2 | 2.1.28+dfsg1-9
 libsasl2-modules-db | 2.1.28+dfsg1-9
@@ -221,7 +221,7 @@ libudev1 | 257.5-2
 libunistring5 | 1.3-2
 libuuid1 | 2.41-4
 libuv1t64 | 1.50.0-2
-libxml2 | 2.12.7+dfsg+really2.9.14-0.4
+libxml2 | 2.12.7+dfsg+really2.9.14-1
 libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
@@ -276,7 +276,7 @@ tzdata | 2025b-2
 util-linux | 2.41-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-1
-yq | 3.4.3-1
+yq | 3.4.3-2
 zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
 zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 <!-- CONTENT:END -->
