@@ -6,12 +6,14 @@
 <!-- CONTENT:START (./gcc-15/manually_installed_packages.version) -->
 
 
+
 <!-- CONTENT:END -->
 </details>
 
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./gcc-15/installed_packages.version) -->
+
 
 
 <!-- CONTENT:END -->
@@ -105,10 +107,10 @@ libbrotli1 | 1.1.0-2+b7
 libbsd0 | 0.12.2-2
 libbz2-1.0 | 1.0.8-6
 libbz2-dev | 1.0.8-6
-libc-bin | 2.41-7
-libc-dev-bin | 2.41-7
-libc6 | 2.41-7
-libc6-dev | 2.41-7
+libc-bin | 2.41-8
+libc-dev-bin | 2.41-8
+libc6 | 2.41-8
+libc6-dev | 2.41-8
 libcap-ng0 | 0.8.5-4+b1
 libcap2 | 1:2.75-7
 libcc1-0 | 14.2.0-19
@@ -211,7 +213,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.27-1
+linux-libc-dev | 6.12.29-1
 login | 1:4.16.0-2+really2.41-4
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -356,10 +358,10 @@ libbrotli1 | 1.1.0-2+b7
 libbsd0 | 0.12.2-2
 libbz2-1.0 | 1.0.8-6
 libbz2-dev | 1.0.8-6
-libc-bin | 2.41-7
-libc-dev-bin | 2.41-7
-libc6 | 2.41-7
-libc6-dev | 2.41-7
+libc-bin | 2.41-8
+libc-dev-bin | 2.41-8
+libc6 | 2.41-8
+libc6-dev | 2.41-8
 libcap-ng0 | 0.8.5-4+b1
 libcap2 | 1:2.75-7
 libcc1-0 | 14.2.0-19
@@ -462,7 +464,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.27-1
+linux-libc-dev | 6.12.29-1
 login | 1:4.16.0-2+really2.41-4
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -604,10 +606,10 @@ libbrotli1 | 1.1.0-2+b7
 libbsd0 | 0.12.2-2
 libbz2-1.0 | 1.0.8-6
 libbz2-dev | 1.0.8-6
-libc-bin | 2.41-7
-libc-dev-bin | 2.41-7
-libc6 | 2.41-7
-libc6-dev | 2.41-7
+libc-bin | 2.41-8
+libc-dev-bin | 2.41-8
+libc6 | 2.41-8
+libc6-dev | 2.41-8
 libcap-ng0 | 0.8.5-4+b1
 libcap2 | 1:2.75-7
 libcc1-0 | 14.2.0-19
@@ -709,7 +711,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.27-1
+linux-libc-dev | 6.12.29-1
 login | 1:4.16.0-2+really2.41-4
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -851,10 +853,10 @@ libbrotli1 | 1.1.0-2+b7
 libbsd0 | 0.12.2-2
 libbz2-1.0 | 1.0.8-6
 libbz2-dev | 1.0.8-6
-libc-bin | 2.41-7
-libc-dev-bin | 2.41-7
-libc6 | 2.41-7
-libc6-dev | 2.41-7
+libc-bin | 2.41-8
+libc-dev-bin | 2.41-8
+libc6 | 2.41-8
+libc6-dev | 2.41-8
 libcap-ng0 | 0.8.5-4+b1
 libcap2 | 1:2.75-7
 libcc1-0 | 14.2.0-19
@@ -956,7 +958,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.27-1
+linux-libc-dev | 6.12.29-1
 login | 1:4.16.0-2+really2.41-4
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
