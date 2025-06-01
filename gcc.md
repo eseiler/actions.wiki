@@ -8,12 +8,14 @@
 
 
 
+
 <!-- CONTENT:END -->
 </details>
 
 <details><summary>All Installed Packages</summary>
 
 <!-- CONTENT:START (./gcc-15/installed_packages.version) -->
+
 
 
 
@@ -34,9 +36,9 @@ curl | 8.13.0-5
 g++-14 | 14.2.0-19
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
-git | 1:2.49.0-1
-gpg | 2.4.7-19
-gpg-agent | 2.4.7-19
+git | 1:2.49.0-2
+gpg | 2.4.7-21
+gpg-agent | 2.4.7-21
 intel-sde* | 9.53.0
 libbz2-dev | 1.0.8-6
 make | 4.4.1-2
@@ -83,17 +85,17 @@ gcc-14-base | 14.2.0-19
 gcc-14-x86-64-linux-gnu | 14.2.0-19
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
-git | 1:2.49.0-1
-git-man | 1:2.49.0-1
-gpg | 2.4.7-19
-gpg-agent | 2.4.7-19
-gpgconf | 2.4.7-19
+git | 1:2.49.0-2
+git-man | 1:2.49.0-2
+gpg | 2.4.7-21
+gpg-agent | 2.4.7-21
+gpgconf | 2.4.7-21
 grep | 3.11-4
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-5
+jq | 1.7.1-6
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.1
 libarchive13t64 | 3.7.4-3
@@ -147,7 +149,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-5
+libjq1 | 1.7.1-6
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -155,7 +157,7 @@ libkrb5-3 | 1.21.3-5
 libkrb5support0 | 1.21.3-5
 libksba8 | 1.6.7-2+b1
 liblastlog2-2 | 2.41-5
-libldap2 | 2.6.9+dfsg-2
+libldap2 | 2.6.10+dfsg-1
 liblsan0 | 14.2.0-19
 liblz4-1 | 1.10.0-4
 liblzma5 | 5.8.1-1
@@ -198,7 +200,7 @@ libsframe1 | 2.44-3
 libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-4
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.5.0-1
+libssl3t64 | 3.5.0-2
 libstdc++-14-dev | 14.2.0-19
 libstdc++6 | 14.2.0-19
 libsystemd0 | 257.5-2
@@ -215,7 +217,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.29-1
+linux-libc-dev | 6.12.30-1
 login | 1:4.16.0-2+really2.41-5
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -225,8 +227,8 @@ mount | 2.41-5
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
 netbase | 6.5
-openssl | 3.5.0-1
-openssl-provider-legacy | 3.5.0-1
+openssl | 3.5.0-2
+openssl-provider-legacy | 3.5.0-2
 passwd | 1:4.17.4-2
 patch | 2.8-1
 perl | 5.40.1-3
@@ -246,7 +248,7 @@ python3-lxml | 5.4.0-1
 python3-markupsafe | 2.1.5-1+b3
 python3-minimal | 3.13.3-1
 python3-more-itertools | 10.7.0-1
-python3-pkg-resources | 78.1.0-1.2
+python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.2-1
@@ -281,12 +283,12 @@ ca-certificates | 20250419
 ccache | 4.11.2-2
 cmake | 3.31.6-2
 curl | 8.13.0-5
-g++-13 | 13.3.0-16
+g++-13 | 13.3.0-17
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
-git | 1:2.49.0-1
-gpg | 2.4.7-19
-gpg-agent | 2.4.7-19
+git | 1:2.49.0-2
+gpg | 2.4.7-21
+gpg-agent | 2.4.7-21
 intel-sde* | 9.53.0
 libbz2-dev | 1.0.8-6
 make | 4.4.1-2
@@ -316,8 +318,8 @@ ccache | 4.11.2-2
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-cpp-13 | 13.3.0-16
-cpp-13-x86-64-linux-gnu | 13.3.0-16
+cpp-13 | 13.3.0-17
+cpp-13-x86-64-linux-gnu | 13.3.0-17
 curl | 8.13.0-5
 dash | 0.5.12-12
 debconf | 1.5.91
@@ -326,25 +328,25 @@ debianutils | 5.22
 diffutils | 1:3.10-4
 dpkg | 1.22.19
 findutils | 4.10.0-3
-g++-13 | 13.3.0-16
-g++-13-x86-64-linux-gnu | 13.3.0-16
-gcc-13 | 13.3.0-16
-gcc-13-base | 13.3.0-16
-gcc-13-x86-64-linux-gnu | 13.3.0-16
+g++-13 | 13.3.0-17
+g++-13-x86-64-linux-gnu | 13.3.0-17
+gcc-13 | 13.3.0-17
+gcc-13-base | 13.3.0-17
+gcc-13-x86-64-linux-gnu | 13.3.0-17
 gcc-14-base | 14.2.0-19
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
-git | 1:2.49.0-1
-git-man | 1:2.49.0-1
-gpg | 2.4.7-19
-gpg-agent | 2.4.7-19
-gpgconf | 2.4.7-19
+git | 1:2.49.0-2
+git-man | 1:2.49.0-2
+gpg | 2.4.7-21
+gpg-agent | 2.4.7-21
+gpgconf | 2.4.7-21
 grep | 3.11-4
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-5
+jq | 1.7.1-6
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.1
 libarchive13t64 | 3.7.4-3
@@ -380,7 +382,7 @@ liberror-perl | 0.17030-1
 libexpat1 | 2.7.1-1
 libffi8 | 3.4.8-2
 libfmt10 | 10.1.1+ds1-4
-libgcc-13-dev | 13.3.0-16
+libgcc-13-dev | 13.3.0-17
 libgcc-s1 | 14.2.0-19
 libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
@@ -398,7 +400,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-5
+libjq1 | 1.7.1-6
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -406,7 +408,7 @@ libkrb5-3 | 1.21.3-5
 libkrb5support0 | 1.21.3-5
 libksba8 | 1.6.7-2+b1
 liblastlog2-2 | 2.41-5
-libldap2 | 2.6.9+dfsg-2
+libldap2 | 2.6.10+dfsg-1
 liblsan0 | 14.2.0-19
 liblz4-1 | 1.10.0-4
 liblzma5 | 5.8.1-1
@@ -449,8 +451,8 @@ libsframe1 | 2.44-3
 libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-4
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.5.0-1
-libstdc++-13-dev | 13.3.0-16
+libssl3t64 | 3.5.0-2
+libstdc++-13-dev | 13.3.0-17
 libstdc++6 | 14.2.0-19
 libsystemd0 | 257.5-2
 libtasn1-6 | 4.20.0-2
@@ -466,7 +468,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.29-1
+linux-libc-dev | 6.12.30-1
 login | 1:4.16.0-2+really2.41-5
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -476,8 +478,8 @@ mount | 2.41-5
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
 netbase | 6.5
-openssl | 3.5.0-1
-openssl-provider-legacy | 3.5.0-1
+openssl | 3.5.0-2
+openssl-provider-legacy | 3.5.0-2
 passwd | 1:4.17.4-2
 patch | 2.8-1
 perl | 5.40.1-3
@@ -497,7 +499,7 @@ python3-lxml | 5.4.0-1
 python3-markupsafe | 2.1.5-1+b3
 python3-minimal | 3.13.3-1
 python3-more-itertools | 10.7.0-1
-python3-pkg-resources | 78.1.0-1.2
+python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.2-1
@@ -535,9 +537,9 @@ curl | 8.13.0-5
 g++-12 | 12.4.0-7
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
-git | 1:2.49.0-1
-gpg | 2.4.7-19
-gpg-agent | 2.4.7-19
+git | 1:2.49.0-2
+gpg | 2.4.7-21
+gpg-agent | 2.4.7-21
 intel-sde* | 9.53.0
 libbz2-dev | 1.0.8-6
 make | 4.4.1-2
@@ -582,17 +584,17 @@ gcc-12-base | 12.4.0-7
 gcc-14-base | 14.2.0-19
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
-git | 1:2.49.0-1
-git-man | 1:2.49.0-1
-gpg | 2.4.7-19
-gpg-agent | 2.4.7-19
-gpgconf | 2.4.7-19
+git | 1:2.49.0-2
+git-man | 1:2.49.0-2
+gpg | 2.4.7-21
+gpg-agent | 2.4.7-21
+gpgconf | 2.4.7-21
 grep | 3.11-4
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-5
+jq | 1.7.1-6
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.1
 libarchive13t64 | 3.7.4-3
@@ -645,7 +647,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-5
+libjq1 | 1.7.1-6
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -653,7 +655,7 @@ libkrb5-3 | 1.21.3-5
 libkrb5support0 | 1.21.3-5
 libksba8 | 1.6.7-2+b1
 liblastlog2-2 | 2.41-5
-libldap2 | 2.6.9+dfsg-2
+libldap2 | 2.6.10+dfsg-1
 liblsan0 | 14.2.0-19
 liblz4-1 | 1.10.0-4
 liblzma5 | 5.8.1-1
@@ -696,7 +698,7 @@ libsframe1 | 2.44-3
 libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-4
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.5.0-1
+libssl3t64 | 3.5.0-2
 libstdc++-12-dev | 12.4.0-7
 libstdc++6 | 14.2.0-19
 libsystemd0 | 257.5-2
@@ -713,7 +715,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.29-1
+linux-libc-dev | 6.12.30-1
 login | 1:4.16.0-2+really2.41-5
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -723,8 +725,8 @@ mount | 2.41-5
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
 netbase | 6.5
-openssl | 3.5.0-1
-openssl-provider-legacy | 3.5.0-1
+openssl | 3.5.0-2
+openssl-provider-legacy | 3.5.0-2
 passwd | 1:4.17.4-2
 patch | 2.8-1
 perl | 5.40.1-3
@@ -744,7 +746,7 @@ python3-lxml | 5.4.0-1
 python3-markupsafe | 2.1.5-1+b3
 python3-minimal | 3.13.3-1
 python3-more-itertools | 10.7.0-1
-python3-pkg-resources | 78.1.0-1.2
+python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.2-1
@@ -782,9 +784,9 @@ curl | 8.13.0-5
 g++-11 | 11.5.0-2
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
-git | 1:2.49.0-1
-gpg | 2.4.7-19
-gpg-agent | 2.4.7-19
+git | 1:2.49.0-2
+gpg | 2.4.7-21
+gpg-agent | 2.4.7-21
 intel-sde* | 9.53.0
 libbz2-dev | 1.0.8-6
 make | 4.4.1-2
@@ -829,17 +831,17 @@ gcc-11-base | 11.5.0-2
 gcc-14-base | 14.2.0-19
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
-git | 1:2.49.0-1
-git-man | 1:2.49.0-1
-gpg | 2.4.7-19
-gpg-agent | 2.4.7-19
-gpgconf | 2.4.7-19
+git | 1:2.49.0-2
+git-man | 1:2.49.0-2
+gpg | 2.4.7-21
+gpg-agent | 2.4.7-21
+gpgconf | 2.4.7-21
 grep | 3.11-4
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-5
+jq | 1.7.1-6
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.1
 libarchive13t64 | 3.7.4-3
@@ -892,7 +894,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-5
+libjq1 | 1.7.1-6
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -900,7 +902,7 @@ libkrb5-3 | 1.21.3-5
 libkrb5support0 | 1.21.3-5
 libksba8 | 1.6.7-2+b1
 liblastlog2-2 | 2.41-5
-libldap2 | 2.6.9+dfsg-2
+libldap2 | 2.6.10+dfsg-1
 liblsan0 | 14.2.0-19
 liblz4-1 | 1.10.0-4
 liblzma5 | 5.8.1-1
@@ -943,7 +945,7 @@ libsframe1 | 2.44-3
 libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-4
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.5.0-1
+libssl3t64 | 3.5.0-2
 libstdc++-11-dev | 11.5.0-2
 libstdc++6 | 14.2.0-19
 libsystemd0 | 257.5-2
@@ -960,7 +962,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.29-1
+linux-libc-dev | 6.12.30-1
 login | 1:4.16.0-2+really2.41-5
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -970,8 +972,8 @@ mount | 2.41-5
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
 netbase | 6.5
-openssl | 3.5.0-1
-openssl-provider-legacy | 3.5.0-1
+openssl | 3.5.0-2
+openssl-provider-legacy | 3.5.0-2
 passwd | 1:4.17.4-2
 patch | 2.8-1
 perl | 5.40.1-3
@@ -991,7 +993,7 @@ python3-lxml | 5.4.0-1
 python3-markupsafe | 2.1.5-1+b3
 python3-minimal | 3.13.3-1
 python3-more-itertools | 10.7.0-1
-python3-pkg-resources | 78.1.0-1.2
+python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.2-1
 python3-typeguard | 4.4.2-1
