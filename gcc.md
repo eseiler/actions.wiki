@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.11.2-2
 cmake | 3.31.6-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 g++-15 | 15.1.0-5
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -49,7 +49,7 @@ cmake-data | 3.31.6-2
 coreutils | 9.7-2
 cpp-15 | 15.1.0-5
 cpp-15-x86-64-linux-gnu | 15.1.0-5
-curl | 8.13.0-5
+curl | 8.14.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -103,8 +103,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44.50.20250528-1
 libctf0 | 2.44.50.20250528-1
-libcurl3t64-gnutls | 8.13.0-5
-libcurl4t64 | 8.13.0-5
+libcurl3t64-gnutls | 8.14.0-1
+libcurl4t64 | 8.14.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 liberror-perl | 0.17030-1
@@ -262,7 +262,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.11.2-2
 cmake | 3.31.6-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 g++-14 | 14.2.0-19
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -300,7 +300,7 @@ cmake-data | 3.31.6-2
 coreutils | 9.7-2
 cpp-14 | 14.2.0-19
 cpp-14-x86-64-linux-gnu | 14.2.0-19
-curl | 8.13.0-5
+curl | 8.14.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -353,8 +353,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0-5
-libcurl4t64 | 8.13.0-5
+libcurl3t64-gnutls | 8.14.0-1
+libcurl4t64 | 8.14.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 liberror-perl | 0.17030-1
@@ -512,7 +512,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.11.2-2
 cmake | 3.31.6-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 g++-13 | 13.3.0-17
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -550,7 +550,7 @@ cmake-data | 3.31.6-2
 coreutils | 9.7-2
 cpp-13 | 13.3.0-17
 cpp-13-x86-64-linux-gnu | 13.3.0-17
-curl | 8.13.0-5
+curl | 8.14.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -604,8 +604,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0-5
-libcurl4t64 | 8.13.0-5
+libcurl3t64-gnutls | 8.14.0-1
+libcurl4t64 | 8.14.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 liberror-perl | 0.17030-1
@@ -763,7 +763,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.11.2-2
 cmake | 3.31.6-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 g++-12 | 12.4.0-7
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -800,7 +800,7 @@ cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
 cpp-12 | 12.4.0-7
-curl | 8.13.0-5
+curl | 8.14.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -852,8 +852,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0-5
-libcurl4t64 | 8.13.0-5
+libcurl3t64-gnutls | 8.14.0-1
+libcurl4t64 | 8.14.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 liberror-perl | 0.17030-1
@@ -1010,7 +1010,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.11.2-2
 cmake | 3.31.6-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 g++-11 | 11.5.0-2
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -1047,7 +1047,7 @@ cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
 cpp-11 | 11.5.0-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -1099,8 +1099,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0-5
-libcurl4t64 | 8.13.0-5
+libcurl3t64-gnutls | 8.14.0-1
+libcurl4t64 | 8.14.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 liberror-perl | 0.17030-1

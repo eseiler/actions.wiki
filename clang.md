@@ -12,7 +12,7 @@ clang-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
 clang-format-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
 clang-tidy-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
 cmake | 3.31.6-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -60,7 +60,7 @@ clang-tools-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -121,8 +121,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0-5
-libcurl4t64 | 8.13.0-5
+libcurl3t64-gnutls | 8.14.0-1
+libcurl4t64 | 8.14.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
@@ -304,7 +304,7 @@ clang-19 | 1:19.1.7-3
 clang-format-19 | 1:19.1.7-3
 clang-tidy-19 | 1:19.1.7-3
 cmake | 3.31.6-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -352,7 +352,7 @@ clang-tools-19 | 1:19.1.7-3
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -413,8 +413,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0-5
-libcurl4t64 | 8.13.0-5
+libcurl3t64-gnutls | 8.14.0-1
+libcurl4t64 | 8.14.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
@@ -596,7 +596,7 @@ clang-18 | 1:18.1.8-18
 clang-format-18 | 1:18.1.8-18
 clang-tidy-18 | 1:18.1.8-18
 cmake | 3.31.6-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -644,7 +644,7 @@ clang-tools-18 | 1:18.1.8-18
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -705,8 +705,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0-5
-libcurl4t64 | 8.13.0-5
+libcurl3t64-gnutls | 8.14.0-1
+libcurl4t64 | 8.14.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
@@ -887,7 +887,7 @@ clang-17 | 1:17.0.6-21+b1
 clang-format-17 | 1:17.0.6-21+b1
 clang-tidy-17 | 1:17.0.6-21+b1
 cmake | 3.31.6-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -935,7 +935,7 @@ clang-tools-17 | 1:17.0.6-21+b1
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -993,8 +993,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0-5
-libcurl4t64 | 8.13.0-5
+libcurl3t64-gnutls | 8.14.0-1
+libcurl4t64 | 8.14.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
@@ -1175,7 +1175,7 @@ clang-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 clang-format-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 clang-tidy-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 cmake | 3.31.6-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -1223,7 +1223,7 @@ clang-tools-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -1285,8 +1285,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0-5
-libcurl4t64 | 8.13.0-5
+libcurl3t64-gnutls | 8.14.0-1
+libcurl4t64 | 8.14.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
@@ -1472,7 +1472,7 @@ clang-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 clang-format-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 clang-tidy-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 cmake | 3.31.6-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -1520,7 +1520,7 @@ clang-tools-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.13.0-5
+curl | 8.14.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -1582,8 +1582,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.13.0-5
-libcurl4t64 | 8.13.0-5
+libcurl3t64-gnutls | 8.14.0-1
+libcurl4t64 | 8.14.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
