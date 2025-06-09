@@ -12,7 +12,7 @@ clang-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
 clang-format-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
 clang-tidy-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
 cmake | 3.31.6-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -60,7 +60,7 @@ clang-tools-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -121,8 +121,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.14.0-1
-libcurl4t64 | 8.14.0-1
+libcurl3t64-gnutls | 8.14.1-1
+libcurl4t64 | 8.14.1-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
@@ -188,10 +188,10 @@ libperl5.40 | 5.40.1-3
 libpfm4 | 4.13.0+git99-gc5587f9-1
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
-libpython3-stdlib | 3.13.3-1
-libpython3.13 | 3.13.3-4
-libpython3.13-minimal | 3.13.3-4
-libpython3.13-stdlib | 3.13.3-4
+libpython3-stdlib | 3.13.4-1
+libpython3.13 | 3.13.4-1
+libpython3.13-minimal | 3.13.4-1
+libpython3.13-stdlib | 3.13.4-1
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -229,7 +229,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.30-1
+linux-libc-dev | 6.12.32-1
 lld-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
 llvm-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
 llvm-20-dev | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
@@ -254,7 +254,7 @@ perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
 pinentry-curses | 1.3.1-2
 procps | 2:4.0.4-8
-python3 | 3.13.3-1
+python3 | 3.13.4-1
 python3-argcomplete | 3.6.2-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
@@ -264,7 +264,7 @@ python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 5.4.0-1
 python3-markupsafe | 2.1.5-1+b3
-python3-minimal | 3.13.3-1
+python3-minimal | 3.13.4-1
 python3-more-itertools | 10.7.0-1
 python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
@@ -273,8 +273,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.3-4
-python3.13-minimal | 3.13.3-4
+python3.13 | 3.13.4-1
+python3.13-minimal | 3.13.4-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -304,7 +304,7 @@ clang-19 | 1:19.1.7-3
 clang-format-19 | 1:19.1.7-3
 clang-tidy-19 | 1:19.1.7-3
 cmake | 3.31.6-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -352,7 +352,7 @@ clang-tools-19 | 1:19.1.7-3
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -413,8 +413,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.14.0-1
-libcurl4t64 | 8.14.0-1
+libcurl3t64-gnutls | 8.14.1-1
+libcurl4t64 | 8.14.1-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
@@ -480,10 +480,10 @@ libperl5.40 | 5.40.1-3
 libpfm4 | 4.13.0+git99-gc5587f9-1
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
-libpython3-stdlib | 3.13.3-1
-libpython3.13 | 3.13.3-4
-libpython3.13-minimal | 3.13.3-4
-libpython3.13-stdlib | 3.13.3-4
+libpython3-stdlib | 3.13.4-1
+libpython3.13 | 3.13.4-1
+libpython3.13-minimal | 3.13.4-1
+libpython3.13-stdlib | 3.13.4-1
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -521,7 +521,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.30-1
+linux-libc-dev | 6.12.32-1
 lld-19 | 1:19.1.7-3
 llvm-19 | 1:19.1.7-3
 llvm-19-dev | 1:19.1.7-3
@@ -546,7 +546,7 @@ perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
 pinentry-curses | 1.3.1-2
 procps | 2:4.0.4-8
-python3 | 3.13.3-1
+python3 | 3.13.4-1
 python3-argcomplete | 3.6.2-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
@@ -556,7 +556,7 @@ python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 5.4.0-1
 python3-markupsafe | 2.1.5-1+b3
-python3-minimal | 3.13.3-1
+python3-minimal | 3.13.4-1
 python3-more-itertools | 10.7.0-1
 python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
@@ -565,8 +565,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.3-4
-python3.13-minimal | 3.13.3-4
+python3.13 | 3.13.4-1
+python3.13-minimal | 3.13.4-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -596,7 +596,7 @@ clang-18 | 1:18.1.8-18
 clang-format-18 | 1:18.1.8-18
 clang-tidy-18 | 1:18.1.8-18
 cmake | 3.31.6-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -644,7 +644,7 @@ clang-tools-18 | 1:18.1.8-18
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -705,8 +705,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.14.0-1
-libcurl4t64 | 8.14.0-1
+libcurl3t64-gnutls | 8.14.1-1
+libcurl4t64 | 8.14.1-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
@@ -772,10 +772,10 @@ libperl5.40 | 5.40.1-3
 libpfm4 | 4.13.0+git99-gc5587f9-1
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
-libpython3-stdlib | 3.13.3-1
-libpython3.13 | 3.13.3-4
-libpython3.13-minimal | 3.13.3-4
-libpython3.13-stdlib | 3.13.3-4
+libpython3-stdlib | 3.13.4-1
+libpython3.13 | 3.13.4-1
+libpython3.13-minimal | 3.13.4-1
+libpython3.13-stdlib | 3.13.4-1
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -813,7 +813,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.30-1
+linux-libc-dev | 6.12.32-1
 lld-18 | 1:18.1.8-18
 llvm-18 | 1:18.1.8-18
 llvm-18-dev | 1:18.1.8-18
@@ -838,7 +838,7 @@ perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
 pinentry-curses | 1.3.1-2
 procps | 2:4.0.4-8
-python3 | 3.13.3-1
+python3 | 3.13.4-1
 python3-argcomplete | 3.6.2-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
@@ -848,7 +848,7 @@ python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 5.4.0-1
 python3-markupsafe | 2.1.5-1+b3
-python3-minimal | 3.13.3-1
+python3-minimal | 3.13.4-1
 python3-more-itertools | 10.7.0-1
 python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
@@ -857,8 +857,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.3-4
-python3.13-minimal | 3.13.3-4
+python3.13 | 3.13.4-1
+python3.13-minimal | 3.13.4-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -887,7 +887,7 @@ clang-17 | 1:17.0.6-21+b1
 clang-format-17 | 1:17.0.6-21+b1
 clang-tidy-17 | 1:17.0.6-21+b1
 cmake | 3.31.6-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -935,7 +935,7 @@ clang-tools-17 | 1:17.0.6-21+b1
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -993,8 +993,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.14.0-1
-libcurl4t64 | 8.14.0-1
+libcurl3t64-gnutls | 8.14.1-1
+libcurl4t64 | 8.14.1-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
@@ -1060,10 +1060,10 @@ libperl5.40 | 5.40.1-3
 libpfm4 | 4.13.0+git99-gc5587f9-1
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
-libpython3-stdlib | 3.13.3-1
-libpython3.13 | 3.13.3-4
-libpython3.13-minimal | 3.13.3-4
-libpython3.13-stdlib | 3.13.3-4
+libpython3-stdlib | 3.13.4-1
+libpython3.13 | 3.13.4-1
+libpython3.13-minimal | 3.13.4-1
+libpython3.13-stdlib | 3.13.4-1
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -1101,7 +1101,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.30-1
+linux-libc-dev | 6.12.32-1
 lld-17 | 1:17.0.6-21+b1
 llvm-17 | 1:17.0.6-21+b1
 llvm-17-dev | 1:17.0.6-21+b1
@@ -1126,7 +1126,7 @@ perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
 pinentry-curses | 1.3.1-2
 procps | 2:4.0.4-8
-python3 | 3.13.3-1
+python3 | 3.13.4-1
 python3-argcomplete | 3.6.2-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
@@ -1136,7 +1136,7 @@ python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 5.4.0-1
 python3-markupsafe | 2.1.5-1+b3
-python3-minimal | 3.13.3-1
+python3-minimal | 3.13.4-1
 python3-more-itertools | 10.7.0-1
 python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
@@ -1145,8 +1145,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.3-4
-python3.13-minimal | 3.13.3-4
+python3.13 | 3.13.4-1
+python3.13-minimal | 3.13.4-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -1175,7 +1175,7 @@ clang-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 clang-format-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 clang-tidy-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 cmake | 3.31.6-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -1223,7 +1223,7 @@ clang-tools-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -1231,7 +1231,7 @@ debianutils | 5.22
 diffutils | 1:3.10-4
 dpkg | 1.22.19
 findutils | 4.10.0-3
-gcc-13-base | 13.3.0-17
+gcc-13-base | 13.4.0-1
 gcc-14-base | 14.2.0-19
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -1285,8 +1285,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.14.0-1
-libcurl4t64 | 8.14.0-1
+libcurl3t64-gnutls | 8.14.1-1
+libcurl4t64 | 8.14.1-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
@@ -1296,7 +1296,7 @@ libffi-dev | 3.4.8-2
 libffi8 | 3.4.8-2
 libfmt10 | 10.1.1+ds1-4
 libgc1 | 1:8.2.8-1
-libgcc-13-dev | 13.3.0-17
+libgcc-13-dev | 13.4.0-1
 libgcc-s1 | 14.2.0-19
 libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
@@ -1338,7 +1338,7 @@ libngtcp2-16 | 1.11.0-1
 libngtcp2-crypto-gnutls8 | 1.11.0-1
 libnpth0t64 | 1.8-3
 libnsl2 | 1.3.0-3+b3
-libobjc-13-dev | 13.3.0-17
+libobjc-13-dev | 13.4.0-1
 libobjc4 | 14.2.0-19
 libomp-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 libomp5-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -1353,12 +1353,12 @@ libperl5.40 | 5.40.1-3
 libpfm4 | 4.13.0+git99-gc5587f9-1
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
-libpython3-stdlib | 3.13.3-1
+libpython3-stdlib | 3.13.4-1
 libpython3.12-minimal | 3.12.10-1
 libpython3.12-stdlib | 3.12.10-1
 libpython3.12t64 | 3.12.10-1
-libpython3.13-minimal | 3.13.3-4
-libpython3.13-stdlib | 3.13.3-4
+libpython3.13-minimal | 3.13.4-1
+libpython3.13-stdlib | 3.13.4-1
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -1375,7 +1375,7 @@ libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-4
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.0-2
-libstdc++-13-dev | 13.3.0-17
+libstdc++-13-dev | 13.4.0-1
 libstdc++6 | 14.2.0-19
 libsystemd0 | 257.5-2
 libtasn1-6 | 4.20.0-2
@@ -1398,7 +1398,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.30-1
+linux-libc-dev | 6.12.32-1
 lld-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -1423,7 +1423,7 @@ perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
 pinentry-curses | 1.3.1-2
 procps | 2:4.0.4-8
-python3 | 3.13.3-1
+python3 | 3.13.4-1
 python3-argcomplete | 3.6.2-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
@@ -1433,7 +1433,7 @@ python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 5.4.0-1
 python3-markupsafe | 2.1.5-1+b3
-python3-minimal | 3.13.3-1
+python3-minimal | 3.13.4-1
 python3-more-itertools | 10.7.0-1
 python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
@@ -1442,8 +1442,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.3-4
-python3.13-minimal | 3.13.3-4
+python3.13 | 3.13.4-1
+python3.13-minimal | 3.13.4-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -1472,7 +1472,7 @@ clang-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 clang-format-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 clang-tidy-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 cmake | 3.31.6-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -1520,7 +1520,7 @@ clang-tools-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
 coreutils | 9.7-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -1528,7 +1528,7 @@ debianutils | 5.22
 diffutils | 1:3.10-4
 dpkg | 1.22.19
 findutils | 4.10.0-3
-gcc-13-base | 13.3.0-17
+gcc-13-base | 13.4.0-1
 gcc-14-base | 14.2.0-19
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -1582,8 +1582,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.14.0-1
-libcurl4t64 | 8.14.0-1
+libcurl3t64-gnutls | 8.14.1-1
+libcurl4t64 | 8.14.1-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 libedit2 | 3.1-20250104-1
@@ -1594,7 +1594,7 @@ libffi-dev | 3.4.8-2
 libffi8 | 3.4.8-2
 libfmt10 | 10.1.1+ds1-4
 libgc1 | 1:8.2.8-1
-libgcc-13-dev | 13.3.0-17
+libgcc-13-dev | 13.4.0-1
 libgcc-s1 | 14.2.0-19
 libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
@@ -1635,7 +1635,7 @@ libnghttp3-9 | 1.8.0-1
 libngtcp2-16 | 1.11.0-1
 libngtcp2-crypto-gnutls8 | 1.11.0-1
 libnpth0t64 | 1.8-3
-libobjc-13-dev | 13.3.0-17
+libobjc-13-dev | 13.4.0-1
 libobjc4 | 14.2.0-19
 libomp-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 libomp5-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
@@ -1650,9 +1650,9 @@ libperl5.40 | 5.40.1-3
 libpfm4 | 4.13.0+git99-gc5587f9-1
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
-libpython3-stdlib | 3.13.3-1
-libpython3.13-minimal | 3.13.3-4
-libpython3.13-stdlib | 3.13.3-4
+libpython3-stdlib | 3.13.4-1
+libpython3.13-minimal | 3.13.4-1
+libpython3.13-stdlib | 3.13.4-1
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -1669,7 +1669,7 @@ libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-4
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.0-2
-libstdc++-13-dev | 13.3.0-17
+libstdc++-13-dev | 13.4.0-1
 libstdc++6 | 14.2.0-19
 libsystemd0 | 257.5-2
 libtasn1-6 | 4.20.0-2
@@ -1690,7 +1690,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.30-1
+linux-libc-dev | 6.12.32-1
 lld-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
@@ -1715,7 +1715,7 @@ perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
 pinentry-curses | 1.3.1-2
 procps | 2:4.0.4-8
-python3 | 3.13.3-1
+python3 | 3.13.4-1
 python3-argcomplete | 3.6.2-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
@@ -1725,7 +1725,7 @@ python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 5.4.0-1
 python3-markupsafe | 2.1.5-1+b3
-python3-minimal | 3.13.3-1
+python3-minimal | 3.13.4-1
 python3-more-itertools | 10.7.0-1
 python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
@@ -1734,8 +1734,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.3-4
-python3.13-minimal | 3.13.3-4
+python3.13 | 3.13.4-1
+python3.13-minimal | 3.13.4-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2

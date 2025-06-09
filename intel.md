@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.11.2-2
 cmake | 3.31.6-2
-curl | 8.14.0-1
+curl | 8.14.1-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.49.0-2
@@ -50,7 +50,7 @@ cpp | 4:14.2.0-1
 cpp-14 | 14.2.0-19
 cpp-14-x86-64-linux-gnu | 14.2.0-19
 cpp-x86-64-linux-gnu | 4:14.2.0-1
-curl | 8.14.0-1
+curl | 8.14.1-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -132,8 +132,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
 libctf0 | 2.44-3
-libcurl3t64-gnutls | 8.14.0-1
-libcurl4t64 | 8.14.0-1
+libcurl3t64-gnutls | 8.14.1-1
+libcurl4t64 | 8.14.1-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.278
 liberror-perl | 0.17030-1
@@ -191,9 +191,9 @@ libpcre2-8-0 | 10.45-1
 libperl5.40 | 5.40.1-3
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
-libpython3-stdlib | 3.13.3-1
-libpython3.13-minimal | 3.13.3-4
-libpython3.13-stdlib | 3.13.3-4
+libpython3-stdlib | 3.13.4-1
+libpython3.13-minimal | 3.13.4-1
+libpython3.13-stdlib | 3.13.4-1
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -226,7 +226,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.30-1
+linux-libc-dev | 6.12.32-1
 login | 1:4.16.0-2+really2.41-5
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -245,7 +245,7 @@ perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
 pinentry-curses | 1.3.1-2
 procps | 2:4.0.4-8
-python3 | 3.13.3-1
+python3 | 3.13.4-1
 python3-argcomplete | 3.6.2-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
@@ -255,7 +255,7 @@ python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 5.4.0-1
 python3-markupsafe | 2.1.5-1+b3
-python3-minimal | 3.13.3-1
+python3-minimal | 3.13.4-1
 python3-more-itertools | 10.7.0-1
 python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
@@ -264,8 +264,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.3-4
-python3.13-minimal | 3.13.3-4
+python3.13 | 3.13.4-1
+python3.13-minimal | 3.13.4-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
