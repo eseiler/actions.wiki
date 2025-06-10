@@ -82,7 +82,7 @@ hostname | 3.25
 include-what-you-use* | 0.24
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-6
+jq | 1.8.0-1
 lib32gcc-s1 | 14.2.0-19
 lib32stdc++6 | 14.2.0-19
 libacl1 | 2.3.2-2+b1
@@ -149,7 +149,7 @@ libhwasan0 | 14.2.0-19
 libidn2-0 | 2.3.8-2
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-6
+libjq1 | 1.8.0-1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -374,7 +374,7 @@ hostname | 3.25
 include-what-you-use* | 0.23
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-6
+jq | 1.8.0-1
 lib32gcc-s1 | 14.2.0-19
 lib32stdc++6 | 14.2.0-19
 libacl1 | 2.3.2-2+b1
@@ -441,7 +441,7 @@ libhwasan0 | 14.2.0-19
 libidn2-0 | 2.3.8-2
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-6
+libjq1 | 1.8.0-1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -666,7 +666,7 @@ hostname | 3.25
 include-what-you-use* | 0.22
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-6
+jq | 1.8.0-1
 lib32gcc-s1 | 14.2.0-19
 lib32stdc++6 | 14.2.0-19
 libacl1 | 2.3.2-2+b1
@@ -733,7 +733,7 @@ libhwasan0 | 14.2.0-19
 libidn2-0 | 2.3.8-2
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-6
+libjq1 | 1.8.0-1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -957,7 +957,7 @@ hostname | 3.25
 include-what-you-use* | 0.21
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-6
+jq | 1.8.0-1
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.1
 libarchive13t64 | 3.7.4-3
@@ -1021,7 +1021,7 @@ libhwasan0 | 14.2.0-19
 libidn2-0 | 2.3.8-2
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-6
+libjq1 | 1.8.0-1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -1246,7 +1246,7 @@ hostname | 3.25
 include-what-you-use* | 0.20
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-6
+jq | 1.8.0-1
 lib32gcc-s1 | 14.2.0-19
 lib32stdc++6 | 14.2.0-19
 libacl1 | 2.3.2-2+b1
@@ -1313,7 +1313,7 @@ libhwasan0 | 14.2.0-19
 libidn2-0 | 2.3.8-2
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-6
+libjq1 | 1.8.0-1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -1543,7 +1543,7 @@ hostname | 3.25
 include-what-you-use* | 0.19
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-6
+jq | 1.8.0-1
 lib32gcc-s1 | 14.2.0-19
 lib32stdc++6 | 14.2.0-19
 libacl1 | 2.3.2-2+b1
@@ -1611,7 +1611,7 @@ libhwasan0 | 14.2.0-19
 libidn2-0 | 2.3.8-2
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-6
+libjq1 | 1.8.0-1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6

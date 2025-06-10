@@ -75,7 +75,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-6
+jq | 1.8.0-1
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.1
 libarchive13t64 | 3.7.4-3
@@ -129,7 +129,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 15.1.0-5
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-6
+libjq1 | 1.8.0-1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -325,7 +325,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-6
+jq | 1.8.0-1
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.1
 libarchive13t64 | 3.7.4-3
@@ -379,7 +379,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-6
+libjq1 | 1.8.0-1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -576,7 +576,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-6
+jq | 1.8.0-1
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.1
 libarchive13t64 | 3.7.4-3
@@ -630,7 +630,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-6
+libjq1 | 1.8.0-1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -824,7 +824,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-6
+jq | 1.8.0-1
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.1
 libarchive13t64 | 3.7.4-3
@@ -877,7 +877,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-6
+libjq1 | 1.8.0-1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -1071,7 +1071,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.7.1-6
+jq | 1.8.0-1
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.1
 libarchive13t64 | 3.7.4-3
@@ -1124,7 +1124,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.7.1-6
+libjq1 | 1.8.0-1
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
