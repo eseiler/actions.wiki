@@ -33,7 +33,7 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 <!-- CONTENT:START (./intel/installed_packages.version) -->
 Package | Version
 --- | ---
-apt | 3.0.1
+apt | 3.0.2
 base-files | 13.8
 base-passwd | 3.6.7
 bash | 5.2.37-2+b2
@@ -45,7 +45,7 @@ ca-certificates | 20250419
 ccache | 4.11.2-2
 cmake | 3.31.6-2
 cmake-data | 3.31.6-2
-coreutils | 9.7-2
+coreutils | 9.7-3
 cpp | 4:14.2.0-1
 cpp-14 | 14.2.0-19
 cpp-14-x86-64-linux-gnu | 14.2.0-19
@@ -54,9 +54,9 @@ curl | 8.14.1-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
-debianutils | 5.22
+debianutils | 5.23.1
 diffutils | 1:3.10-4
-dpkg | 1.22.19
+dpkg | 1.22.20
 findutils | 4.10.0-3
 g++ | 4:14.2.0-1
 g++-14 | 14.2.0-19
@@ -106,7 +106,7 @@ intel-oneapi-umf-0.9 | 0.9.1-6
 intel-sde* | 9.53.0
 jq | 1.8.0-1
 libacl1 | 2.3.2-2+b1
-libapt-pkg7.0 | 3.0.1
+libapt-pkg7.0 | 3.0.2
 libarchive13t64 | 3.7.4-3
 libasan8 | 14.2.0-19
 libassuan9 | 3.0.2-2
@@ -125,9 +125,9 @@ libc-dev-bin | 2.41-8
 libc6 | 2.41-8
 libc6-dev | 2.41-8
 libcap-ng0 | 0.8.5-4+b1
-libcap2 | 1:2.75-7
+libcap2 | 1:2.75-8
 libcc1-0 | 14.2.0-19
-libcom-err2 | 1.47.2-1+b1
+libcom-err2 | 1.47.2-2
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
@@ -207,17 +207,17 @@ libsemanage2 | 3.8.1-1
 libsepol2 | 3.8.1-1
 libsframe1 | 2.44-3
 libsmartcols1 | 2.41-5
-libsqlite3-0 | 3.46.1-4
+libsqlite3-0 | 3.46.1-6
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.0-2
 libstdc++-14-dev | 14.2.0-19
 libstdc++6 | 14.2.0-19
-libsystemd0 | 257.5-2
+libsystemd0 | 257.6-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20250216-2
 libtsan2 | 14.2.0-19
 libubsan1 | 14.2.0-19
-libudev1 | 257.5-2
+libudev1 | 257.6-1
 libunistring5 | 1.3-2
 libuuid1 | 2.41-5
 libuv1t64 | 1.50.0-2
@@ -269,7 +269,7 @@ python3.13-minimal | 3.13.4-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
-sqv | 1.3.0-2
+sqv | 1.3.0-3
 sysvinit-utils | 3.14-4
 tar | 1.35+dfsg-3.1
 tzdata | 2025b-3
