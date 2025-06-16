@@ -98,7 +98,7 @@ libc6-dev | 2.41-8
 libcap-ng0 | 0.8.5-4+b1
 libcap2 | 1:2.75-8
 libcc1-0 | 15.1.0-7
-libcom-err2 | 1.47.2-2
+libcom-err2 | 1.47.2-3
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44.50.20250528-1
@@ -163,8 +163,8 @@ libperl5.40 | 5.40.1-3
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.4-1
-libpython3.13-minimal | 3.13.4-1
-libpython3.13-stdlib | 3.13.4-1
+libpython3.13-minimal | 3.13.5-1
+libpython3.13-stdlib | 3.13.5-1
 libquadmath0 | 15.1.0-7
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -235,8 +235,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.4-1
-python3.13-minimal | 3.13.4-1
+python3.13 | 3.13.5-1
+python3.13-minimal | 3.13.5-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -348,7 +348,7 @@ libc6-dev | 2.41-8
 libcap-ng0 | 0.8.5-4+b1
 libcap2 | 1:2.75-8
 libcc1-0 | 14.2.0-19
-libcom-err2 | 1.47.2-2
+libcom-err2 | 1.47.2-3
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
@@ -413,8 +413,8 @@ libperl5.40 | 5.40.1-3
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.4-1
-libpython3.13-minimal | 3.13.4-1
-libpython3.13-stdlib | 3.13.4-1
+libpython3.13-minimal | 3.13.5-1
+libpython3.13-stdlib | 3.13.5-1
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -485,8 +485,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.4-1
-python3.13-minimal | 3.13.4-1
+python3.13 | 3.13.5-1
+python3.13-minimal | 3.13.5-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -599,7 +599,7 @@ libc6-dev | 2.41-8
 libcap-ng0 | 0.8.5-4+b1
 libcap2 | 1:2.75-8
 libcc1-0 | 14.2.0-19
-libcom-err2 | 1.47.2-2
+libcom-err2 | 1.47.2-3
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
@@ -664,8 +664,8 @@ libperl5.40 | 5.40.1-3
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.4-1
-libpython3.13-minimal | 3.13.4-1
-libpython3.13-stdlib | 3.13.4-1
+libpython3.13-minimal | 3.13.5-1
+libpython3.13-stdlib | 3.13.5-1
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -736,8 +736,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.4-1
-python3.13-minimal | 3.13.4-1
+python3.13 | 3.13.5-1
+python3.13-minimal | 3.13.5-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -847,7 +847,7 @@ libc6-dev | 2.41-8
 libcap-ng0 | 0.8.5-4+b1
 libcap2 | 1:2.75-8
 libcc1-0 | 14.2.0-19
-libcom-err2 | 1.47.2-2
+libcom-err2 | 1.47.2-3
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
@@ -911,8 +911,8 @@ libperl5.40 | 5.40.1-3
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.4-1
-libpython3.13-minimal | 3.13.4-1
-libpython3.13-stdlib | 3.13.4-1
+libpython3.13-minimal | 3.13.5-1
+libpython3.13-stdlib | 3.13.5-1
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -983,8 +983,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.4-1
-python3.13-minimal | 3.13.4-1
+python3.13 | 3.13.5-1
+python3.13-minimal | 3.13.5-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -1094,7 +1094,7 @@ libc6-dev | 2.41-8
 libcap-ng0 | 0.8.5-4+b1
 libcap2 | 1:2.75-8
 libcc1-0 | 14.2.0-19
-libcom-err2 | 1.47.2-2
+libcom-err2 | 1.47.2-3
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.44-3
@@ -1158,8 +1158,8 @@ libperl5.40 | 5.40.1-3
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.4-1
-libpython3.13-minimal | 3.13.4-1
-libpython3.13-stdlib | 3.13.4-1
+libpython3.13-minimal | 3.13.5-1
+libpython3.13-stdlib | 3.13.5-1
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -1230,8 +1230,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.4-1
-python3.13-minimal | 3.13.4-1
+python3.13 | 3.13.5-1
+python3.13-minimal | 3.13.5-1
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
