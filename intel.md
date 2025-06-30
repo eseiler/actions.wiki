@@ -20,7 +20,7 @@ intel-sde* | 9.53.0
 libbz2-dev | 1.0.8-6
 libstdc++-14-dev | 14.2.0-19
 make | 4.4.1-2
-patch | 2.8-1
+patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-1
 yq | 3.4.3-2
@@ -79,10 +79,10 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-oneapi-common-licensing-2025.0 | 2025.0.1-15
-intel-oneapi-common-licensing-2025.1 | 2025.1.0-359
+intel-oneapi-common-licensing-2025.2 | 2025.2.0-377
 intel-oneapi-common-oneapi-vars-2025.0 | 2025.0.1-15
-intel-oneapi-common-oneapi-vars-2025.1 | 2025.1.0-359
-intel-oneapi-common-vars | 2025.1.0-359
+intel-oneapi-common-oneapi-vars-2025.2 | 2025.2.0-377
+intel-oneapi-common-vars | 2025.2.0-377
 intel-oneapi-compiler-cpp-eclipse-cfg-2025.0 | 2025.0.4-1519
 intel-oneapi-compiler-dpcpp-cpp-2025.0 | 2025.0.4-1519
 intel-oneapi-compiler-dpcpp-cpp-common-2025.0 | 2025.0.4-1519
@@ -192,8 +192,8 @@ libperl5.40 | 5.40.1-3
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.4-1
-libpython3.13-minimal | 3.13.5-1
-libpython3.13-stdlib | 3.13.5-1
+libpython3.13-minimal | 3.13.5-2
+libpython3.13-stdlib | 3.13.5-2
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -239,7 +239,7 @@ netbase | 6.5
 openssl | 3.5.0-2
 openssl-provider-legacy | 3.5.0-2
 passwd | 1:4.17.4-2
-patch | 2.8-1
+patch | 2.8-2
 perl | 5.40.1-3
 perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
@@ -264,8 +264,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.5-1
-python3.13-minimal | 3.13.5-1
+python3.13 | 3.13.5-2
+python3.13-minimal | 3.13.5-2
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2

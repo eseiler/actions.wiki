@@ -29,7 +29,7 @@ lld-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
 llvm-20 | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
 llvm-20-dev | 1:20.1.6\~++20250514063106+1e4d39e07757-1\~exp1\~20250514183231.121
 make | 4.4.1-2
-patch | 2.8-1
+patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-1
 yq | 3.4.3-2
@@ -187,9 +187,9 @@ libpfm4 | 4.13.0+git99-gc5587f9-1
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.4-1
-libpython3.13 | 3.13.5-1
-libpython3.13-minimal | 3.13.5-1
-libpython3.13-stdlib | 3.13.5-1
+libpython3.13 | 3.13.5-2
+libpython3.13-minimal | 3.13.5-2
+libpython3.13-stdlib | 3.13.5-2
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -246,7 +246,7 @@ netbase | 6.5
 openssl | 3.5.0-2
 openssl-provider-legacy | 3.5.0-2
 passwd | 1:4.17.4-2
-patch | 2.8-1
+patch | 2.8-2
 perl | 5.40.1-3
 perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
@@ -271,8 +271,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.5-1
-python3.13-minimal | 3.13.5-1
+python3.13 | 3.13.5-2
+python3.13-minimal | 3.13.5-2
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -319,7 +319,7 @@ lld-19 | 1:19.1.7-3+b1
 llvm-19 | 1:19.1.7-3+b1
 llvm-19-dev | 1:19.1.7-3+b1
 make | 4.4.1-2
-patch | 2.8-1
+patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-1
 yq | 3.4.3-2
@@ -477,9 +477,9 @@ libpfm4 | 4.13.0+git99-gc5587f9-1
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.4-1
-libpython3.13 | 3.13.5-1
-libpython3.13-minimal | 3.13.5-1
-libpython3.13-stdlib | 3.13.5-1
+libpython3.13 | 3.13.5-2
+libpython3.13-minimal | 3.13.5-2
+libpython3.13-stdlib | 3.13.5-2
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -536,7 +536,7 @@ netbase | 6.5
 openssl | 3.5.0-2
 openssl-provider-legacy | 3.5.0-2
 passwd | 1:4.17.4-2
-patch | 2.8-1
+patch | 2.8-2
 perl | 5.40.1-3
 perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
@@ -561,8 +561,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.5-1
-python3.13-minimal | 3.13.5-1
+python3.13 | 3.13.5-2
+python3.13-minimal | 3.13.5-2
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -609,7 +609,7 @@ lld-18 | 1:18.1.8-18+b1
 llvm-18 | 1:18.1.8-18+b1
 llvm-18-dev | 1:18.1.8-18+b1
 make | 4.4.1-2
-patch | 2.8-1
+patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-1
 yq | 3.4.3-2
@@ -767,9 +767,9 @@ libpfm4 | 4.13.0+git99-gc5587f9-1
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.4-1
-libpython3.13 | 3.13.5-1
-libpython3.13-minimal | 3.13.5-1
-libpython3.13-stdlib | 3.13.5-1
+libpython3.13 | 3.13.5-2
+libpython3.13-minimal | 3.13.5-2
+libpython3.13-stdlib | 3.13.5-2
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -826,7 +826,7 @@ netbase | 6.5
 openssl | 3.5.0-2
 openssl-provider-legacy | 3.5.0-2
 passwd | 1:4.17.4-2
-patch | 2.8-1
+patch | 2.8-2
 perl | 5.40.1-3
 perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
@@ -851,8 +851,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.5-1
-python3.13-minimal | 3.13.5-1
+python3.13 | 3.13.5-2
+python3.13-minimal | 3.13.5-2
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -898,7 +898,7 @@ lld-17 | 1:17.0.6-22+b2
 llvm-17 | 1:17.0.6-22+b2
 llvm-17-dev | 1:17.0.6-22+b2
 make | 4.4.1-2
-patch | 2.8-1
+patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-1
 yq | 3.4.3-2
@@ -1053,9 +1053,9 @@ libpfm4 | 4.13.0+git99-gc5587f9-1
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.4-1
-libpython3.13 | 3.13.5-1
-libpython3.13-minimal | 3.13.5-1
-libpython3.13-stdlib | 3.13.5-1
+libpython3.13 | 3.13.5-2
+libpython3.13-minimal | 3.13.5-2
+libpython3.13-stdlib | 3.13.5-2
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -1112,7 +1112,7 @@ netbase | 6.5
 openssl | 3.5.0-2
 openssl-provider-legacy | 3.5.0-2
 passwd | 1:4.17.4-2
-patch | 2.8-1
+patch | 2.8-2
 perl | 5.40.1-3
 perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
@@ -1137,8 +1137,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.5-1
-python3.13-minimal | 3.13.5-1
+python3.13 | 3.13.5-2
+python3.13-minimal | 3.13.5-2
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -1184,7 +1184,7 @@ lld-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 make | 4.4.1-2
-patch | 2.8-1
+patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-1
 yq | 3.4.3-2
@@ -1347,8 +1347,8 @@ libpython3-stdlib | 3.13.4-1
 libpython3.12-minimal | 3.12.10-1
 libpython3.12-stdlib | 3.12.10-1
 libpython3.12t64 | 3.12.10-1
-libpython3.13-minimal | 3.13.5-1
-libpython3.13-stdlib | 3.13.5-1
+libpython3.13-minimal | 3.13.5-2
+libpython3.13-stdlib | 3.13.5-2
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -1407,7 +1407,7 @@ netbase | 6.5
 openssl | 3.5.0-2
 openssl-provider-legacy | 3.5.0-2
 passwd | 1:4.17.4-2
-patch | 2.8-1
+patch | 2.8-2
 perl | 5.40.1-3
 perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
@@ -1432,8 +1432,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.5-1
-python3.13-minimal | 3.13.5-1
+python3.13 | 3.13.5-2
+python3.13-minimal | 3.13.5-2
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -1479,7 +1479,7 @@ lld-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 make | 4.4.1-2
-patch | 2.8-1
+patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-1
 yq | 3.4.3-2
@@ -1639,8 +1639,8 @@ libpfm4 | 4.13.0+git99-gc5587f9-1
 libproc2-0 | 2:4.0.4-8
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.4-1
-libpython3.13-minimal | 3.13.5-1
-libpython3.13-stdlib | 3.13.5-1
+libpython3.13-minimal | 3.13.5-2
+libpython3.13-stdlib | 3.13.5-2
 libquadmath0 | 14.2.0-19
 libreadline8t64 | 8.2-6
 librhash1 | 1.4.6-1
@@ -1697,7 +1697,7 @@ netbase | 6.5
 openssl | 3.5.0-2
 openssl-provider-legacy | 3.5.0-2
 passwd | 1:4.17.4-2
-patch | 2.8-1
+patch | 2.8-2
 perl | 5.40.1-3
 perl-base | 5.40.1-3
 perl-modules-5.40 | 5.40.1-3
@@ -1722,8 +1722,8 @@ python3-typeguard | 4.4.2-1
 python3-typing-extensions | 4.13.2-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-1+b2
-python3.13 | 3.13.5-1
-python3.13-minimal | 3.13.5-1
+python3.13 | 3.13.5-2
+python3.13-minimal | 3.13.5-2
 readline-common | 8.2-6
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
