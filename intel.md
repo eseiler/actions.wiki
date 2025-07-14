@@ -104,7 +104,7 @@ intel-oneapi-tbb-devel-2022.0 | 2022.0.0-402
 intel-oneapi-tcm-1.2 | 1.2.0-589
 intel-oneapi-umf-0.9 | 0.9.1-6
 intel-sde* | 9.53.0
-jq | 1.8.0-1
+jq | 1.8.1-3
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.3
 libarchive13t64 | 3.7.4-3
@@ -146,7 +146,7 @@ libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
 libgdbm6t64 | 1.24-2
 libgmp10 | 2:6.3.0+dfsg-3
-libgnutls30t64 | 3.8.9-2
+libgnutls30t64 | 3.8.9-3
 libgomp1 | 14.2.0-19
 libgpg-error0 | 1.51-4
 libgprofng0 | 2.44-3
@@ -158,7 +158,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.8.0-1
+libjq1 | 1.8.1-3
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -209,7 +209,7 @@ libsframe1 | 2.44-3
 libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-6
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.5.0-2
+libssl3t64 | 3.5.1-1
 libstdc++-14-dev | 14.2.0-19
 libstdc++6 | 14.2.0-19
 libsystemd0 | 257.7-1
@@ -226,7 +226,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.35-1
+linux-libc-dev | 6.12.37-1
 login | 1:4.16.0-2+really2.41-5
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -236,8 +236,8 @@ mount | 2.41-5
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
 netbase | 6.5
-openssl | 3.5.0-2
-openssl-provider-legacy | 3.5.0-2
+openssl | 3.5.1-1
+openssl-provider-legacy | 3.5.1-1
 passwd | 1:4.17.4-2
 patch | 2.8-2
 perl | 5.40.1-5

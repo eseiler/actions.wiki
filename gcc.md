@@ -36,11 +36,11 @@ apt | 3.0.3
 base-files | 13.8
 base-passwd | 3.6.7
 bash | 5.2.37-2+b3
-binutils | 2.44.50.20250528-1
-binutils-common | 2.44.50.20250528-1
+binutils | 2.44.50.20250707-1
+binutils-common | 2.44.50.20250707-1
 binutils-gold | 2.44-2
 binutils-gold-x86-64-linux-gnu | 2.44-2
-binutils-x86-64-linux-gnu | 2.44.50.20250528-1
+binutils-x86-64-linux-gnu | 2.44.50.20250707-1
 bsdutils | 1:2.41-5
 ca-certificates | 20250419
 ccache | 4.11.2-2
@@ -75,7 +75,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.8.0-1
+jq | 1.8.1-3
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.3
 libarchive13t64 | 3.7.4-3
@@ -85,7 +85,7 @@ libatomic1 | 15.1.0-8
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.0.2-2
 libaudit1 | 1:4.0.2-2+b2
-libbinutils | 2.44.50.20250528-1
+libbinutils | 2.44.50.20250707-1
 libblkid1 | 2.41-5
 libbrotli1 | 1.1.0-2+b7
 libbsd0 | 0.12.2-2
@@ -101,8 +101,8 @@ libcc1-0 | 15.1.0-8
 libcom-err2 | 1.47.2-3+b1
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
-libctf-nobfd0 | 2.44.50.20250528-1
-libctf0 | 2.44.50.20250528-1
+libctf-nobfd0 | 2.44.50.20250707-1
+libctf0 | 2.44.50.20250707-1
 libcurl3t64-gnutls | 8.14.1-2
 libcurl4t64 | 8.14.1-2
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -117,10 +117,10 @@ libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
 libgdbm6t64 | 1.24-2
 libgmp10 | 2:6.3.0+dfsg-3
-libgnutls30t64 | 3.8.9-2
+libgnutls30t64 | 3.8.9-3
 libgomp1 | 15.1.0-8
 libgpg-error0 | 1.51-4
-libgprofng0 | 2.44.50.20250528-1
+libgprofng0 | 2.44.50.20250707-1
 libgssapi-krb5-2 | 1.21.3-5
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.1-1
@@ -129,7 +129,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 15.1.0-8
 libjansson4 | 2.14-2+b3
-libjq1 | 1.8.0-1
+libjq1 | 1.8.1-3
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -176,11 +176,11 @@ libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
 libsemanage2 | 3.8.1-1
 libsepol2 | 3.8.1-1
-libsframe1 | 2.44.50.20250528-1
+libsframe1 | 2.44.50.20250707-1
 libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-6
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.5.0-2
+libssl3t64 | 3.5.1-1
 libstdc++-15-dev | 15.1.0-8
 libstdc++6 | 15.1.0-8
 libsystemd0 | 257.7-1
@@ -197,7 +197,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.35-1
+linux-libc-dev | 6.12.37-1
 login | 1:4.16.0-2+really2.41-5
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -207,8 +207,8 @@ mount | 2.41-5
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
 netbase | 6.5
-openssl | 3.5.0-2
-openssl-provider-legacy | 3.5.0-2
+openssl | 3.5.1-1
+openssl-provider-legacy | 3.5.1-1
 passwd | 1:4.17.4-2
 patch | 2.8-2
 perl | 5.40.1-5
@@ -325,7 +325,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.8.0-1
+jq | 1.8.1-3
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.3
 libarchive13t64 | 3.7.4-3
@@ -367,7 +367,7 @@ libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
 libgdbm6t64 | 1.24-2
 libgmp10 | 2:6.3.0+dfsg-3
-libgnutls30t64 | 3.8.9-2
+libgnutls30t64 | 3.8.9-3
 libgomp1 | 14.2.0-19
 libgpg-error0 | 1.51-4
 libgprofng0 | 2.44-3
@@ -379,7 +379,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.8.0-1
+libjq1 | 1.8.1-3
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -430,7 +430,7 @@ libsframe1 | 2.44-3
 libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-6
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.5.0-2
+libssl3t64 | 3.5.1-1
 libstdc++-14-dev | 14.2.0-19
 libstdc++6 | 14.2.0-19
 libsystemd0 | 257.7-1
@@ -447,7 +447,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.35-1
+linux-libc-dev | 6.12.37-1
 login | 1:4.16.0-2+really2.41-5
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -457,8 +457,8 @@ mount | 2.41-5
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
 netbase | 6.5
-openssl | 3.5.0-2
-openssl-provider-legacy | 3.5.0-2
+openssl | 3.5.1-1
+openssl-provider-legacy | 3.5.1-1
 passwd | 1:4.17.4-2
 patch | 2.8-2
 perl | 5.40.1-5
@@ -576,7 +576,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.8.0-1
+jq | 1.8.1-3
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.3
 libarchive13t64 | 3.7.4-3
@@ -618,7 +618,7 @@ libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
 libgdbm6t64 | 1.24-2
 libgmp10 | 2:6.3.0+dfsg-3
-libgnutls30t64 | 3.8.9-2
+libgnutls30t64 | 3.8.9-3
 libgomp1 | 14.2.0-19
 libgpg-error0 | 1.51-4
 libgprofng0 | 2.44-3
@@ -630,7 +630,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.8.0-1
+libjq1 | 1.8.1-3
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -681,7 +681,7 @@ libsframe1 | 2.44-3
 libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-6
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.5.0-2
+libssl3t64 | 3.5.1-1
 libstdc++-13-dev | 13.4.0-1
 libstdc++6 | 14.2.0-19
 libsystemd0 | 257.7-1
@@ -698,7 +698,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.35-1
+linux-libc-dev | 6.12.37-1
 login | 1:4.16.0-2+really2.41-5
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -708,8 +708,8 @@ mount | 2.41-5
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
 netbase | 6.5
-openssl | 3.5.0-2
-openssl-provider-legacy | 3.5.0-2
+openssl | 3.5.1-1
+openssl-provider-legacy | 3.5.1-1
 passwd | 1:4.17.4-2
 patch | 2.8-2
 perl | 5.40.1-5
@@ -824,7 +824,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.8.0-1
+jq | 1.8.1-3
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.3
 libarchive13t64 | 3.7.4-3
@@ -866,7 +866,7 @@ libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
 libgdbm6t64 | 1.24-2
 libgmp10 | 2:6.3.0+dfsg-3
-libgnutls30t64 | 3.8.9-2
+libgnutls30t64 | 3.8.9-3
 libgomp1 | 14.2.0-19
 libgpg-error0 | 1.51-4
 libgprofng0 | 2.44-3
@@ -877,7 +877,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.8.0-1
+libjq1 | 1.8.1-3
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -928,7 +928,7 @@ libsframe1 | 2.44-3
 libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-6
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.5.0-2
+libssl3t64 | 3.5.1-1
 libstdc++-12-dev | 12.4.0-8
 libstdc++6 | 14.2.0-19
 libsystemd0 | 257.7-1
@@ -945,7 +945,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.35-1
+linux-libc-dev | 6.12.37-1
 login | 1:4.16.0-2+really2.41-5
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -955,8 +955,8 @@ mount | 2.41-5
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
 netbase | 6.5
-openssl | 3.5.0-2
-openssl-provider-legacy | 3.5.0-2
+openssl | 3.5.1-1
+openssl-provider-legacy | 3.5.1-1
 passwd | 1:4.17.4-2
 patch | 2.8-2
 perl | 5.40.1-5
@@ -1071,7 +1071,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.68
 intel-sde* | 9.53.0
-jq | 1.8.0-1
+jq | 1.8.1-3
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.0.3
 libarchive13t64 | 3.7.4-3
@@ -1113,7 +1113,7 @@ libgcrypt20 | 1.11.0-7
 libgdbm-compat4t64 | 1.24-2
 libgdbm6t64 | 1.24-2
 libgmp10 | 2:6.3.0+dfsg-3
-libgnutls30t64 | 3.8.9-2
+libgnutls30t64 | 3.8.9-3
 libgomp1 | 14.2.0-19
 libgpg-error0 | 1.51-4
 libgprofng0 | 2.44-3
@@ -1124,7 +1124,7 @@ libidn2-0 | 2.3.8-2
 libisl23 | 0.27-1
 libitm1 | 14.2.0-19
 libjansson4 | 2.14-2+b3
-libjq1 | 1.8.0-1
+libjq1 | 1.8.1-3
 libjsoncpp26 | 1.9.6-3
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -1175,7 +1175,7 @@ libsframe1 | 2.44-3
 libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-6
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.5.0-2
+libssl3t64 | 3.5.1-1
 libstdc++-11-dev | 11.5.0-2
 libstdc++6 | 14.2.0-19
 libsystemd0 | 257.7-1
@@ -1192,7 +1192,7 @@ libxslt1.1 | 1.1.35-1.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1
-linux-libc-dev | 6.12.35-1
+linux-libc-dev | 6.12.37-1
 login | 1:4.16.0-2+really2.41-5
 login.defs | 1:4.17.4-2
 make | 4.4.1-2
@@ -1202,8 +1202,8 @@ mount | 2.41-5
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
 netbase | 6.5
-openssl | 3.5.0-2
-openssl-provider-legacy | 3.5.0-2
+openssl | 3.5.1-1
+openssl-provider-legacy | 3.5.1-1
 passwd | 1:4.17.4-2
 patch | 2.8-2
 perl | 5.40.1-5
