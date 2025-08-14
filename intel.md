@@ -34,9 +34,9 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 Package | Version
 --- | ---
 apt | 3.0.3
-base-files | 13.8
+base-files | 14
 base-passwd | 3.6.7
-bash | 5.2.37-2+b3
+bash | 5.2.37-2+b5
 binutils | 2.45-3
 binutils-common | 2.45-3
 binutils-gold | 2.44-2
@@ -56,7 +56,7 @@ curl | 8.15.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
-debianutils | 5.23.1
+debianutils | 5.23.2
 diffutils | 1:3.10-4
 dpkg | 1.22.21
 findutils | 4.10.0-3
@@ -128,7 +128,7 @@ libc-dev-bin | 2.41-12
 libc6 | 2.41-12
 libc6-dev | 2.41-12
 libcap-ng0 | 0.8.5-4+b1
-libcap2 | 1:2.75-9
+libcap2 | 1:2.75-10+b1
 libcc1-0 | 15.2.0-1
 libcom-err2 | 1.47.2-3+b3
 libcrypt-dev | 1:4.4.38-1
@@ -210,7 +210,7 @@ libsemanage2 | 3.8.1-1
 libsepol2 | 3.8.1-1
 libsframe2 | 2.45-3
 libsmartcols1 | 2.41-5
-libsqlite3-0 | 3.46.1-6
+libsqlite3-0 | 3.46.1-7
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.2-1
 libstdc++-14-dev | 14.3.0-5
@@ -225,7 +225,8 @@ libunistring5 | 1.3-2
 libuuid1 | 2.41-5
 libuv1t64 | 1.50.0-2
 libxml2 | 2.12.7+dfsg+really2.9.14-2.1
-libxslt1.1 | 1.1.35-1.2
+libxml2-16 | 2.14.5+dfsg-0.1
+libxslt1.1 | 1.1.43-0.1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1

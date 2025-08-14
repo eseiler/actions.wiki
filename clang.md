@@ -43,9 +43,9 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 Package | Version
 --- | ---
 apt | 3.0.3
-base-files | 13.8
+base-files | 14
 base-passwd | 3.6.7
-bash | 5.2.37-2+b3
+bash | 5.2.37-2+b5
 binutils | 2.45-3
 binutils-common | 2.45-3
 binutils-gold | 2.44-2
@@ -65,7 +65,7 @@ curl | 8.15.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
-debianutils | 5.23.1
+debianutils | 5.23.2
 diffutils | 1:3.10-4
 dpkg | 1.22.21
 findutils | 4.10.0-3
@@ -111,7 +111,7 @@ libc6 | 2.41-12
 libc6-dev | 2.41-12
 libc6-i386 | 2.41-12
 libcap-ng0 | 0.8.5-4+b1
-libcap2 | 1:2.75-9
+libcap2 | 1:2.75-10+b1
 libclang-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libclang-common-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libclang-cpp20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -162,6 +162,7 @@ libldap2 | 2.6.10+dfsg-1
 libllvm20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 liblsan0 | 15.2.0-1
 liblz4-1 | 1.10.0-4
+liblzma-dev | 5.8.1-1
 liblzma5 | 5.8.1-1
 libmd0 | 1.1.0-2+b1
 libmount1 | 2.41-5
@@ -206,7 +207,7 @@ libsemanage2 | 3.8.1-1
 libsepol2 | 3.8.1-1
 libsframe2 | 2.45-3
 libsmartcols1 | 2.41-5
-libsqlite3-0 | 3.46.1-6
+libsqlite3-0 | 3.46.1-7
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.2-1
 libstdc++-14-dev | 14.3.0-5
@@ -223,8 +224,9 @@ libunwind-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~202507081837
 libuuid1 | 2.41-5
 libuv1t64 | 1.50.0-2
 libxml2 | 2.12.7+dfsg+really2.9.14-2.1
-libxml2-dev | 2.12.7+dfsg+really2.9.14-2.1
-libxslt1.1 | 1.1.35-1.2
+libxml2-16 | 2.14.5+dfsg-0.1
+libxml2-dev | 2.14.5+dfsg-0.1
+libxslt1.1 | 1.1.43-0.1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
@@ -336,9 +338,9 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 Package | Version
 --- | ---
 apt | 3.0.3
-base-files | 13.8
+base-files | 14
 base-passwd | 3.6.7
-bash | 5.2.37-2+b3
+bash | 5.2.37-2+b5
 binutils | 2.45-3
 binutils-common | 2.45-3
 binutils-gold | 2.44-2
@@ -358,7 +360,7 @@ curl | 8.15.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
-debianutils | 5.23.1
+debianutils | 5.23.2
 diffutils | 1:3.10-4
 dpkg | 1.22.21
 findutils | 4.10.0-3
@@ -404,7 +406,7 @@ libc6 | 2.41-12
 libc6-dev | 2.41-12
 libc6-i386 | 2.41-12
 libcap-ng0 | 0.8.5-4+b1
-libcap2 | 1:2.75-9
+libcap2 | 1:2.75-10+b1
 libclang-19-dev | 1:19.1.7-3+b1
 libclang-common-19-dev | 1:19.1.7-3+b1
 libclang-cpp19 | 1:19.1.7-3+b1
@@ -455,6 +457,7 @@ libldap2 | 2.6.10+dfsg-1
 libllvm19 | 1:19.1.7-3+b1
 liblsan0 | 15.2.0-1
 liblz4-1 | 1.10.0-4
+liblzma-dev | 5.8.1-1
 liblzma5 | 5.8.1-1
 libmd0 | 1.1.0-2+b1
 libmount1 | 2.41-5
@@ -499,7 +502,7 @@ libsemanage2 | 3.8.1-1
 libsepol2 | 3.8.1-1
 libsframe2 | 2.45-3
 libsmartcols1 | 2.41-5
-libsqlite3-0 | 3.46.1-6
+libsqlite3-0 | 3.46.1-7
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.2-1
 libstdc++-14-dev | 14.3.0-5
@@ -516,8 +519,9 @@ libunwind-19-dev | 1:19.1.7-3+b1
 libuuid1 | 2.41-5
 libuv1t64 | 1.50.0-2
 libxml2 | 2.12.7+dfsg+really2.9.14-2.1
-libxml2-dev | 2.12.7+dfsg+really2.9.14-2.1
-libxslt1.1 | 1.1.35-1.2
+libxml2-16 | 2.14.5+dfsg-0.1
+libxml2-dev | 2.14.5+dfsg-0.1
+libxslt1.1 | 1.1.43-0.1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
@@ -629,9 +633,9 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 Package | Version
 --- | ---
 apt | 3.0.3
-base-files | 13.8
+base-files | 14
 base-passwd | 3.6.7
-bash | 5.2.37-2+b3
+bash | 5.2.37-2+b5
 binutils | 2.45-3
 binutils-common | 2.45-3
 binutils-gold | 2.44-2
@@ -651,7 +655,7 @@ curl | 8.15.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
-debianutils | 5.23.1
+debianutils | 5.23.2
 diffutils | 1:3.10-4
 dpkg | 1.22.21
 findutils | 4.10.0-3
@@ -697,7 +701,7 @@ libc6 | 2.41-12
 libc6-dev | 2.41-12
 libc6-i386 | 2.41-12
 libcap-ng0 | 0.8.5-4+b1
-libcap2 | 1:2.75-9
+libcap2 | 1:2.75-10+b1
 libclang-18-dev | 1:18.1.8-18+b1
 libclang-common-18-dev | 1:18.1.8-18+b1
 libclang-cpp18 | 1:18.1.8-18+b1
@@ -748,6 +752,7 @@ libldap2 | 2.6.10+dfsg-1
 libllvm18 | 1:18.1.8-18+b1
 liblsan0 | 15.2.0-1
 liblz4-1 | 1.10.0-4
+liblzma-dev | 5.8.1-1
 liblzma5 | 5.8.1-1
 libmd0 | 1.1.0-2+b1
 libmount1 | 2.41-5
@@ -792,7 +797,7 @@ libsemanage2 | 3.8.1-1
 libsepol2 | 3.8.1-1
 libsframe2 | 2.45-3
 libsmartcols1 | 2.41-5
-libsqlite3-0 | 3.46.1-6
+libsqlite3-0 | 3.46.1-7
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.2-1
 libstdc++-14-dev | 14.3.0-5
@@ -809,8 +814,9 @@ libunwind-18-dev | 1:18.1.8-18+b1
 libuuid1 | 2.41-5
 libuv1t64 | 1.50.0-2
 libxml2 | 2.12.7+dfsg+really2.9.14-2.1
-libxml2-dev | 2.12.7+dfsg+really2.9.14-2.1
-libxslt1.1 | 1.1.35-1.2
+libxml2-16 | 2.14.5+dfsg-0.1
+libxml2-dev | 2.14.5+dfsg-0.1
+libxslt1.1 | 1.1.43-0.1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
@@ -921,9 +927,9 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 Package | Version
 --- | ---
 apt | 3.0.3
-base-files | 13.8
+base-files | 14
 base-passwd | 3.6.7
-bash | 5.2.37-2+b3
+bash | 5.2.37-2+b5
 binutils | 2.45-3
 binutils-common | 2.45-3
 binutils-gold | 2.44-2
@@ -943,7 +949,7 @@ curl | 8.15.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
-debianutils | 5.23.1
+debianutils | 5.23.2
 diffutils | 1:3.10-4
 dpkg | 1.22.21
 findutils | 4.10.0-3
@@ -986,7 +992,7 @@ libc-dev-bin | 2.41-12
 libc6 | 2.41-12
 libc6-dev | 2.41-12
 libcap-ng0 | 0.8.5-4+b1
-libcap2 | 1:2.75-9
+libcap2 | 1:2.75-10+b1
 libclang-17-dev | 1:17.0.6-22+b2
 libclang-common-17-dev | 1:17.0.6-22+b2
 libclang-cpp17t64 | 1:17.0.6-22+b2
@@ -1037,6 +1043,7 @@ libldap2 | 2.6.10+dfsg-1
 libllvm17t64 | 1:17.0.6-22+b2
 liblsan0 | 15.2.0-1
 liblz4-1 | 1.10.0-4
+liblzma-dev | 5.8.1-1
 liblzma5 | 5.8.1-1
 libmd0 | 1.1.0-2+b1
 libmount1 | 2.41-5
@@ -1081,7 +1088,7 @@ libsemanage2 | 3.8.1-1
 libsepol2 | 3.8.1-1
 libsframe2 | 2.45-3
 libsmartcols1 | 2.41-5
-libsqlite3-0 | 3.46.1-6
+libsqlite3-0 | 3.46.1-7
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.2-1
 libstdc++-14-dev | 14.3.0-5
@@ -1098,8 +1105,9 @@ libunwind-17t64 | 1:17.0.6-22+b2
 libuuid1 | 2.41-5
 libuv1t64 | 1.50.0-2
 libxml2 | 2.12.7+dfsg+really2.9.14-2.1
-libxml2-dev | 2.12.7+dfsg+really2.9.14-2.1
-libxslt1.1 | 1.1.35-1.2
+libxml2-16 | 2.14.5+dfsg-0.1
+libxml2-dev | 2.14.5+dfsg-0.1
+libxslt1.1 | 1.1.43-0.1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
@@ -1210,9 +1218,9 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 Package | Version
 --- | ---
 apt | 3.0.3
-base-files | 13.8
+base-files | 14
 base-passwd | 3.6.7
-bash | 5.2.37-2+b3
+bash | 5.2.37-2+b5
 binutils | 2.45-3
 binutils-common | 2.45-3
 binutils-gold | 2.44-2
@@ -1232,12 +1240,11 @@ curl | 8.15.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
-debianutils | 5.23.1
+debianutils | 5.23.2
 diffutils | 1:3.10-4
 dpkg | 1.22.21
 findutils | 4.10.0-3
 gcc-13-base | 13.4.0-1
-gcc-14-base | 14.2.0-19
 gcc-15-base | 15.2.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -1279,7 +1286,7 @@ libc6 | 2.41-12
 libc6-dev | 2.41-12
 libc6-i386 | 2.41-12
 libcap-ng0 | 0.8.5-4+b1
-libcap2 | 1:2.75-9
+libcap2 | 1:2.75-10+b1
 libclang-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 libclang-common-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 libclang-cpp16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -1330,6 +1337,7 @@ libldap2 | 2.6.10+dfsg-1
 libllvm16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 liblsan0 | 15.2.0-1
 liblz4-1 | 1.10.0-4
+liblzma-dev | 5.8.1-1
 liblzma5 | 5.8.1-1
 libmd0 | 1.1.0-2+b1
 libmount1 | 2.41-5
@@ -1374,7 +1382,7 @@ libsemanage2 | 3.8.1-1
 libsepol2 | 3.8.1-1
 libsframe2 | 2.45-3
 libsmartcols1 | 2.41-5
-libsqlite3-0 | 3.46.1-6
+libsqlite3-0 | 3.46.1-7
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.2-1
 libstdc++-13-dev | 13.4.0-1
@@ -1391,8 +1399,9 @@ libunwind-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~202311121127
 libuuid1 | 2.41-5
 libuv1t64 | 1.50.0-2
 libxml2 | 2.12.7+dfsg+really2.9.14-2.1
-libxml2-dev | 2.12.7+dfsg+really2.9.14-2.1
-libxslt1.1 | 1.1.35-1.2
+libxml2-16 | 2.14.5+dfsg-0.1
+libxml2-dev | 2.14.5+dfsg-0.1
+libxslt1.1 | 1.1.43-0.1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
@@ -1503,9 +1512,9 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 Package | Version
 --- | ---
 apt | 3.0.3
-base-files | 13.8
+base-files | 14
 base-passwd | 3.6.7
-bash | 5.2.37-2+b3
+bash | 5.2.37-2+b5
 binutils | 2.45-3
 binutils-common | 2.45-3
 binutils-gold | 2.44-2
@@ -1525,12 +1534,11 @@ curl | 8.15.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
-debianutils | 5.23.1
+debianutils | 5.23.2
 diffutils | 1:3.10-4
 dpkg | 1.22.21
 findutils | 4.10.0-3
 gcc-13-base | 13.4.0-1
-gcc-14-base | 14.2.0-19
 gcc-15-base | 15.2.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -1572,7 +1580,7 @@ libc6 | 2.41-12
 libc6-dev | 2.41-12
 libc6-i386 | 2.41-12
 libcap-ng0 | 0.8.5-4+b1
-libcap2 | 1:2.75-9
+libcap2 | 1:2.75-10+b1
 libclang-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 libclang-common-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 libclang-cpp15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
@@ -1624,6 +1632,7 @@ libldap2 | 2.6.10+dfsg-1
 libllvm15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 liblsan0 | 15.2.0-1
 liblz4-1 | 1.10.0-4
+liblzma-dev | 5.8.1-1
 liblzma5 | 5.8.1-1
 libmd0 | 1.1.0-2+b1
 libmount1 | 2.41-5
@@ -1667,7 +1676,7 @@ libsemanage2 | 3.8.1-1
 libsepol2 | 3.8.1-1
 libsframe2 | 2.45-3
 libsmartcols1 | 2.41-5
-libsqlite3-0 | 3.46.1-6
+libsqlite3-0 | 3.46.1-7
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.2-1
 libstdc++-13-dev | 13.4.0-1
@@ -1684,8 +1693,9 @@ libunwind-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~202310192034
 libuuid1 | 2.41-5
 libuv1t64 | 1.50.0-2
 libxml2 | 2.12.7+dfsg+really2.9.14-2.1
-libxml2-dev | 2.12.7+dfsg+really2.9.14-2.1
-libxslt1.1 | 1.1.35-1.2
+libxml2-16 | 2.14.5+dfsg-0.1
+libxml2-dev | 2.14.5+dfsg-0.1
+libxslt1.1 | 1.1.43-0.1
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
