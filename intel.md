@@ -16,9 +16,10 @@ git | 1:2.50.1-0.1
 gpg | 2.4.8-2
 gpg-agent | 2.4.8-2
 intel-oneapi-compiler-dpcpp-cpp-2025.0 | 2025.0.4-1519
+intel-oneapi-compiler-fpga | 2025.0.4-1519
 intel-sde* | 9.53.0
 libbz2-dev | 1.0.8-6
-libstdc++-14-dev | 14.3.0-5
+libstdc++-15-dev | 15.2.0-1
 make | 4.4.1-2
 patch | 2.8-2
 wget | 1.25.0-2
@@ -89,6 +90,8 @@ intel-oneapi-compiler-dpcpp-cpp-2025.0 | 2025.0.4-1519
 intel-oneapi-compiler-dpcpp-cpp-common-2025.0 | 2025.0.4-1519
 intel-oneapi-compiler-dpcpp-cpp-runtime-2025.0 | 2025.0.4-1519
 intel-oneapi-compiler-dpcpp-eclipse-cfg-2025.0 | 2025.0.4-1519
+intel-oneapi-compiler-fpga | 2025.0.4-1519
+intel-oneapi-compiler-fpga-2025.0 | 2025.0.4-1519
 intel-oneapi-compiler-shared-2025.0 | 2025.0.4-1519
 intel-oneapi-compiler-shared-common-2025.0 | 2025.0.4-1519
 intel-oneapi-compiler-shared-runtime-2025.0 | 2025.0.4-1519
@@ -142,6 +145,7 @@ libexpat1 | 2.7.1-2
 libffi8 | 3.4.8-2
 libfmt10 | 10.1.1+ds1-4
 libgcc-14-dev | 14.3.0-5
+libgcc-15-dev | 15.2.0-1
 libgcc-s1 | 15.2.0-1
 libgcrypt20 | 1.11.2-2
 libgdbm-compat4t64 | 1.24-2
@@ -212,6 +216,7 @@ libsqlite3-0 | 3.46.1-7
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.2-1
 libstdc++-14-dev | 14.3.0-5
+libstdc++-15-dev | 15.2.0-1
 libstdc++6 | 15.2.0-1
 libsystemd0 | 257.7-1
 libtasn1-6 | 4.20.0-2
