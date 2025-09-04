@@ -1,5 +1,18 @@
 `*` denotes packages that are available in the image, but have not been installed by a package manager (for example, Intel's SDE).
 
+# Clang 21
+<details><summary>Manually Installed Packages</summary>
+
+<!-- CONTENT:START (./clang-21/manually_installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
+
+<details><summary>All Installed Packages</summary>
+
+<!-- CONTENT:START (./clang-21/installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
+
 # Clang 20
 <details><summary>Manually Installed Packages</summary>
 
