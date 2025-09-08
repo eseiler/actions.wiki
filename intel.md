@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.11.3-1
 cmake | 4.1.1+really3.31.6-1
-curl | 8.16.0\~rc2-2
+curl | 8.16.0\~rc3-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.51.0-1
@@ -23,7 +23,7 @@ libstdc++-15-dev | 15.2.0-3
 make | 4.4.1-2
 patch | 2.8-2
 wget | 1.25.0-2
-xz-utils | 5.8.1-1
+xz-utils | 5.8.1-1.1
 yq | 3.4.3-2
 zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 <!-- CONTENT:END -->
@@ -51,7 +51,7 @@ cpp | 4:15.2.0-1
 cpp-15 | 15.2.0-3
 cpp-15-x86-64-linux-gnu | 15.2.0-3
 cpp-x86-64-linux-gnu | 4:15.2.0-1
-curl | 8.16.0\~rc2-2
+curl | 8.16.0\~rc3-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -135,13 +135,13 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.45-6
 libctf0 | 2.45-6
-libcurl3t64-gnutls | 8.16.0\~rc2-2
-libcurl4t64 | 8.16.0\~rc2-2
+libcurl3t64-gnutls | 8.16.0\~rc3-1
+libcurl4t64 | 8.16.0\~rc3-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
 libexpat1 | 2.7.1-2
-libffi8 | 3.4.8-2
+libffi8 | 3.5.2-2
 libfmt10 | 10.1.1+ds1-4
 libgcc-15-dev | 15.2.0-3
 libgcc-s1 | 15.2.0-3
@@ -162,7 +162,7 @@ libisl23 | 0.27-1
 libitm1 | 15.2.0-3
 libjansson4 | 2.14-2+b3
 libjq1 | 1.8.1-3
-libjsoncpp26 | 1.9.6-3
+libjsoncpp26 | 1.9.6-4
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
 libkrb5-3 | 1.21.3-5
@@ -172,11 +172,11 @@ liblastlog2-2 | 2.41-5
 libldap2 | 2.6.10+dfsg-1
 liblsan0 | 15.2.0-3
 liblz4-1 | 1.10.0-4
-liblzma5 | 5.8.1-1
+liblzma5 | 5.8.1-1.1
 libmd0 | 1.1.0-2+b1
 libmount1 | 2.41-5
-libmpc3 | 1.3.1-1+b3
-libmpfr6 | 4.2.2-1
+libmpc3 | 1.3.1-2
+libmpfr6 | 4.2.2-2
 libncursesw6 | 6.5+20250216-2
 libnettle8t64 | 3.10.1-1
 libnghttp2-14 | 1.64.0-1.1+b1
@@ -198,7 +198,7 @@ libpython3-stdlib | 3.13.7-1
 libpython3.13-minimal | 3.13.7-1
 libpython3.13-stdlib | 3.13.7-1
 libquadmath0 | 15.2.0-3
-libreadline8t64 | 8.3-2
+libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
 libsasl2-2 | 2.1.28+dfsg1-9
@@ -269,7 +269,7 @@ python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2
 python3.13 | 3.13.7-1
 python3.13-minimal | 3.13.7-1
-readline-common | 8.3-2
+readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
 sqv | 1.3.0-3
@@ -278,7 +278,7 @@ tar | 1.35+dfsg-3.1
 tzdata | 2025b-4
 util-linux | 2.41-5
 wget | 1.25.0-2
-xz-utils | 5.8.1-1
+xz-utils | 5.8.1-1.1
 yq | 3.4.3-2
 zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
 zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
