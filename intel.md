@@ -38,9 +38,9 @@ apt | 3.0.3
 base-files | 14
 base-passwd | 3.6.7
 bash | 5.2.37-2+b5
-binutils | 2.45-6
-binutils-common | 2.45-6
-binutils-x86-64-linux-gnu | 2.45-6
+binutils | 2.45-7
+binutils-common | 2.45-7
+binutils-x86-64-linux-gnu | 2.45-7
 bsdutils | 1:2.41-5
 ca-certificates | 20250419
 ccache | 4.11.3-1
@@ -117,7 +117,7 @@ libatomic1 | 15.2.0-3
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.0.5-1
 libaudit1 | 1:4.0.5-1
-libbinutils | 2.45-6
+libbinutils | 2.45-7
 libblkid1 | 2.41-5
 libbrotli1 | 1.1.0-2+b7
 libbsd0 | 0.12.2-2
@@ -133,8 +133,8 @@ libcc1-0 | 15.2.0-3
 libcom-err2 | 1.47.2-3+b3
 libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
-libctf-nobfd0 | 2.45-6
-libctf0 | 2.45-6
+libctf-nobfd0 | 2.45-7
+libctf0 | 2.45-7
 libcurl3t64-gnutls | 8.16.0\~rc3-1
 libcurl4t64 | 8.16.0\~rc3-1
 libdb5.3t64 | 5.3.28+dfsg2-9
@@ -152,7 +152,7 @@ libgmp10 | 2:6.3.0+dfsg-3
 libgnutls30t64 | 3.8.10-2
 libgomp1 | 15.2.0-3
 libgpg-error0 | 1.55-2
-libgprofng0 | 2.45-6
+libgprofng0 | 2.45-7
 libgssapi-krb5-2 | 1.21.3-5
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.1-1
@@ -208,7 +208,7 @@ libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
 libsemanage2 | 3.8.1-1
 libsepol2 | 3.8.1-1
-libsframe2 | 2.45-6
+libsframe2 | 2.45-7
 libsmartcols1 | 2.41-5
 libsqlite3-0 | 3.46.1-7
 libssh2-1t64 | 1.11.1-1
