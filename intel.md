@@ -7,8 +7,8 @@
 Package | Version
 --- | ---
 ca-certificates | 20250419
-ccache | 4.11.3-1
-cmake | 4.1.1+really3.31.6-1
+ccache | 4.12-1
+cmake | 4.1.1+really3.31.6-2
 curl | 8.16.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -43,9 +43,9 @@ binutils-common | 2.45-7
 binutils-x86-64-linux-gnu | 2.45-7
 bsdutils | 1:2.41.1-2
 ca-certificates | 20250419
-ccache | 4.11.3-1
-cmake | 4.1.1+really3.31.6-1
-cmake-data | 4.1.1+really3.31.6-1
+ccache | 4.12-1
+cmake | 4.1.1+really3.31.6-2
+cmake-data | 4.1.1+really3.31.6-2
 coreutils | 9.7-3
 cpp | 4:15.2.0-4
 cpp-15 | 15.2.0-4
@@ -140,7 +140,7 @@ libcurl4t64 | 8.16.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.1-2
+libexpat1 | 2.7.2-1
 libffi8 | 3.5.2-2
 libfmt10 | 10.1.1+ds1-4
 libgcc-15-dev | 15.2.0-4
@@ -212,7 +212,7 @@ libsframe2 | 2.45-7
 libsmartcols1 | 2.41.1-2
 libsqlite3-0 | 3.46.1-7
 libssh2-1t64 | 1.11.1-1
-libssl3t64 | 3.5.2-1
+libssl3t64 | 3.5.3-1
 libstdc++-15-dev | 15.2.0-4
 libstdc++6 | 15.2.0-4
 libsystemd0 | 258\~rc4-1
@@ -239,8 +239,8 @@ mount | 2.41.1-2
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
 netbase | 6.5
-openssl | 3.5.2-1
-openssl-provider-legacy | 3.5.2-1
+openssl | 3.5.3-1
+openssl-provider-legacy | 3.5.3-1
 passwd | 1:4.18.0-1
 patch | 2.8-2
 perl | 5.40.1-6
