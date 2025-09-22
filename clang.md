@@ -178,7 +178,7 @@ libobjc4 | 15.2.0-4
 libomp-21-dev | 1:21.1.0\~++20250812093504+6096d35ea93c-1\~exp1\~20250812093615.26
 libomp5-21 | 1:21.1.0\~++20250812093504+6096d35ea93c-1\~exp1\~20250812093615.26
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.5-3
+libp11-kit0 | 0.25.9-2
 libpam-modules | 1.7.0-5
 libpam-modules-bin | 1.7.0-5
 libpam-runtime | 1.7.0-5
@@ -230,7 +230,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.7-1
+linux-libc-dev | 6.16.8-1
 lld-21 | 1:21.1.0\~++20250812093504+6096d35ea93c-1\~exp1\~20250812093615.26
 llvm-21 | 1:21.1.0\~++20250812093504+6096d35ea93c-1\~exp1\~20250812093615.26
 llvm-21-dev | 1:21.1.0\~++20250812093504+6096d35ea93c-1\~exp1\~20250812093615.26
@@ -470,7 +470,7 @@ libobjc4 | 15.2.0-4
 libomp-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libomp5-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.5-3
+libp11-kit0 | 0.25.9-2
 libpam-modules | 1.7.0-5
 libpam-modules-bin | 1.7.0-5
 libpam-runtime | 1.7.0-5
@@ -522,7 +522,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.7-1
+linux-libc-dev | 6.16.8-1
 lld-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -762,7 +762,7 @@ libobjc4 | 15.2.0-4
 libomp-19-dev | 1:19.1.7-6
 libomp5-19 | 1:19.1.7-6
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.5-3
+libp11-kit0 | 0.25.9-2
 libpam-modules | 1.7.0-5
 libpam-modules-bin | 1.7.0-5
 libpam-runtime | 1.7.0-5
@@ -813,7 +813,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.7-1
+linux-libc-dev | 6.16.8-1
 lld-19 | 1:19.1.7-6
 llvm-19 | 1:19.1.7-6
 llvm-19-dev | 1:19.1.7-6
@@ -1054,7 +1054,7 @@ libobjc4 | 15.2.0-4
 libomp-18-dev | 1:18.1.8-18+b2
 libomp5-18 | 1:18.1.8-18+b2
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.5-3
+libp11-kit0 | 0.25.9-2
 libpam-modules | 1.7.0-5
 libpam-modules-bin | 1.7.0-5
 libpam-runtime | 1.7.0-5
@@ -1105,7 +1105,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.7-1
+linux-libc-dev | 6.16.8-1
 lld-18 | 1:18.1.8-18+b2
 llvm-18 | 1:18.1.8-18+b2
 llvm-18-dev | 1:18.1.8-18+b2
@@ -1342,7 +1342,7 @@ libobjc4 | 15.2.0-4
 libomp-17-dev | 1:17.0.6-22+b3
 libomp5-17t64 | 1:17.0.6-22+b3
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.5-3
+libp11-kit0 | 0.25.9-2
 libpam-modules | 1.7.0-5
 libpam-modules-bin | 1.7.0-5
 libpam-runtime | 1.7.0-5
@@ -1393,7 +1393,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.7-1
+linux-libc-dev | 6.16.8-1
 lld-17 | 1:17.0.6-22+b3
 llvm-17 | 1:17.0.6-22+b3
 llvm-17-dev | 1:17.0.6-22+b3
@@ -1633,7 +1633,7 @@ libobjc4 | 15.2.0-4
 libomp-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 libomp5-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.5-3
+libp11-kit0 | 0.25.9-2
 libpam-modules | 1.7.0-5
 libpam-modules-bin | 1.7.0-5
 libpam-runtime | 1.7.0-5
@@ -1685,7 +1685,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.7-1
+linux-libc-dev | 6.16.8-1
 lld-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -1926,7 +1926,7 @@ libobjc4 | 15.2.0-4
 libomp-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 libomp5-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.5-3
+libp11-kit0 | 0.25.9-2
 libpam-modules | 1.7.0-5
 libpam-modules-bin | 1.7.0-5
 libpam-runtime | 1.7.0-5
@@ -1977,7 +1977,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.7-1
+linux-libc-dev | 6.16.8-1
 lld-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
