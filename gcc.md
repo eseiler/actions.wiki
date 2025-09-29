@@ -72,7 +72,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
 intel-sde* | 9.53.0
-jq | 1.8.1-3
+jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.5
 libarchive13t64 | 3.7.4-4+b1
@@ -105,7 +105,7 @@ libcurl4t64 | 8.16.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.2-1
+libexpat1 | 2.7.3-1
 libffi8 | 3.5.2-2
 libfmt10 | 10.1.1+ds1-4
 libgcc-15-dev | 15.2.0-4
@@ -126,7 +126,7 @@ libidn2-0 | 2.3.8-4
 libisl23 | 0.27-1
 libitm1 | 15.2.0-4
 libjansson4 | 2.14-2+b3
-libjq1 | 1.8.1-3
+libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-4
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -194,7 +194,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.8-1
+linux-libc-dev | 6.16.9-1
 login | 1:4.16.0-2+really2.41.1-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -222,7 +222,7 @@ python3-jaraco.context | 6.0.1-1
 python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 6.0.1-1
-python3-markupsafe | 2.1.5-1+b3
+python3-markupsafe | 3.0.2-2
 python3-minimal | 3.13.7-1
 python3-more-itertools | 10.8.0-1
 python3-pkg-resources | 78.1.1-0.1
@@ -323,7 +323,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
 intel-sde* | 9.53.0
-jq | 1.8.1-3
+jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.5
 libarchive13t64 | 3.7.4-4+b1
@@ -356,7 +356,7 @@ libcurl4t64 | 8.16.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.2-1
+libexpat1 | 2.7.3-1
 libffi8 | 3.5.2-2
 libfmt10 | 10.1.1+ds1-4
 libgcc-14-dev | 14.3.0-8
@@ -377,7 +377,7 @@ libidn2-0 | 2.3.8-4
 libisl23 | 0.27-1
 libitm1 | 15.2.0-4
 libjansson4 | 2.14-2+b3
-libjq1 | 1.8.1-3
+libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-4
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -445,7 +445,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.8-1
+linux-libc-dev | 6.16.9-1
 login | 1:4.16.0-2+really2.41.1-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -473,7 +473,7 @@ python3-jaraco.context | 6.0.1-1
 python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 6.0.1-1
-python3-markupsafe | 2.1.5-1+b3
+python3-markupsafe | 3.0.2-2
 python3-minimal | 3.13.7-1
 python3-more-itertools | 10.8.0-1
 python3-pkg-resources | 78.1.1-0.1
@@ -574,7 +574,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
 intel-sde* | 9.53.0
-jq | 1.8.1-3
+jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.5
 libarchive13t64 | 3.7.4-4+b1
@@ -607,7 +607,7 @@ libcurl4t64 | 8.16.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.2-1
+libexpat1 | 2.7.3-1
 libffi8 | 3.5.2-2
 libfmt10 | 10.1.1+ds1-4
 libgcc-13-dev | 13.4.0-4
@@ -628,7 +628,7 @@ libidn2-0 | 2.3.8-4
 libisl23 | 0.27-1
 libitm1 | 15.2.0-4
 libjansson4 | 2.14-2+b3
-libjq1 | 1.8.1-3
+libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-4
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -696,7 +696,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.8-1
+linux-libc-dev | 6.16.9-1
 login | 1:4.16.0-2+really2.41.1-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -724,7 +724,7 @@ python3-jaraco.context | 6.0.1-1
 python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 6.0.1-1
-python3-markupsafe | 2.1.5-1+b3
+python3-markupsafe | 3.0.2-2
 python3-minimal | 3.13.7-1
 python3-more-itertools | 10.8.0-1
 python3-pkg-resources | 78.1.1-0.1
@@ -822,7 +822,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
 intel-sde* | 9.53.0
-jq | 1.8.1-3
+jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.5
 libarchive13t64 | 3.7.4-4+b1
@@ -855,7 +855,7 @@ libcurl4t64 | 8.16.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.2-1
+libexpat1 | 2.7.3-1
 libffi8 | 3.5.2-2
 libfmt10 | 10.1.1+ds1-4
 libgcc-12-dev | 12.5.0-6
@@ -875,7 +875,7 @@ libidn2-0 | 2.3.8-4
 libisl23 | 0.27-1
 libitm1 | 15.2.0-4
 libjansson4 | 2.14-2+b3
-libjq1 | 1.8.1-3
+libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-4
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -943,7 +943,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.8-1
+linux-libc-dev | 6.16.9-1
 login | 1:4.16.0-2+really2.41.1-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -971,7 +971,7 @@ python3-jaraco.context | 6.0.1-1
 python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 6.0.1-1
-python3-markupsafe | 2.1.5-1+b3
+python3-markupsafe | 3.0.2-2
 python3-minimal | 3.13.7-1
 python3-more-itertools | 10.8.0-1
 python3-pkg-resources | 78.1.1-0.1
@@ -1069,7 +1069,7 @@ gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
 intel-sde* | 9.53.0
-jq | 1.8.1-3
+jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.5
 libarchive13t64 | 3.7.4-4+b1
@@ -1102,7 +1102,7 @@ libcurl4t64 | 8.16.0-1
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
-libexpat1 | 2.7.2-1
+libexpat1 | 2.7.3-1
 libffi8 | 3.5.2-2
 libfmt10 | 10.1.1+ds1-4
 libgcc-11-dev | 11.5.0-7
@@ -1122,7 +1122,7 @@ libidn2-0 | 2.3.8-4
 libisl23 | 0.27-1
 libitm1 | 15.2.0-4
 libjansson4 | 2.14-2+b3
-libjq1 | 1.8.1-3
+libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-4
 libk5crypto3 | 1.21.3-5
 libkeyutils1 | 1.6.3-6
@@ -1190,7 +1190,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.8-1
+linux-libc-dev | 6.16.9-1
 login | 1:4.16.0-2+really2.41.1-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -1218,7 +1218,7 @@ python3-jaraco.context | 6.0.1-1
 python3-jaraco.functools | 4.1.0-1
 python3-jinja2 | 3.1.6-1
 python3-lxml | 6.0.1-1
-python3-markupsafe | 2.1.5-1+b3
+python3-markupsafe | 3.0.2-2
 python3-minimal | 3.13.7-1
 python3-more-itertools | 10.8.0-1
 python3-pkg-resources | 78.1.1-0.1
