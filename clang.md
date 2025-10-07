@@ -195,8 +195,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -226,7 +226,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 lld-21 | 1:21.1.2-3
 llvm-21 | 1:21.1.2-3
 llvm-21-dev | 1:21.1.2-3
@@ -484,8 +484,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -518,7 +518,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 lld-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -776,8 +776,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -809,7 +809,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 lld-19 | 1:19.1.7-7
 llvm-19 | 1:19.1.7-7
 llvm-19-dev | 1:19.1.7-7
@@ -1068,8 +1068,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -1101,7 +1101,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 lld-18 | 1:18.1.8-18+b2
 llvm-18 | 1:18.1.8-18+b2
 llvm-18-dev | 1:18.1.8-18+b2
@@ -1356,8 +1356,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -1389,7 +1389,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 lld-17 | 1:17.0.6-22+b3
 llvm-17 | 1:17.0.6-22+b3
 llvm-17-dev | 1:17.0.6-22+b3
@@ -1647,8 +1647,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -1681,7 +1681,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 lld-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -1939,8 +1939,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -1973,7 +1973,7 @@ libyaml-0-2 | 0.2.5-2
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 lld-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130

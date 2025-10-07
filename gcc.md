@@ -166,8 +166,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -194,7 +194,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 login | 1:4.16.0-2+really2.41.2-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -417,8 +417,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -445,7 +445,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 login | 1:4.16.0-2+really2.41.2-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -668,8 +668,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -696,7 +696,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 login | 1:4.16.0-2+really2.41.2-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -915,8 +915,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -943,7 +943,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 login | 1:4.16.0-2+really2.41.2-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -1162,8 +1162,8 @@ libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
-libsasl2-2 | 2.1.28+dfsg1-9
-libsasl2-modules-db | 2.1.28+dfsg1-9
+libsasl2-2 | 2.1.28+dfsg1-10
+libsasl2-modules-db | 2.1.28+dfsg1-10
 libseccomp2 | 2.6.0-2
 libselinux1 | 3.8.1-1
 libsemanage-common | 3.8.1-1
@@ -1190,7 +1190,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.9-1
+linux-libc-dev | 6.16.10-1
 login | 1:4.16.0-2+really2.41.2-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
