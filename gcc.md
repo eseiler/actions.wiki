@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.1-1
 cmake | 4.1.1+really3.31.6-2
-curl | 8.16.0-2
+curl | 8.16.0-4
 g++-15 | 15.2.0-4
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -47,7 +47,7 @@ cmake-data | 4.1.1+really3.31.6-2
 coreutils | 9.7-3
 cpp-15 | 15.2.0-4
 cpp-15-x86-64-linux-gnu | 15.2.0-4
-curl | 8.16.0-2
+curl | 8.16.0-4
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -100,8 +100,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.45-7
 libctf0 | 2.45-7
-libcurl3t64-gnutls | 8.16.0-2
-libcurl4t64 | 8.16.0-2
+libcurl3t64-gnutls | 8.16.0-4
+libcurl4t64 | 8.16.0-4
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
@@ -116,7 +116,7 @@ libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.10-2
 libgomp1 | 15.2.0-4
-libgpg-error0 | 1.55-2
+libgpg-error0 | 1.56-2
 libgprofng0 | 2.45-7
 libgssapi-krb5-2 | 1.21.3-5
 libhiredis1.1.0 | 1.2.0-6+b3
@@ -160,8 +160,8 @@ libperl5.40 | 5.40.1-6
 libproc2-0 | 2:4.0.4-9
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.7-1
-libpython3.13-minimal | 3.13.7-1
-libpython3.13-stdlib | 3.13.7-1
+libpython3.13-minimal | 3.13.8-1
+libpython3.13-stdlib | 3.13.8-1
 libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
@@ -194,7 +194,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.10-1
+linux-libc-dev | 6.16.11-1
 login | 1:4.16.0-2+really2.41.2-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -232,8 +232,8 @@ python3-typeguard | 4.4.4-1
 python3-typing-extensions | 4.15.0-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2
-python3.13 | 3.13.7-1
-python3.13-minimal | 3.13.7-1
+python3.13 | 3.13.8-1
+python3.13-minimal | 3.13.8-1
 readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -259,7 +259,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.1-1
 cmake | 4.1.1+really3.31.6-2
-curl | 8.16.0-2
+curl | 8.16.0-4
 g++-14 | 14.3.0-8
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -297,7 +297,7 @@ cmake-data | 4.1.1+really3.31.6-2
 coreutils | 9.7-3
 cpp-14 | 14.3.0-8
 cpp-14-x86-64-linux-gnu | 14.3.0-8
-curl | 8.16.0-2
+curl | 8.16.0-4
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -351,8 +351,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.45-7
 libctf0 | 2.45-7
-libcurl3t64-gnutls | 8.16.0-2
-libcurl4t64 | 8.16.0-2
+libcurl3t64-gnutls | 8.16.0-4
+libcurl4t64 | 8.16.0-4
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
@@ -367,7 +367,7 @@ libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.10-2
 libgomp1 | 15.2.0-4
-libgpg-error0 | 1.55-2
+libgpg-error0 | 1.56-2
 libgprofng0 | 2.45-7
 libgssapi-krb5-2 | 1.21.3-5
 libhiredis1.1.0 | 1.2.0-6+b3
@@ -411,8 +411,8 @@ libperl5.40 | 5.40.1-6
 libproc2-0 | 2:4.0.4-9
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.7-1
-libpython3.13-minimal | 3.13.7-1
-libpython3.13-stdlib | 3.13.7-1
+libpython3.13-minimal | 3.13.8-1
+libpython3.13-stdlib | 3.13.8-1
 libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
@@ -445,7 +445,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.10-1
+linux-libc-dev | 6.16.11-1
 login | 1:4.16.0-2+really2.41.2-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -483,8 +483,8 @@ python3-typeguard | 4.4.4-1
 python3-typing-extensions | 4.15.0-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2
-python3.13 | 3.13.7-1
-python3.13-minimal | 3.13.7-1
+python3.13 | 3.13.8-1
+python3.13-minimal | 3.13.8-1
 readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -510,7 +510,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.1-1
 cmake | 4.1.1+really3.31.6-2
-curl | 8.16.0-2
+curl | 8.16.0-4
 g++-13 | 13.4.0-4
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -548,7 +548,7 @@ cmake-data | 4.1.1+really3.31.6-2
 coreutils | 9.7-3
 cpp-13 | 13.4.0-4
 cpp-13-x86-64-linux-gnu | 13.4.0-4
-curl | 8.16.0-2
+curl | 8.16.0-4
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -602,8 +602,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.45-7
 libctf0 | 2.45-7
-libcurl3t64-gnutls | 8.16.0-2
-libcurl4t64 | 8.16.0-2
+libcurl3t64-gnutls | 8.16.0-4
+libcurl4t64 | 8.16.0-4
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
@@ -618,7 +618,7 @@ libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.10-2
 libgomp1 | 15.2.0-4
-libgpg-error0 | 1.55-2
+libgpg-error0 | 1.56-2
 libgprofng0 | 2.45-7
 libgssapi-krb5-2 | 1.21.3-5
 libhiredis1.1.0 | 1.2.0-6+b3
@@ -662,8 +662,8 @@ libperl5.40 | 5.40.1-6
 libproc2-0 | 2:4.0.4-9
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.7-1
-libpython3.13-minimal | 3.13.7-1
-libpython3.13-stdlib | 3.13.7-1
+libpython3.13-minimal | 3.13.8-1
+libpython3.13-stdlib | 3.13.8-1
 libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
@@ -696,7 +696,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.10-1
+linux-libc-dev | 6.16.11-1
 login | 1:4.16.0-2+really2.41.2-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -734,8 +734,8 @@ python3-typeguard | 4.4.4-1
 python3-typing-extensions | 4.15.0-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2
-python3.13 | 3.13.7-1
-python3.13-minimal | 3.13.7-1
+python3.13 | 3.13.8-1
+python3.13-minimal | 3.13.8-1
 readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -761,7 +761,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.1-1
 cmake | 4.1.1+really3.31.6-2
-curl | 8.16.0-2
+curl | 8.16.0-4
 g++-12 | 12.5.0-6
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -798,7 +798,7 @@ cmake | 4.1.1+really3.31.6-2
 cmake-data | 4.1.1+really3.31.6-2
 coreutils | 9.7-3
 cpp-12 | 12.5.0-6
-curl | 8.16.0-2
+curl | 8.16.0-4
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -850,8 +850,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.45-7
 libctf0 | 2.45-7
-libcurl3t64-gnutls | 8.16.0-2
-libcurl4t64 | 8.16.0-2
+libcurl3t64-gnutls | 8.16.0-4
+libcurl4t64 | 8.16.0-4
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
@@ -866,7 +866,7 @@ libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.10-2
 libgomp1 | 15.2.0-4
-libgpg-error0 | 1.55-2
+libgpg-error0 | 1.56-2
 libgprofng0 | 2.45-7
 libgssapi-krb5-2 | 1.21.3-5
 libhiredis1.1.0 | 1.2.0-6+b3
@@ -909,8 +909,8 @@ libperl5.40 | 5.40.1-6
 libproc2-0 | 2:4.0.4-9
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.7-1
-libpython3.13-minimal | 3.13.7-1
-libpython3.13-stdlib | 3.13.7-1
+libpython3.13-minimal | 3.13.8-1
+libpython3.13-stdlib | 3.13.8-1
 libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
@@ -943,7 +943,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.10-1
+linux-libc-dev | 6.16.11-1
 login | 1:4.16.0-2+really2.41.2-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -981,8 +981,8 @@ python3-typeguard | 4.4.4-1
 python3-typing-extensions | 4.15.0-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2
-python3.13 | 3.13.7-1
-python3.13-minimal | 3.13.7-1
+python3.13 | 3.13.8-1
+python3.13-minimal | 3.13.8-1
 readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -1008,7 +1008,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.1-1
 cmake | 4.1.1+really3.31.6-2
-curl | 8.16.0-2
+curl | 8.16.0-4
 g++-11 | 11.5.0-7
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
@@ -1045,7 +1045,7 @@ cmake | 4.1.1+really3.31.6-2
 cmake-data | 4.1.1+really3.31.6-2
 coreutils | 9.7-3
 cpp-11 | 11.5.0-7
-curl | 8.16.0-2
+curl | 8.16.0-4
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -1097,8 +1097,8 @@ libcrypt-dev | 1:4.4.38-1
 libcrypt1 | 1:4.4.38-1
 libctf-nobfd0 | 2.45-7
 libctf0 | 2.45-7
-libcurl3t64-gnutls | 8.16.0-2
-libcurl4t64 | 8.16.0-2
+libcurl3t64-gnutls | 8.16.0-4
+libcurl4t64 | 8.16.0-4
 libdb5.3t64 | 5.3.28+dfsg2-9
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
@@ -1113,7 +1113,7 @@ libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.10-2
 libgomp1 | 15.2.0-4
-libgpg-error0 | 1.55-2
+libgpg-error0 | 1.56-2
 libgprofng0 | 2.45-7
 libgssapi-krb5-2 | 1.21.3-5
 libhiredis1.1.0 | 1.2.0-6+b3
@@ -1156,8 +1156,8 @@ libperl5.40 | 5.40.1-6
 libproc2-0 | 2:4.0.4-9
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.7-1
-libpython3.13-minimal | 3.13.7-1
-libpython3.13-stdlib | 3.13.7-1
+libpython3.13-minimal | 3.13.8-1
+libpython3.13-stdlib | 3.13.8-1
 libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
@@ -1190,7 +1190,7 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.10-1
+linux-libc-dev | 6.16.11-1
 login | 1:4.16.0-2+really2.41.2-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
@@ -1228,8 +1228,8 @@ python3-typeguard | 4.4.4-1
 python3-typing-extensions | 4.15.0-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2
-python3.13 | 3.13.7-1
-python3.13-minimal | 3.13.7-1
+python3.13 | 3.13.8-1
+python3.13-minimal | 3.13.8-1
 readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
