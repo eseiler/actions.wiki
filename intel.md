@@ -195,8 +195,8 @@ libperl5.40 | 5.40.1-6
 libproc2-0 | 2:4.0.4-9
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.7-1
-libpython3.13-minimal | 3.13.8-1
-libpython3.13-stdlib | 3.13.8-1
+libpython3.13-minimal | 3.13.9-1
+libpython3.13-stdlib | 3.13.9-1
 libquadmath0 | 15.2.0-4
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1
@@ -229,12 +229,12 @@ libxslt1.1 | 1.1.43-0.2
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-1.1
-linux-libc-dev | 6.16.11-1
+linux-libc-dev | 6.16.12-2
 login | 1:4.16.0-2+really2.41.2-2
 login.defs | 1:4.18.0-1
 make | 4.4.1-2
 mawk | 1.3.4.20250131-1
-media-types | 13.0.0
+media-types | 14.0.0
 mount | 2.41.2-2
 ncurses-base | 6.5+20250216-2
 ncurses-bin | 6.5+20250216-2
@@ -267,8 +267,8 @@ python3-typeguard | 4.4.4-1
 python3-typing-extensions | 4.15.0-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2
-python3.13 | 3.13.8-1
-python3.13-minimal | 3.13.8-1
+python3.13 | 3.13.9-1
+python3.13-minimal | 3.13.9-1
 readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
