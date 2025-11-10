@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.1-1
 cmake | 4.1.1+really3.31.6-2
-curl | 8.17.0\~rc3-1
+curl | 8.17.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-3
 git | 1:2.51.0-1
@@ -20,7 +20,7 @@ intel-oneapi-compiler-fpga | 2025.0.4-1519
 intel-sde* | 9.53.0
 libbz2-dev | 1.0.8-6
 libstdc++-15-dev | 15.2.0-7
-make | 4.4.1-2
+make | 4.4.1-3
 patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
@@ -34,9 +34,9 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
 <!-- CONTENT:START (./intel/installed_packages.version) -->
 Package | Version
 --- | ---
-apt | 3.1.8
+apt | 3.1.11
 base-files | 14
-base-passwd | 3.6.7
+base-passwd | 3.6.8
 bash | 5.3-1
 binutils | 2.45-8
 binutils-common | 2.45-8
@@ -51,7 +51,7 @@ cpp | 4:15.2.0-4
 cpp-15 | 15.2.0-7
 cpp-15-x86-64-linux-gnu | 15.2.0-7
 cpp-x86-64-linux-gnu | 4:15.2.0-4
-curl | 8.17.0\~rc3-1
+curl | 8.17.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -109,7 +109,7 @@ intel-oneapi-umf-0.9 | 0.9.1-6
 intel-sde* | 9.53.0
 jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
-libapt-pkg7.0 | 3.1.8
+libapt-pkg7.0 | 3.1.11
 libarchive13t64 | 3.7.4-4+b1
 libasan8 | 15.2.0-7
 libassuan9 | 3.0.2-2
@@ -131,12 +131,12 @@ libcap-ng0 | 0.8.5-4+b1
 libcap2 | 1:2.75-10+b1
 libcc1-0 | 15.2.0-7
 libcom-err2 | 1.47.2-3+b3
-libcrypt-dev | 1:4.4.38-1
-libcrypt1 | 1:4.4.38-1
+libcrypt-dev | 1:4.5.1-1
+libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.45-8
 libctf0 | 2.45-8
-libcurl3t64-gnutls | 8.17.0\~rc3-1
-libcurl4t64 | 8.17.0\~rc3-1
+libcurl3t64-gnutls | 8.17.0-1
+libcurl4t64 | 8.17.0-1
 libdb5.3t64 | 5.3.28+dfsg2-10
 libdebconfclient0 | 0.280
 liberror-perl | 0.17030-1
@@ -145,7 +145,7 @@ libffi8 | 3.5.2-2
 libfmt10 | 10.1.1+ds1-4
 libgcc-15-dev | 15.2.0-7
 libgcc-s1 | 15.2.0-7
-libgcrypt20 | 1.11.2-2
+libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
@@ -170,7 +170,7 @@ libkrb5support0 | 1.21.3-5
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
 liblsan0 | 15.2.0-7
-liblz4-1 | 1.10.0-4
+liblz4-1 | 1.10.0-6
 liblzma5 | 5.8.1-2
 libmd0 | 1.1.0-2+b1
 libmount1 | 2.41.2-4
@@ -215,12 +215,12 @@ libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
 libstdc++-15-dev | 15.2.0-7
 libstdc++6 | 15.2.0-7
-libsystemd0 | 258.1-1
+libsystemd0 | 258.1-2
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20250216-2
 libtsan2 | 15.2.0-7
 libubsan1 | 15.2.0-7
-libudev1 | 258.1-1
+libudev1 | 258.1-2
 libunistring5 | 1.3-2
 libuuid1 | 2.41.2-4
 libuv1t64 | 1.51.0-2
@@ -229,10 +229,10 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-2
-linux-libc-dev | 6.17.6-1
+linux-libc-dev | 6.17.7-2
 login | 1:4.16.0-2+really2.41.2-4
-login.defs | 1:4.18.0-1
-make | 4.4.1-2
+login.defs | 1:4.18.0-2
+make | 4.4.1-3
 mawk | 1.3.4.20250131-1
 media-types | 14.0.0
 mount | 2.41.2-4
@@ -241,7 +241,7 @@ ncurses-bin | 6.5+20250216-2
 netbase | 6.5
 openssl | 3.5.4-1
 openssl-provider-legacy | 3.5.4-1
-passwd | 1:4.18.0-1
+passwd | 1:4.18.0-2
 patch | 2.8-2
 perl | 5.40.1-6
 perl-base | 5.40.1-6
@@ -273,7 +273,7 @@ readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
 sqv | 1.3.0-3
-sysvinit-utils | 3.14-4
+sysvinit-utils | 3.15-5
 tar | 1.35+dfsg-3.1
 tzdata | 2025b-5
 util-linux | 2.41.2-4
