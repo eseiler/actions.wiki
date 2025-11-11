@@ -214,7 +214,7 @@ perl-modules-5.40 | 5.40.1-6
 pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.7-1
-python3-argcomplete | 3.6.2-1
+python3-argcomplete | 3.6.3-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
 python3-inflect | 7.5.0-1
@@ -465,7 +465,7 @@ perl-modules-5.40 | 5.40.1-6
 pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.7-1
-python3-argcomplete | 3.6.2-1
+python3-argcomplete | 3.6.3-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
 python3-inflect | 7.5.0-1
@@ -716,7 +716,7 @@ perl-modules-5.40 | 5.40.1-6
 pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.7-1
-python3-argcomplete | 3.6.2-1
+python3-argcomplete | 3.6.3-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
 python3-inflect | 7.5.0-1
@@ -963,7 +963,7 @@ perl-modules-5.40 | 5.40.1-6
 pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.7-1
-python3-argcomplete | 3.6.2-1
+python3-argcomplete | 3.6.3-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
 python3-inflect | 7.5.0-1
@@ -1210,7 +1210,7 @@ perl-modules-5.40 | 5.40.1-6
 pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.7-1
-python3-argcomplete | 3.6.2-1
+python3-argcomplete | 3.6.3-1
 python3-autocommand | 2.2.2-3
 python3-colorlog | 6.9.0-1
 python3-inflect | 7.5.0-1
