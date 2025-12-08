@@ -161,8 +161,8 @@ libperl5.40 | 5.40.1-7
 libproc2-0 | 2:4.0.4-9
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.9-2
-libpython3.13-minimal | 3.13.11-1
-libpython3.13-stdlib | 3.13.11-1
+libpython3.13-minimal | 3.13.11-1+b1
+libpython3.13-stdlib | 3.13.11-1+b1
 libquadmath0 | 15.2.0-10
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
@@ -195,7 +195,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-2
-linux-libc-dev | 6.17.10-1
+linux-libc-dev | 6.17.11-1
 login | 1:4.16.0-2+really2.41.2-4
 login.defs | 1:4.18.0-2
 make | 4.4.1-3
@@ -233,8 +233,8 @@ python3-typeguard | 4.4.4-1
 python3-typing-extensions | 4.15.0-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
-python3.13 | 3.13.11-1
-python3.13-minimal | 3.13.11-1
+python3.13 | 3.13.11-1+b1
+python3.13-minimal | 3.13.11-1+b1
 readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -413,8 +413,8 @@ libperl5.40 | 5.40.1-7
 libproc2-0 | 2:4.0.4-9
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.9-2
-libpython3.13-minimal | 3.13.11-1
-libpython3.13-stdlib | 3.13.11-1
+libpython3.13-minimal | 3.13.11-1+b1
+libpython3.13-stdlib | 3.13.11-1+b1
 libquadmath0 | 15.2.0-10
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
@@ -447,7 +447,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-2
-linux-libc-dev | 6.17.10-1
+linux-libc-dev | 6.17.11-1
 login | 1:4.16.0-2+really2.41.2-4
 login.defs | 1:4.18.0-2
 make | 4.4.1-3
@@ -485,8 +485,8 @@ python3-typeguard | 4.4.4-1
 python3-typing-extensions | 4.15.0-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
-python3.13 | 3.13.11-1
-python3.13-minimal | 3.13.11-1
+python3.13 | 3.13.11-1+b1
+python3.13-minimal | 3.13.11-1+b1
 readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -665,8 +665,8 @@ libperl5.40 | 5.40.1-7
 libproc2-0 | 2:4.0.4-9
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.9-2
-libpython3.13-minimal | 3.13.11-1
-libpython3.13-stdlib | 3.13.11-1
+libpython3.13-minimal | 3.13.11-1+b1
+libpython3.13-stdlib | 3.13.11-1+b1
 libquadmath0 | 15.2.0-10
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
@@ -699,7 +699,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-2
-linux-libc-dev | 6.17.10-1
+linux-libc-dev | 6.17.11-1
 login | 1:4.16.0-2+really2.41.2-4
 login.defs | 1:4.18.0-2
 make | 4.4.1-3
@@ -737,8 +737,8 @@ python3-typeguard | 4.4.4-1
 python3-typing-extensions | 4.15.0-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
-python3.13 | 3.13.11-1
-python3.13-minimal | 3.13.11-1
+python3.13 | 3.13.11-1+b1
+python3.13-minimal | 3.13.11-1+b1
 readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -913,8 +913,8 @@ libperl5.40 | 5.40.1-7
 libproc2-0 | 2:4.0.4-9
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.9-2
-libpython3.13-minimal | 3.13.11-1
-libpython3.13-stdlib | 3.13.11-1
+libpython3.13-minimal | 3.13.11-1+b1
+libpython3.13-stdlib | 3.13.11-1+b1
 libquadmath0 | 15.2.0-10
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
@@ -947,7 +947,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-2
-linux-libc-dev | 6.17.10-1
+linux-libc-dev | 6.17.11-1
 login | 1:4.16.0-2+really2.41.2-4
 login.defs | 1:4.18.0-2
 make | 4.4.1-3
@@ -985,8 +985,8 @@ python3-typeguard | 4.4.4-1
 python3-typing-extensions | 4.15.0-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
-python3.13 | 3.13.11-1
-python3.13-minimal | 3.13.11-1
+python3.13 | 3.13.11-1+b1
+python3.13-minimal | 3.13.11-1+b1
 readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
@@ -1161,8 +1161,8 @@ libperl5.40 | 5.40.1-7
 libproc2-0 | 2:4.0.4-9
 libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.9-2
-libpython3.13-minimal | 3.13.11-1
-libpython3.13-stdlib | 3.13.11-1
+libpython3.13-minimal | 3.13.11-1+b1
+libpython3.13-stdlib | 3.13.11-1+b1
 libquadmath0 | 15.2.0-10
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
@@ -1195,7 +1195,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
 libyaml-0-2 | 0.2.5-2
 libzstd1 | 1.5.7+dfsg-2
-linux-libc-dev | 6.17.10-1
+linux-libc-dev | 6.17.11-1
 login | 1:4.16.0-2+really2.41.2-4
 login.defs | 1:4.18.0-2
 make | 4.4.1-3
@@ -1233,8 +1233,8 @@ python3-typeguard | 4.4.4-1
 python3-typing-extensions | 4.15.0-1
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
-python3.13 | 3.13.11-1
-python3.13-minimal | 3.13.11-1
+python3.13 | 3.13.11-1+b1
+python3.13-minimal | 3.13.11-1+b1
 readline-common | 8.3-3
 rpcsvc-proto | 1.4.3-1
 sed | 4.9-2
