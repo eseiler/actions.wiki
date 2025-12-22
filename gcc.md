@@ -10,7 +10,7 @@ ca-certificates | 20250419
 ccache | 4.12.2-1
 cmake | 4.1.1+really3.31.6-2
 curl | 8.18.0\~rc2-1
-g++-15 | 15.2.0-11
+g++-15 | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -23,7 +23,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -45,8 +45,8 @@ ccache | 4.12.2-1
 cmake | 4.1.1+really3.31.6-2
 cmake-data | 4.1.1+really3.31.6-2
 coreutils | 9.7-3
-cpp-15 | 15.2.0-11
-cpp-15-x86-64-linux-gnu | 15.2.0-11
+cpp-15 | 15.2.0-12
+cpp-15-x86-64-linux-gnu | 15.2.0-12
 curl | 8.18.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.91
@@ -55,11 +55,11 @@ debianutils | 5.23.2
 diffutils | 1:3.12-1
 dpkg | 1.22.21
 findutils | 4.10.0-3
-g++-15 | 15.2.0-11
-g++-15-x86-64-linux-gnu | 15.2.0-11
-gcc-15 | 15.2.0-11
-gcc-15-base | 15.2.0-11
-gcc-15-x86-64-linux-gnu | 15.2.0-11
+g++-15 | 15.2.0-12
+g++-15-x86-64-linux-gnu | 15.2.0-12
+gcc-15 | 15.2.0-12
+gcc-15-base | 15.2.0-12
+gcc-15-x86-64-linux-gnu | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -76,9 +76,9 @@ jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
-libasan8 | 15.2.0-11
+libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -95,7 +95,7 @@ libc6 | 2.42-6
 libc6-dev | 2.42-6
 libcap-ng0 | 0.8.5-4+b2
 libcap2 | 1:2.75-10+b2
-libcc1-0 | 15.2.0-11
+libcc1-0 | 15.2.0-12
 libcom-err2 | 1.47.2-3+b4
 libcrypt-dev | 1:4.5.1-1
 libcrypt1 | 1:4.5.1-1
@@ -109,24 +109,24 @@ liberror-perl | 0.17030-1
 libexpat1 | 2.7.3-1
 libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
-libgcc-15-dev | 15.2.0-11
-libgcc-s1 | 15.2.0-11
+libgcc-15-dev | 15.2.0-12
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
-libhwasan0 | 15.2.0-11
+libhwasan0 | 15.2.0-12
 libidn2-0 | 2.3.8-4
 libisl23 | 0.27-1
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -135,7 +135,7 @@ libkrb5-3 | 1.22.1-2
 libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma5 | 5.8.1-2
 libmd0 | 1.1.0-2+b1
@@ -163,7 +163,7 @@ libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.9-2
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -179,13 +179,13 @@ libsmartcols1 | 2.41.2-4
 libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
-libstdc++-15-dev | 15.2.0-11
-libstdc++6 | 15.2.0-11
+libstdc++-15-dev | 15.2.0-12
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
-libtsan2 | 15.2.0-11
-libubsan1 | 15.2.0-11
+libtsan2 | 15.2.0-12
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libuuid1 | 2.41.2-4
@@ -193,7 +193,7 @@ libuv1t64 | 1.51.0-2
 libxml2-16 | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-2
 linux-libc-dev | 6.17.12-1
 login | 1:4.16.0-2+really2.41.2-4
@@ -216,7 +216,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -230,7 +230,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -246,8 +246,8 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -274,7 +274,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -311,7 +311,7 @@ g++-14-x86-64-linux-gnu | 14.3.0-10
 gcc-14 | 14.3.0-10
 gcc-14-base | 14.3.0-10
 gcc-14-x86-64-linux-gnu | 14.3.0-10
-gcc-15-base | 15.2.0-11
+gcc-15-base | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -328,9 +328,9 @@ jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
-libasan8 | 15.2.0-11
+libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -347,7 +347,7 @@ libc6 | 2.42-6
 libc6-dev | 2.42-6
 libcap-ng0 | 0.8.5-4+b2
 libcap2 | 1:2.75-10+b2
-libcc1-0 | 15.2.0-11
+libcc1-0 | 15.2.0-12
 libcom-err2 | 1.47.2-3+b4
 libcrypt-dev | 1:4.5.1-1
 libcrypt1 | 1:4.5.1-1
@@ -362,23 +362,23 @@ libexpat1 | 2.7.3-1
 libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
 libgcc-14-dev | 14.3.0-10
-libgcc-s1 | 15.2.0-11
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
-libhwasan0 | 15.2.0-11
+libhwasan0 | 15.2.0-12
 libidn2-0 | 2.3.8-4
 libisl23 | 0.27-1
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -387,7 +387,7 @@ libkrb5-3 | 1.22.1-2
 libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma5 | 5.8.1-2
 libmd0 | 1.1.0-2+b1
@@ -415,7 +415,7 @@ libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.9-2
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -432,12 +432,12 @@ libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
 libstdc++-14-dev | 14.3.0-10
-libstdc++6 | 15.2.0-11
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
-libtsan2 | 15.2.0-11
-libubsan1 | 15.2.0-11
+libtsan2 | 15.2.0-12
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libuuid1 | 2.41.2-4
@@ -445,7 +445,7 @@ libuv1t64 | 1.51.0-2
 libxml2-16 | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-2
 linux-libc-dev | 6.17.12-1
 login | 1:4.16.0-2+really2.41.2-4
@@ -468,7 +468,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -482,7 +482,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -498,8 +498,8 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -526,7 +526,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -563,7 +563,7 @@ g++-13-x86-64-linux-gnu | 13.4.0-4
 gcc-13 | 13.4.0-4
 gcc-13-base | 13.4.0-4
 gcc-13-x86-64-linux-gnu | 13.4.0-4
-gcc-15-base | 15.2.0-11
+gcc-15-base | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -580,9 +580,9 @@ jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
-libasan8 | 15.2.0-11
+libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -599,7 +599,7 @@ libc6 | 2.42-6
 libc6-dev | 2.42-6
 libcap-ng0 | 0.8.5-4+b2
 libcap2 | 1:2.75-10+b2
-libcc1-0 | 15.2.0-11
+libcc1-0 | 15.2.0-12
 libcom-err2 | 1.47.2-3+b4
 libcrypt-dev | 1:4.5.1-1
 libcrypt1 | 1:4.5.1-1
@@ -614,23 +614,23 @@ libexpat1 | 2.7.3-1
 libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
 libgcc-13-dev | 13.4.0-4
-libgcc-s1 | 15.2.0-11
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
-libhwasan0 | 15.2.0-11
+libhwasan0 | 15.2.0-12
 libidn2-0 | 2.3.8-4
 libisl23 | 0.27-1
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -639,7 +639,7 @@ libkrb5-3 | 1.22.1-2
 libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma5 | 5.8.1-2
 libmd0 | 1.1.0-2+b1
@@ -667,7 +667,7 @@ libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.9-2
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -684,12 +684,12 @@ libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
 libstdc++-13-dev | 13.4.0-4
-libstdc++6 | 15.2.0-11
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
-libtsan2 | 15.2.0-11
-libubsan1 | 15.2.0-11
+libtsan2 | 15.2.0-12
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libuuid1 | 2.41.2-4
@@ -697,7 +697,7 @@ libuv1t64 | 1.51.0-2
 libxml2-16 | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-2
 linux-libc-dev | 6.17.12-1
 login | 1:4.16.0-2+really2.41.2-4
@@ -720,7 +720,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -734,7 +734,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -750,8 +750,8 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -778,7 +778,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -812,7 +812,7 @@ findutils | 4.10.0-3
 g++-12 | 12.5.0-6
 gcc-12 | 12.5.0-6
 gcc-12-base | 12.5.0-6
-gcc-15-base | 15.2.0-11
+gcc-15-base | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -829,9 +829,9 @@ jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
-libasan8 | 15.2.0-11
+libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -848,7 +848,7 @@ libc6 | 2.42-6
 libc6-dev | 2.42-6
 libcap-ng0 | 0.8.5-4+b2
 libcap2 | 1:2.75-10+b2
-libcc1-0 | 15.2.0-11
+libcc1-0 | 15.2.0-12
 libcom-err2 | 1.47.2-3+b4
 libcrypt-dev | 1:4.5.1-1
 libcrypt1 | 1:4.5.1-1
@@ -863,13 +863,13 @@ libexpat1 | 2.7.3-1
 libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
 libgcc-12-dev | 12.5.0-6
-libgcc-s1 | 15.2.0-11
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
@@ -877,8 +877,8 @@ libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
 libidn2-0 | 2.3.8-4
 libisl23 | 0.27-1
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -887,7 +887,7 @@ libkrb5-3 | 1.22.1-2
 libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma5 | 5.8.1-2
 libmd0 | 1.1.0-2+b1
@@ -915,7 +915,7 @@ libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.9-2
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -932,12 +932,12 @@ libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
 libstdc++-12-dev | 12.5.0-6
-libstdc++6 | 15.2.0-11
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
-libtsan2 | 15.2.0-11
-libubsan1 | 15.2.0-11
+libtsan2 | 15.2.0-12
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libuuid1 | 2.41.2-4
@@ -945,7 +945,7 @@ libuv1t64 | 1.51.0-2
 libxml2-16 | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-2
 linux-libc-dev | 6.17.12-1
 login | 1:4.16.0-2+really2.41.2-4
@@ -968,7 +968,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -982,7 +982,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -998,8 +998,8 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -1026,7 +1026,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -1060,7 +1060,7 @@ findutils | 4.10.0-3
 g++-11 | 11.5.0-7
 gcc-11 | 11.5.0-7
 gcc-11-base | 11.5.0-7
-gcc-15-base | 15.2.0-11
+gcc-15-base | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -1079,7 +1079,7 @@ libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
 libasan6 | 11.5.0-7
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -1096,7 +1096,7 @@ libc6 | 2.42-6
 libc6-dev | 2.42-6
 libcap-ng0 | 0.8.5-4+b2
 libcap2 | 1:2.75-10+b2
-libcc1-0 | 15.2.0-11
+libcc1-0 | 15.2.0-12
 libcom-err2 | 1.47.2-3+b4
 libcrypt-dev | 1:4.5.1-1
 libcrypt1 | 1:4.5.1-1
@@ -1111,13 +1111,13 @@ libexpat1 | 2.7.3-1
 libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
 libgcc-11-dev | 11.5.0-7
-libgcc-s1 | 15.2.0-11
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
@@ -1125,8 +1125,8 @@ libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
 libidn2-0 | 2.3.8-4
 libisl23 | 0.27-1
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -1135,7 +1135,7 @@ libkrb5-3 | 1.22.1-2
 libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma5 | 5.8.1-2
 libmd0 | 1.1.0-2+b1
@@ -1163,7 +1163,7 @@ libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.9-2
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -1180,12 +1180,12 @@ libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
 libstdc++-11-dev | 11.5.0-7
-libstdc++6 | 15.2.0-11
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
 libtsan0 | 11.5.0-7
-libubsan1 | 15.2.0-11
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libuuid1 | 2.41.2-4
@@ -1193,7 +1193,7 @@ libuv1t64 | 1.51.0-2
 libxml2-16 | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-2
 linux-libc-dev | 6.17.12-1
 login | 1:4.16.0-2+really2.41.2-4
@@ -1216,7 +1216,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -1230,7 +1230,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -1246,7 +1246,7 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>

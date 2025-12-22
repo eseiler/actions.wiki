@@ -33,7 +33,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -67,7 +67,7 @@ debianutils | 5.23.2
 diffutils | 1:3.12-1
 dpkg | 1.22.21
 findutils | 4.10.0-3
-gcc-15-base | 15.2.0-11
+gcc-15-base | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -81,14 +81,14 @@ hostname | 3.25
 init-system-helpers | 1.69
 intel-sde* | 9.53.0
 jq | 1.8.1-4
-lib32gcc-s1 | 15.2.0-11
-lib32stdc++6 | 15.2.0-11
+lib32gcc-s1 | 15.2.0-12
+lib32stdc++6 | 15.2.0-12
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
-libasan8 | 15.2.0-11
+libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -131,23 +131,23 @@ libffi-dev | 3.5.2-3
 libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
 libgc1 | 1:8.2.10-1
-libgcc-15-dev | 15.2.0-11
-libgcc-s1 | 15.2.0-11
+libgcc-15-dev | 15.2.0-12
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
-libhwasan0 | 15.2.0-11
+libhwasan0 | 15.2.0-12
 libidn2-0 | 2.3.8-4
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -157,7 +157,7 @@ libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
 libllvm21 | 1:21.1.8\~++20251210013135+4582a800c588-1\~exp1\~20251210013253.73
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma-dev | 5.8.1-2
 liblzma5 | 5.8.1-2
@@ -173,8 +173,8 @@ libngtcp2-16 | 1.16.0-1
 libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3
-libobjc-15-dev | 15.2.0-11
-libobjc4 | 15.2.0-11
+libobjc-15-dev | 15.2.0-12
+libobjc4 | 15.2.0-12
 libomp-21-dev | 1:21.1.8\~++20251210013135+4582a800c588-1\~exp1\~20251210013253.73
 libomp5 | 1:21.1.8\~++20251210013135+4582a800c588-1\~exp1\~20251210013253.73
 libonig5 | 6.9.10-1
@@ -192,7 +192,7 @@ libpython3-stdlib | 3.13.9-2
 libpython3.13 | 3.13.11-1+b1
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -208,13 +208,13 @@ libsmartcols1 | 2.41.2-4
 libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
-libstdc++-15-dev | 15.2.0-11
-libstdc++6 | 15.2.0-11
+libstdc++-15-dev | 15.2.0-12
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
-libtsan2 | 15.2.0-11
-libubsan1 | 15.2.0-11
+libtsan2 | 15.2.0-12
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libuuid1 | 2.41.2-4
@@ -223,7 +223,7 @@ libxml2-16 | 2.15.1+dfsg-2+b1
 libxml2-dev | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-2
@@ -254,7 +254,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -268,7 +268,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -284,8 +284,8 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -322,7 +322,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -357,7 +357,7 @@ diffutils | 1:3.12-1
 dpkg | 1.22.21
 findutils | 4.10.0-3
 gcc-14-base | 14.3.0-10
-gcc-15-base | 15.2.0-11
+gcc-15-base | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -371,14 +371,14 @@ hostname | 3.25
 init-system-helpers | 1.69
 intel-sde* | 9.53.0
 jq | 1.8.1-4
-lib32gcc-s1 | 15.2.0-11
-lib32stdc++6 | 15.2.0-11
+lib32gcc-s1 | 15.2.0-12
+lib32stdc++6 | 15.2.0-12
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
-libasan8 | 15.2.0-11
+libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -422,22 +422,22 @@ libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
 libgc1 | 1:8.2.10-1
 libgcc-14-dev | 14.3.0-10
-libgcc-s1 | 15.2.0-11
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
-libhwasan0 | 15.2.0-11
+libhwasan0 | 15.2.0-12
 libidn2-0 | 2.3.8-4
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -447,7 +447,7 @@ libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
 libllvm20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma-dev | 5.8.1-2
 liblzma5 | 5.8.1-2
@@ -464,7 +464,7 @@ libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3
 libobjc-14-dev | 14.3.0-10
-libobjc4 | 15.2.0-11
+libobjc4 | 15.2.0-12
 libomp-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libomp5-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libonig5 | 6.9.10-1
@@ -482,7 +482,7 @@ libpython3-stdlib | 3.13.9-2
 libpython3.13 | 3.13.11-1+b1
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -499,12 +499,12 @@ libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
 libstdc++-14-dev | 14.3.0-10
-libstdc++6 | 15.2.0-11
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
-libtsan2 | 15.2.0-11
-libubsan1 | 15.2.0-11
+libtsan2 | 15.2.0-12
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libunwind | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -516,7 +516,7 @@ libxml2-16 | 2.15.1+dfsg-2+b1
 libxml2-dev | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-2
@@ -547,7 +547,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -561,7 +561,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -577,8 +577,8 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -616,7 +616,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -651,7 +651,7 @@ diffutils | 1:3.12-1
 dpkg | 1.22.21
 findutils | 4.10.0-3
 gcc-14-base | 14.3.0-10
-gcc-15-base | 15.2.0-11
+gcc-15-base | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -665,14 +665,14 @@ hostname | 3.25
 init-system-helpers | 1.69
 intel-sde* | 9.53.0
 jq | 1.8.1-4
-lib32gcc-s1 | 15.2.0-11
-lib32stdc++6 | 15.2.0-11
+lib32gcc-s1 | 15.2.0-12
+lib32stdc++6 | 15.2.0-12
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
-libasan8 | 15.2.0-11
+libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -716,22 +716,22 @@ libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
 libgc1 | 1:8.2.10-1
 libgcc-14-dev | 14.3.0-10
-libgcc-s1 | 15.2.0-11
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
-libhwasan0 | 15.2.0-11
+libhwasan0 | 15.2.0-12
 libidn2-0 | 2.3.8-4
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -741,7 +741,7 @@ libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
 libllvm19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma-dev | 5.8.1-2
 liblzma5 | 5.8.1-2
@@ -758,7 +758,7 @@ libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3
 libobjc-14-dev | 14.3.0-10
-libobjc4 | 15.2.0-11
+libobjc4 | 15.2.0-12
 libomp-19-dev | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 libomp5-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 libonig5 | 6.9.10-1
@@ -776,7 +776,7 @@ libpython3-stdlib | 3.13.9-2
 libpython3.13 | 3.13.11-1+b1
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -793,12 +793,12 @@ libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
 libstdc++-14-dev | 14.3.0-10
-libstdc++6 | 15.2.0-11
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
-libtsan2 | 15.2.0-11
-libubsan1 | 15.2.0-11
+libtsan2 | 15.2.0-12
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libunwind-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
@@ -810,7 +810,7 @@ libxml2-16 | 2.15.1+dfsg-2+b1
 libxml2-dev | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-2
@@ -841,7 +841,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -855,7 +855,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -871,8 +871,8 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -910,7 +910,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -945,7 +945,7 @@ diffutils | 1:3.12-1
 dpkg | 1.22.21
 findutils | 4.10.0-3
 gcc-14-base | 14.3.0-10
-gcc-15-base | 15.2.0-11
+gcc-15-base | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -959,14 +959,14 @@ hostname | 3.25
 init-system-helpers | 1.69
 intel-sde* | 9.53.0
 jq | 1.8.1-4
-lib32gcc-s1 | 15.2.0-11
-lib32stdc++6 | 15.2.0-11
+lib32gcc-s1 | 15.2.0-12
+lib32stdc++6 | 15.2.0-12
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
-libasan8 | 15.2.0-11
+libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -1010,22 +1010,22 @@ libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
 libgc1 | 1:8.2.10-1
 libgcc-14-dev | 14.3.0-10
-libgcc-s1 | 15.2.0-11
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
-libhwasan0 | 15.2.0-11
+libhwasan0 | 15.2.0-12
 libidn2-0 | 2.3.8-4
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -1035,7 +1035,7 @@ libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
 libllvm18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma-dev | 5.8.1-2
 liblzma5 | 5.8.1-2
@@ -1052,7 +1052,7 @@ libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3
 libobjc-14-dev | 14.3.0-10
-libobjc4 | 15.2.0-11
+libobjc4 | 15.2.0-12
 libomp-18-dev | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 libomp5-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 libonig5 | 6.9.10-1
@@ -1070,7 +1070,7 @@ libpython3-stdlib | 3.13.9-2
 libpython3.13 | 3.13.11-1+b1
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -1087,12 +1087,12 @@ libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
 libstdc++-14-dev | 14.3.0-10
-libstdc++6 | 15.2.0-11
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
-libtsan2 | 15.2.0-11
-libubsan1 | 15.2.0-11
+libtsan2 | 15.2.0-12
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libunwind-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
@@ -1104,7 +1104,7 @@ libxml2-16 | 2.15.1+dfsg-2+b1
 libxml2-dev | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-2
@@ -1135,7 +1135,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -1149,7 +1149,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -1165,8 +1165,8 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -1203,7 +1203,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -1238,7 +1238,7 @@ diffutils | 1:3.12-1
 dpkg | 1.22.21
 findutils | 4.10.0-3
 gcc-13-base | 13.4.0-4
-gcc-15-base | 15.2.0-11
+gcc-15-base | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -1255,9 +1255,9 @@ jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
-libasan8 | 15.2.0-11
+libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -1300,22 +1300,22 @@ libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
 libgc1 | 1:8.2.10-1
 libgcc-13-dev | 13.4.0-4
-libgcc-s1 | 15.2.0-11
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
-libhwasan0 | 15.2.0-11
+libhwasan0 | 15.2.0-12
 libidn2-0 | 2.3.8-4
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -1325,7 +1325,7 @@ libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
 libllvm17t64 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma-dev | 5.8.1-2
 liblzma5 | 5.8.1-2
@@ -1342,7 +1342,7 @@ libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3
 libobjc-13-dev | 13.4.0-4
-libobjc4 | 15.2.0-11
+libobjc4 | 15.2.0-12
 libomp-17-dev | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 libomp5-17t64 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 libonig5 | 6.9.10-1
@@ -1360,7 +1360,7 @@ libpython3-stdlib | 3.13.9-2
 libpython3.13 | 3.13.11-1+b1
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -1377,12 +1377,12 @@ libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
 libstdc++-13-dev | 13.4.0-4
-libstdc++6 | 15.2.0-11
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
-libtsan2 | 15.2.0-11
-libubsan1 | 15.2.0-11
+libtsan2 | 15.2.0-12
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libunwind-17-dev | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
@@ -1394,7 +1394,7 @@ libxml2-16 | 2.15.1+dfsg-2+b1
 libxml2-dev | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-2
@@ -1425,7 +1425,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -1439,7 +1439,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -1455,8 +1455,8 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -1493,7 +1493,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -1528,7 +1528,7 @@ diffutils | 1:3.12-1
 dpkg | 1.22.21
 findutils | 4.10.0-3
 gcc-13-base | 13.4.0-4
-gcc-15-base | 15.2.0-11
+gcc-15-base | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -1542,14 +1542,14 @@ hostname | 3.25
 init-system-helpers | 1.69
 intel-sde* | 9.53.0
 jq | 1.8.1-4
-lib32gcc-s1 | 15.2.0-11
-lib32stdc++6 | 15.2.0-11
+lib32gcc-s1 | 15.2.0-12
+lib32stdc++6 | 15.2.0-12
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
-libasan8 | 15.2.0-11
+libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -1593,22 +1593,22 @@ libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
 libgc1 | 1:8.2.10-1
 libgcc-13-dev | 13.4.0-4
-libgcc-s1 | 15.2.0-11
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
-libhwasan0 | 15.2.0-11
+libhwasan0 | 15.2.0-12
 libidn2-0 | 2.3.8-4
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -1618,7 +1618,7 @@ libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
 libllvm16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma-dev | 5.8.1-2
 liblzma5 | 5.8.1-2
@@ -1635,7 +1635,7 @@ libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3
 libobjc-13-dev | 13.4.0-4
-libobjc4 | 15.2.0-11
+libobjc4 | 15.2.0-12
 libomp-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 libomp5-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 libonig5 | 6.9.10-1
@@ -1653,7 +1653,7 @@ libpython3-stdlib | 3.13.9-2
 libpython3.13 | 3.13.11-1+b1
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -1670,12 +1670,12 @@ libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
 libstdc++-13-dev | 13.4.0-4
-libstdc++6 | 15.2.0-11
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
-libtsan2 | 15.2.0-11
-libubsan1 | 15.2.0-11
+libtsan2 | 15.2.0-12
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libunwind-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -1687,7 +1687,7 @@ libxml2-16 | 2.15.1+dfsg-2+b1
 libxml2-dev | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-2
@@ -1718,7 +1718,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -1732,7 +1732,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -1748,8 +1748,8 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -1786,7 +1786,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
 
@@ -1821,7 +1821,7 @@ diffutils | 1:3.12-1
 dpkg | 1.22.21
 findutils | 4.10.0-3
 gcc-13-base | 13.4.0-4
-gcc-15-base | 15.2.0-11
+gcc-15-base | 15.2.0-12
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -1835,14 +1835,14 @@ hostname | 3.25
 init-system-helpers | 1.69
 intel-sde* | 9.53.0
 jq | 1.8.1-4
-lib32gcc-s1 | 15.2.0-11
-lib32stdc++6 | 15.2.0-11
+lib32gcc-s1 | 15.2.0-12
+lib32stdc++6 | 15.2.0-12
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
 libarchive13t64 | 3.7.4-4+b1
-libasan8 | 15.2.0-11
+libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
-libatomic1 | 15.2.0-11
+libatomic1 | 15.2.0-12
 libattr1 | 1:2.5.2-3
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
@@ -1887,22 +1887,22 @@ libffi8 | 3.5.2-3
 libfmt10 | 10.1.1+ds1-4
 libgc1 | 1:8.2.10-1
 libgcc-13-dev | 13.4.0-4
-libgcc-s1 | 15.2.0-11
+libgcc-s1 | 15.2.0-12
 libgcrypt20 | 1.11.2-3
 libgdbm-compat4t64 | 1.26-1
 libgdbm6t64 | 1.26-1
 libgmp10 | 2:6.3.0+dfsg-5
 libgnutls30t64 | 3.8.11-3
-libgomp1 | 15.2.0-11
+libgomp1 | 15.2.0-12
 libgpg-error0 | 1.58-1
 libgprofng0 | 2.45.50.20251209-1
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b3
 libhogweed6t64 | 3.10.2-1
-libhwasan0 | 15.2.0-11
+libhwasan0 | 15.2.0-12
 libidn2-0 | 2.3.8-4
-libitm1 | 15.2.0-11
-libjansson4 | 2.14-2+b3
+libitm1 | 15.2.0-12
+libjansson4 | 2.14-2+b4
 libjq1 | 1.8.1-4
 libjsoncpp26 | 1.9.6-5
 libk5crypto3 | 1.22.1-2
@@ -1912,7 +1912,7 @@ libkrb5support0 | 1.22.1-2
 libksba8 | 1.6.7-2+b1
 libldap2 | 2.6.10+dfsg-1
 libllvm15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
-liblsan0 | 15.2.0-11
+liblsan0 | 15.2.0-12
 liblz4-1 | 1.10.0-6
 liblzma-dev | 5.8.1-2
 liblzma5 | 5.8.1-2
@@ -1929,7 +1929,7 @@ libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3
 libobjc-13-dev | 13.4.0-4
-libobjc4 | 15.2.0-11
+libobjc4 | 15.2.0-12
 libomp-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 libomp5-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 libonig5 | 6.9.10-1
@@ -1946,7 +1946,7 @@ libpsl5t64 | 0.21.2-1.1+b1
 libpython3-stdlib | 3.13.9-2
 libpython3.13-minimal | 3.13.11-1+b1
 libpython3.13-stdlib | 3.13.11-1+b1
-libquadmath0 | 15.2.0-11
+libquadmath0 | 15.2.0-12
 libreadline8t64 | 8.3-3
 librhash1 | 1.4.6-1.1
 librtmp1 | 2.4+20151223.gitfa8646d.1-3
@@ -1963,12 +1963,12 @@ libsqlite3-0 | 3.46.1-8
 libssh2-1t64 | 1.11.1-1
 libssl3t64 | 3.5.4-1
 libstdc++-13-dev | 13.4.0-4
-libstdc++6 | 15.2.0-11
+libstdc++6 | 15.2.0-12
 libsystemd0 | 259\~rc2-1
 libtasn1-6 | 4.20.0-2
 libtinfo6 | 6.5+20251123-1
-libtsan2 | 15.2.0-11
-libubsan1 | 15.2.0-11
+libtsan2 | 15.2.0-12
+libubsan1 | 15.2.0-12
 libudev1 | 259\~rc2-1
 libunistring5 | 1.3-2
 libunwind-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
@@ -1980,7 +1980,7 @@ libxml2-16 | 2.15.1+dfsg-2+b1
 libxml2-dev | 2.15.1+dfsg-2+b1
 libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2
-libyaml-0-2 | 0.2.5-2
+libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1
 libz3-dev | 4.13.3-1
 libzstd1 | 1.5.7+dfsg-2
@@ -2011,7 +2011,7 @@ pinentry-curses | 1.3.2-3
 procps | 2:4.0.4-9
 python3 | 3.13.9-2
 python3-argcomplete | 3.6.3-1
-python3-autocommand | 2.2.2-3
+python3-autocommand | 2.2.2-4
 python3-colorlog | 6.10.1-1
 python3-inflect | 7.5.0-1
 python3-jaraco.context | 6.0.1-1
@@ -2025,7 +2025,7 @@ python3-pkg-resources | 78.1.1-0.1
 python3-pygments | 2.18.0+dfsg-2
 python3-tomlkit | 0.13.3-2
 python3-typeguard | 4.4.4-1
-python3-typing-extensions | 4.15.0-1
+python3-typing-extensions | 4.15.0-2
 python3-xmltodict | 0.13.0-1
 python3-yaml | 6.0.2-2+b1
 python3.13 | 3.13.11-1+b1
@@ -2041,7 +2041,7 @@ util-linux | 2.41.2-4
 wget | 1.25.0-2
 xz-utils | 5.8.1-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-1+b1
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b1
+zlib1g | 1:1.3.dfsg+really1.3.1-1+b2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-1+b2
 <!-- CONTENT:END -->
 </details>
