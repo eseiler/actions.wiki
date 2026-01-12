@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.2-1
 cmake | 4.1.1+really3.31.6-2
-curl | 8.18.0\~rc3-1
+curl | 8.18.0-1
 gcovr | 7.2+really-1.1
 gh | 2.46.0-4
 git | 1:2.51.0-1
@@ -51,7 +51,7 @@ cpp | 4:15.2.0-4
 cpp-15 | 15.2.0-12
 cpp-15-x86-64-linux-gnu | 15.2.0-12
 cpp-x86-64-linux-gnu | 4:15.2.0-4
-curl | 8.18.0\~rc3-1
+curl | 8.18.0-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -110,7 +110,7 @@ intel-sde* | 9.53.0
 jq | 1.8.1-4
 libacl1 | 2.3.2-2+b1
 libapt-pkg7.0 | 3.1.12
-libarchive13t64 | 3.7.4-4+b1
+libarchive13t64 | 3.8.5-1
 libasan8 | 15.2.0-12
 libassuan9 | 3.0.2-2
 libatomic1 | 15.2.0-12
@@ -135,8 +135,8 @@ libcom-err2 | 1.47.2-3+b8
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.45.50.20251209-1
 libctf0 | 2.45.50.20251209-1
-libcurl3t64-gnutls | 8.18.0\~rc3-1
-libcurl4t64 | 8.18.0\~rc3-1
+libcurl3t64-gnutls | 8.18.0-1
+libcurl4t64 | 8.18.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
