@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.3-1
 cmake | 4.2.3-2
-curl | 8.18.0-2
+curl | 8.19.0\~rc2-1
 g++-15 | 15.2.0-13
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -23,7 +23,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.2-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-3
 <!-- CONTENT:END -->
 </details>
 
@@ -36,9 +36,9 @@ apt | 3.1.15
 base-files | 14
 base-passwd | 3.6.8
 bash | 5.3-1
-binutils | 2.46-1
-binutils-common | 2.46-1
-binutils-x86-64-linux-gnu | 2.46-1
+binutils | 2.46-2
+binutils-common | 2.46-2
+binutils-x86-64-linux-gnu | 2.46-2
 bsdutils | 1:2.41.3-3
 ca-certificates | 20250419
 ccache | 4.12.3-1
@@ -47,7 +47,7 @@ cmake-data | 4.2.3-2
 coreutils | 9.7-3
 cpp-15 | 15.2.0-13
 cpp-15-x86-64-linux-gnu | 15.2.0-13
-curl | 8.18.0-2
+curl | 8.19.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -82,7 +82,7 @@ libatomic1 | 15.2.0-13
 libattr1 | 1:2.5.2-3+b1
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
-libbinutils | 2.46-1
+libbinutils | 2.46-2
 libblkid1 | 2.41.3-3
 libbrotli1 | 1.2.0-3
 libbsd0 | 0.12.2-2+b1
@@ -98,10 +98,10 @@ libcap2 | 1:2.75-10+b5
 libcc1-0 | 15.2.0-13
 libcom-err2 | 1.47.2-3+b8
 libcrypt1 | 1:4.5.1-1
-libctf-nobfd0 | 2.46-1
-libctf0 | 2.46-1
-libcurl3t64-gnutls | 8.18.0-2
-libcurl4t64 | 8.18.0-2
+libctf-nobfd0 | 2.46-2
+libctf0 | 2.46-2
+libcurl3t64-gnutls | 8.19.0\~rc2-1
+libcurl4t64 | 8.19.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -114,10 +114,10 @@ libgcrypt20 | 1.11.2-3+b1
 libgdbm-compat4t64 | 1.26-1+b1
 libgdbm6t64 | 1.26-1+b1
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-2
+libgnutls30t64 | 3.8.12-3
 libgomp1 | 15.2.0-13
 libgpg-error0 | 1.58-2
-libgprofng0 | 2.46-1
+libgprofng0 | 2.46-2
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b4
 libhogweed6t64 | 3.10.2-1
@@ -150,7 +150,7 @@ libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3+b1
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.10-1+b1
+libp11-kit0 | 0.26.2-2
 libpam-modules | 1.7.0-5+b1
 libpam-modules-bin | 1.7.0-5+b1
 libpam-runtime | 1.7.0-5
@@ -173,7 +173,7 @@ libselinux1 | 3.9-4+b1
 libsemanage-common | 3.9-1
 libsemanage2 | 3.9-1+b1
 libsepol2 | 3.9-2
-libsframe3 | 2.46-1
+libsframe3 | 2.46-2
 libsmartcols1 | 2.41.3-3
 libsqlite3-0 | 3.46.1-9
 libssh2-1t64 | 1.11.1-1+b1
@@ -194,7 +194,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.18.10-1
+linux-libc-dev | 6.18.12-1
 login | 1:4.16.0-2+really2.41.3-3
 login.defs | 1:4.19.2-1
 make | 4.4.1-3
@@ -237,8 +237,8 @@ util-linux | 2.41.3-3
 wget | 1.25.0-2
 xz-utils | 5.8.2-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-2
+zlib1g | 1:1.3.dfsg+really1.3.1-3
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-3
 <!-- CONTENT:END -->
 </details>
 
@@ -251,7 +251,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.3-1
 cmake | 4.2.3-2
-curl | 8.18.0-2
+curl | 8.19.0\~rc2-1
 g++-14 | 14.3.0-12
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -265,7 +265,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.2-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-3
 <!-- CONTENT:END -->
 </details>
 
@@ -278,9 +278,9 @@ apt | 3.1.15
 base-files | 14
 base-passwd | 3.6.8
 bash | 5.3-1
-binutils | 2.46-1
-binutils-common | 2.46-1
-binutils-x86-64-linux-gnu | 2.46-1
+binutils | 2.46-2
+binutils-common | 2.46-2
+binutils-x86-64-linux-gnu | 2.46-2
 bsdutils | 1:2.41.3-3
 ca-certificates | 20250419
 ccache | 4.12.3-1
@@ -289,7 +289,7 @@ cmake-data | 4.2.3-2
 coreutils | 9.7-3
 cpp-14 | 14.3.0-12
 cpp-14-x86-64-linux-gnu | 14.3.0-12
-curl | 8.18.0-2
+curl | 8.19.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -325,7 +325,7 @@ libatomic1 | 15.2.0-13
 libattr1 | 1:2.5.2-3+b1
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
-libbinutils | 2.46-1
+libbinutils | 2.46-2
 libblkid1 | 2.41.3-3
 libbrotli1 | 1.2.0-3
 libbsd0 | 0.12.2-2+b1
@@ -341,10 +341,10 @@ libcap2 | 1:2.75-10+b5
 libcc1-0 | 15.2.0-13
 libcom-err2 | 1.47.2-3+b8
 libcrypt1 | 1:4.5.1-1
-libctf-nobfd0 | 2.46-1
-libctf0 | 2.46-1
-libcurl3t64-gnutls | 8.18.0-2
-libcurl4t64 | 8.18.0-2
+libctf-nobfd0 | 2.46-2
+libctf0 | 2.46-2
+libcurl3t64-gnutls | 8.19.0\~rc2-1
+libcurl4t64 | 8.19.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -357,10 +357,10 @@ libgcrypt20 | 1.11.2-3+b1
 libgdbm-compat4t64 | 1.26-1+b1
 libgdbm6t64 | 1.26-1+b1
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-2
+libgnutls30t64 | 3.8.12-3
 libgomp1 | 15.2.0-13
 libgpg-error0 | 1.58-2
-libgprofng0 | 2.46-1
+libgprofng0 | 2.46-2
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b4
 libhogweed6t64 | 3.10.2-1
@@ -393,7 +393,7 @@ libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3+b1
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.10-1+b1
+libp11-kit0 | 0.26.2-2
 libpam-modules | 1.7.0-5+b1
 libpam-modules-bin | 1.7.0-5+b1
 libpam-runtime | 1.7.0-5
@@ -416,7 +416,7 @@ libselinux1 | 3.9-4+b1
 libsemanage-common | 3.9-1
 libsemanage2 | 3.9-1+b1
 libsepol2 | 3.9-2
-libsframe3 | 2.46-1
+libsframe3 | 2.46-2
 libsmartcols1 | 2.41.3-3
 libsqlite3-0 | 3.46.1-9
 libssh2-1t64 | 1.11.1-1+b1
@@ -437,7 +437,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.18.10-1
+linux-libc-dev | 6.18.12-1
 login | 1:4.16.0-2+really2.41.3-3
 login.defs | 1:4.19.2-1
 make | 4.4.1-3
@@ -480,8 +480,8 @@ util-linux | 2.41.3-3
 wget | 1.25.0-2
 xz-utils | 5.8.2-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-2
+zlib1g | 1:1.3.dfsg+really1.3.1-3
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-3
 <!-- CONTENT:END -->
 </details>
 
@@ -494,7 +494,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.3-1
 cmake | 4.2.3-2
-curl | 8.18.0-2
+curl | 8.19.0\~rc2-1
 g++-13 | 13.4.0-6
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -508,7 +508,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.2-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-3
 <!-- CONTENT:END -->
 </details>
 
@@ -521,9 +521,9 @@ apt | 3.1.15
 base-files | 14
 base-passwd | 3.6.8
 bash | 5.3-1
-binutils | 2.46-1
-binutils-common | 2.46-1
-binutils-x86-64-linux-gnu | 2.46-1
+binutils | 2.46-2
+binutils-common | 2.46-2
+binutils-x86-64-linux-gnu | 2.46-2
 bsdutils | 1:2.41.3-3
 ca-certificates | 20250419
 ccache | 4.12.3-1
@@ -532,7 +532,7 @@ cmake-data | 4.2.3-2
 coreutils | 9.7-3
 cpp-13 | 13.4.0-6
 cpp-13-x86-64-linux-gnu | 13.4.0-6
-curl | 8.18.0-2
+curl | 8.19.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -568,7 +568,7 @@ libatomic1 | 15.2.0-13
 libattr1 | 1:2.5.2-3+b1
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
-libbinutils | 2.46-1
+libbinutils | 2.46-2
 libblkid1 | 2.41.3-3
 libbrotli1 | 1.2.0-3
 libbsd0 | 0.12.2-2+b1
@@ -584,10 +584,10 @@ libcap2 | 1:2.75-10+b5
 libcc1-0 | 15.2.0-13
 libcom-err2 | 1.47.2-3+b8
 libcrypt1 | 1:4.5.1-1
-libctf-nobfd0 | 2.46-1
-libctf0 | 2.46-1
-libcurl3t64-gnutls | 8.18.0-2
-libcurl4t64 | 8.18.0-2
+libctf-nobfd0 | 2.46-2
+libctf0 | 2.46-2
+libcurl3t64-gnutls | 8.19.0\~rc2-1
+libcurl4t64 | 8.19.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -600,10 +600,10 @@ libgcrypt20 | 1.11.2-3+b1
 libgdbm-compat4t64 | 1.26-1+b1
 libgdbm6t64 | 1.26-1+b1
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-2
+libgnutls30t64 | 3.8.12-3
 libgomp1 | 15.2.0-13
 libgpg-error0 | 1.58-2
-libgprofng0 | 2.46-1
+libgprofng0 | 2.46-2
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b4
 libhogweed6t64 | 3.10.2-1
@@ -636,7 +636,7 @@ libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3+b1
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.10-1+b1
+libp11-kit0 | 0.26.2-2
 libpam-modules | 1.7.0-5+b1
 libpam-modules-bin | 1.7.0-5+b1
 libpam-runtime | 1.7.0-5
@@ -659,7 +659,7 @@ libselinux1 | 3.9-4+b1
 libsemanage-common | 3.9-1
 libsemanage2 | 3.9-1+b1
 libsepol2 | 3.9-2
-libsframe3 | 2.46-1
+libsframe3 | 2.46-2
 libsmartcols1 | 2.41.3-3
 libsqlite3-0 | 3.46.1-9
 libssh2-1t64 | 1.11.1-1+b1
@@ -680,7 +680,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.18.10-1
+linux-libc-dev | 6.18.12-1
 login | 1:4.16.0-2+really2.41.3-3
 login.defs | 1:4.19.2-1
 make | 4.4.1-3
@@ -723,8 +723,8 @@ util-linux | 2.41.3-3
 wget | 1.25.0-2
 xz-utils | 5.8.2-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-2
+zlib1g | 1:1.3.dfsg+really1.3.1-3
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-3
 <!-- CONTENT:END -->
 </details>
 
@@ -737,7 +737,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.3-1
 cmake | 4.2.3-2
-curl | 8.18.0-2
+curl | 8.19.0\~rc2-1
 g++-12 | 12.5.0-7
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -751,7 +751,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.2-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-3
 <!-- CONTENT:END -->
 </details>
 
@@ -764,9 +764,9 @@ apt | 3.1.15
 base-files | 14
 base-passwd | 3.6.8
 bash | 5.3-1
-binutils | 2.46-1
-binutils-common | 2.46-1
-binutils-x86-64-linux-gnu | 2.46-1
+binutils | 2.46-2
+binutils-common | 2.46-2
+binutils-x86-64-linux-gnu | 2.46-2
 bsdutils | 1:2.41.3-3
 ca-certificates | 20250419
 ccache | 4.12.3-1
@@ -774,7 +774,7 @@ cmake | 4.2.3-2
 cmake-data | 4.2.3-2
 coreutils | 9.7-3
 cpp-12 | 12.5.0-7
-curl | 8.18.0-2
+curl | 8.19.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -808,7 +808,7 @@ libatomic1 | 15.2.0-13
 libattr1 | 1:2.5.2-3+b1
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
-libbinutils | 2.46-1
+libbinutils | 2.46-2
 libblkid1 | 2.41.3-3
 libbrotli1 | 1.2.0-3
 libbsd0 | 0.12.2-2+b1
@@ -824,10 +824,10 @@ libcap2 | 1:2.75-10+b5
 libcc1-0 | 15.2.0-13
 libcom-err2 | 1.47.2-3+b8
 libcrypt1 | 1:4.5.1-1
-libctf-nobfd0 | 2.46-1
-libctf0 | 2.46-1
-libcurl3t64-gnutls | 8.18.0-2
-libcurl4t64 | 8.18.0-2
+libctf-nobfd0 | 2.46-2
+libctf0 | 2.46-2
+libcurl3t64-gnutls | 8.19.0\~rc2-1
+libcurl4t64 | 8.19.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -840,10 +840,10 @@ libgcrypt20 | 1.11.2-3+b1
 libgdbm-compat4t64 | 1.26-1+b1
 libgdbm6t64 | 1.26-1+b1
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-2
+libgnutls30t64 | 3.8.12-3
 libgomp1 | 15.2.0-13
 libgpg-error0 | 1.58-2
-libgprofng0 | 2.46-1
+libgprofng0 | 2.46-2
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b4
 libhogweed6t64 | 3.10.2-1
@@ -875,7 +875,7 @@ libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3+b1
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.10-1+b1
+libp11-kit0 | 0.26.2-2
 libpam-modules | 1.7.0-5+b1
 libpam-modules-bin | 1.7.0-5+b1
 libpam-runtime | 1.7.0-5
@@ -898,7 +898,7 @@ libselinux1 | 3.9-4+b1
 libsemanage-common | 3.9-1
 libsemanage2 | 3.9-1+b1
 libsepol2 | 3.9-2
-libsframe3 | 2.46-1
+libsframe3 | 2.46-2
 libsmartcols1 | 2.41.3-3
 libsqlite3-0 | 3.46.1-9
 libssh2-1t64 | 1.11.1-1+b1
@@ -919,7 +919,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.18.10-1
+linux-libc-dev | 6.18.12-1
 login | 1:4.16.0-2+really2.41.3-3
 login.defs | 1:4.19.2-1
 make | 4.4.1-3
@@ -962,8 +962,8 @@ util-linux | 2.41.3-3
 wget | 1.25.0-2
 xz-utils | 5.8.2-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-2
+zlib1g | 1:1.3.dfsg+really1.3.1-3
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-3
 <!-- CONTENT:END -->
 </details>
 
@@ -976,7 +976,7 @@ Package | Version
 ca-certificates | 20250419
 ccache | 4.12.3-1
 cmake | 4.2.3-2
-curl | 8.18.0-2
+curl | 8.19.0\~rc2-1
 g++-11 | 11.5.0-8
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -990,7 +990,7 @@ patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.2-2
 yq | 3.4.3-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-2
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-3
 <!-- CONTENT:END -->
 </details>
 
@@ -1003,9 +1003,9 @@ apt | 3.1.15
 base-files | 14
 base-passwd | 3.6.8
 bash | 5.3-1
-binutils | 2.46-1
-binutils-common | 2.46-1
-binutils-x86-64-linux-gnu | 2.46-1
+binutils | 2.46-2
+binutils-common | 2.46-2
+binutils-x86-64-linux-gnu | 2.46-2
 bsdutils | 1:2.41.3-3
 ca-certificates | 20250419
 ccache | 4.12.3-1
@@ -1013,7 +1013,7 @@ cmake | 4.2.3-2
 cmake-data | 4.2.3-2
 coreutils | 9.7-3
 cpp-11 | 11.5.0-8
-curl | 8.18.0-2
+curl | 8.19.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.91
 debian-archive-keyring | 2025.1
@@ -1047,7 +1047,7 @@ libatomic1 | 15.2.0-13
 libattr1 | 1:2.5.2-3+b1
 libaudit-common | 1:4.1.2-1
 libaudit1 | 1:4.1.2-1+b1
-libbinutils | 2.46-1
+libbinutils | 2.46-2
 libblkid1 | 2.41.3-3
 libbrotli1 | 1.2.0-3
 libbsd0 | 0.12.2-2+b1
@@ -1063,10 +1063,10 @@ libcap2 | 1:2.75-10+b5
 libcc1-0 | 15.2.0-13
 libcom-err2 | 1.47.2-3+b8
 libcrypt1 | 1:4.5.1-1
-libctf-nobfd0 | 2.46-1
-libctf0 | 2.46-1
-libcurl3t64-gnutls | 8.18.0-2
-libcurl4t64 | 8.18.0-2
+libctf-nobfd0 | 2.46-2
+libctf0 | 2.46-2
+libcurl3t64-gnutls | 8.19.0\~rc2-1
+libcurl4t64 | 8.19.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -1079,10 +1079,10 @@ libgcrypt20 | 1.11.2-3+b1
 libgdbm-compat4t64 | 1.26-1+b1
 libgdbm6t64 | 1.26-1+b1
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-2
+libgnutls30t64 | 3.8.12-3
 libgomp1 | 15.2.0-13
 libgpg-error0 | 1.58-2
-libgprofng0 | 2.46-1
+libgprofng0 | 2.46-2
 libgssapi-krb5-2 | 1.22.1-2
 libhiredis1.1.0 | 1.2.0-6+b4
 libhogweed6t64 | 3.10.2-1
@@ -1114,7 +1114,7 @@ libngtcp2-crypto-gnutls8 | 1.16.0-1
 libngtcp2-crypto-ossl0 | 1.16.0-1
 libnpth0t64 | 1.8-3+b1
 libonig5 | 6.9.10-1
-libp11-kit0 | 0.25.10-1+b1
+libp11-kit0 | 0.26.2-2
 libpam-modules | 1.7.0-5+b1
 libpam-modules-bin | 1.7.0-5+b1
 libpam-runtime | 1.7.0-5
@@ -1137,7 +1137,7 @@ libselinux1 | 3.9-4+b1
 libsemanage-common | 3.9-1
 libsemanage2 | 3.9-1+b1
 libsepol2 | 3.9-2
-libsframe3 | 2.46-1
+libsframe3 | 2.46-2
 libsmartcols1 | 2.41.3-3
 libsqlite3-0 | 3.46.1-9
 libssh2-1t64 | 1.11.1-1+b1
@@ -1158,7 +1158,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.18.10-1
+linux-libc-dev | 6.18.12-1
 login | 1:4.16.0-2+really2.41.3-3
 login.defs | 1:4.19.2-1
 make | 4.4.1-3
@@ -1201,7 +1201,7 @@ util-linux | 2.41.3-3
 wget | 1.25.0-2
 xz-utils | 5.8.2-2
 yq | 3.4.3-2
-zlib1g | 1:1.3.dfsg+really1.3.1-2
-zlib1g-dev | 1:1.3.dfsg+really1.3.1-2
+zlib1g | 1:1.3.dfsg+really1.3.1-3
+zlib1g-dev | 1:1.3.dfsg+really1.3.1-3
 <!-- CONTENT:END -->
 </details>
