@@ -13,7 +13,7 @@ curl | 8.19.0\~rc3-1
 g++-15 | 15.2.0-14
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
+git | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 intel-sde* | 9.53.0
@@ -62,8 +62,8 @@ gcc-15-base | 15.2.0-14
 gcc-15-x86-64-linux-gnu | 15.2.0-14
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
-git-man | 1:2.51.0-1
+git | 1:2.53.0-1
+git-man | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 gpgconf | 2.4.8-5
@@ -175,7 +175,7 @@ libsemanage2 | 3.9-1+b1
 libsepol2 | 3.9-2
 libsframe3 | 2.46-2
 libsmartcols1 | 2.41.3-4
-libsqlite3-0 | 3.46.1-9
+libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
 libssl3t64 | 3.5.5-1
 libstdc++-15-dev | 15.2.0-14
@@ -255,7 +255,7 @@ curl | 8.19.0\~rc3-1
 g++-14 | 14.3.0-12
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
+git | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 intel-sde* | 9.53.0
@@ -305,8 +305,8 @@ gcc-14-x86-64-linux-gnu | 14.3.0-12
 gcc-15-base | 15.2.0-14
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
-git-man | 1:2.51.0-1
+git | 1:2.53.0-1
+git-man | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 gpgconf | 2.4.8-5
@@ -418,7 +418,7 @@ libsemanage2 | 3.9-1+b1
 libsepol2 | 3.9-2
 libsframe3 | 2.46-2
 libsmartcols1 | 2.41.3-4
-libsqlite3-0 | 3.46.1-9
+libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
 libssl3t64 | 3.5.5-1
 libstdc++-14-dev | 14.3.0-12
@@ -498,7 +498,7 @@ curl | 8.19.0\~rc3-1
 g++-13 | 13.4.0-6
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
+git | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 intel-sde* | 9.53.0
@@ -548,8 +548,8 @@ gcc-13-x86-64-linux-gnu | 13.4.0-6
 gcc-15-base | 15.2.0-14
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
-git-man | 1:2.51.0-1
+git | 1:2.53.0-1
+git-man | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 gpgconf | 2.4.8-5
@@ -661,7 +661,7 @@ libsemanage2 | 3.9-1+b1
 libsepol2 | 3.9-2
 libsframe3 | 2.46-2
 libsmartcols1 | 2.41.3-4
-libsqlite3-0 | 3.46.1-9
+libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
 libssl3t64 | 3.5.5-1
 libstdc++-13-dev | 13.4.0-6
@@ -741,7 +741,7 @@ curl | 8.19.0\~rc3-1
 g++-12 | 12.5.0-8
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
+git | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 intel-sde* | 9.53.0
@@ -788,8 +788,8 @@ gcc-12-base | 12.5.0-8
 gcc-15-base | 15.2.0-14
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
-git-man | 1:2.51.0-1
+git | 1:2.53.0-1
+git-man | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 gpgconf | 2.4.8-5
@@ -900,7 +900,7 @@ libsemanage2 | 3.9-1+b1
 libsepol2 | 3.9-2
 libsframe3 | 2.46-2
 libsmartcols1 | 2.41.3-4
-libsqlite3-0 | 3.46.1-9
+libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
 libssl3t64 | 3.5.5-1
 libstdc++-12-dev | 12.5.0-8
@@ -980,7 +980,7 @@ curl | 8.19.0\~rc3-1
 g++-11 | 11.5.0-9
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
+git | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 intel-sde* | 9.53.0
@@ -1027,8 +1027,8 @@ gcc-11-base | 11.5.0-9
 gcc-15-base | 15.2.0-14
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
-git-man | 1:2.51.0-1
+git | 1:2.53.0-1
+git-man | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 gpgconf | 2.4.8-5
@@ -1139,7 +1139,7 @@ libsemanage2 | 3.9-1+b1
 libsepol2 | 3.9-2
 libsframe3 | 2.46-2
 libsmartcols1 | 2.41.3-4
-libsqlite3-0 | 3.46.1-9
+libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
 libssl3t64 | 3.5.5-1
 libstdc++-11-dev | 11.5.0-9

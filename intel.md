@@ -12,7 +12,7 @@ cmake | 4.2.3-2
 curl | 8.19.0\~rc3-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
+git | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 intel-oneapi-compiler-dpcpp-cpp-2025.0 | 2025.0.4-1519
@@ -70,8 +70,8 @@ gcc-15-x86-64-linux-gnu | 15.2.0-14
 gcc-x86-64-linux-gnu | 4:15.2.0-5
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.51.0-1
-git-man | 1:2.51.0-1
+git | 1:2.53.0-1
+git-man | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
 gpgconf | 2.4.8-5
@@ -210,7 +210,7 @@ libsemanage2 | 3.9-1+b1
 libsepol2 | 3.9-2
 libsframe3 | 2.46-2
 libsmartcols1 | 2.41.3-4
-libsqlite3-0 | 3.46.1-9
+libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
 libssl3t64 | 3.5.5-1
 libstdc++-15-dev | 15.2.0-14
