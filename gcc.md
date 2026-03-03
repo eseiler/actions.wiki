@@ -977,7 +977,7 @@ ca-certificates | 20260223
 ccache | 4.12.3-1
 cmake | 4.2.3-2
 curl | 8.19.0\~rc3-1
-g++-11 | 11.5.0-9
+g++-11 | 11.5.0-10
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
@@ -1012,7 +1012,7 @@ ccache | 4.12.3-1
 cmake | 4.2.3-2
 cmake-data | 4.2.3-2
 coreutils | 9.7-3
-cpp-11 | 11.5.0-9
+cpp-11 | 11.5.0-10
 curl | 8.19.0\~rc3-1
 dash | 0.5.12-12
 debconf | 1.5.92
@@ -1021,9 +1021,9 @@ debianutils | 5.23.2
 diffutils | 1:3.12-1
 dpkg | 1.23.5
 findutils | 4.10.0-3
-g++-11 | 11.5.0-9
-gcc-11 | 11.5.0-9
-gcc-11-base | 11.5.0-9
+g++-11 | 11.5.0-10
+gcc-11 | 11.5.0-10
+gcc-11-base | 11.5.0-10
 gcc-15-base | 15.2.0-14
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -1041,7 +1041,7 @@ jq | 1.8.1-4+b1
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.1.16
 libarchive13t64 | 3.8.5-1
-libasan6 | 11.5.0-9
+libasan6 | 11.5.0-10
 libassuan9 | 3.0.2-2+b1
 libatomic1 | 15.2.0-14
 libattr1 | 1:2.5.2-4
@@ -1073,7 +1073,7 @@ liberror-perl | 0.17030-1
 libexpat1 | 2.7.4-1
 libffi8 | 3.5.2-3+b1
 libfmt10 | 10.1.1+ds1-4+b1
-libgcc-11-dev | 11.5.0-9
+libgcc-11-dev | 11.5.0-10
 libgcc-s1 | 15.2.0-14
 libgcrypt20 | 1.11.2-3+b1
 libgdbm-compat4t64 | 1.26-1+b1
@@ -1142,12 +1142,12 @@ libsmartcols1 | 2.41.3-4
 libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
 libssl3t64 | 3.5.5-1
-libstdc++-11-dev | 11.5.0-9
+libstdc++-11-dev | 11.5.0-10
 libstdc++6 | 15.2.0-14
 libsystemd0 | 259.1-1
 libtasn1-6 | 4.21.0-2
 libtinfo6 | 6.6+20251231-1
-libtsan0 | 11.5.0-9
+libtsan0 | 11.5.0-10
 libubsan1 | 15.2.0-14
 libudev1 | 259.1-1
 libunistring5 | 1.3-2+b1
