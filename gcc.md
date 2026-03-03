@@ -16,7 +16,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
-intel-sde* | 9.53.0
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b1
 make | 4.4.1-3
 patch | 2.8-2
@@ -71,7 +71,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 9.53.0
+intel-sde* | 10.7.0
 jq | 1.8.1-4+b1
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.1.16
@@ -258,7 +258,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
-intel-sde* | 9.53.0
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b1
 make | 4.4.1-3
 patch | 2.8-2
@@ -314,7 +314,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 9.53.0
+intel-sde* | 10.7.0
 jq | 1.8.1-4+b1
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.1.16
@@ -501,7 +501,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
-intel-sde* | 9.53.0
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b1
 make | 4.4.1-3
 patch | 2.8-2
@@ -557,7 +557,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 9.53.0
+intel-sde* | 10.7.0
 jq | 1.8.1-4+b1
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.1.16
@@ -744,7 +744,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
-intel-sde* | 9.53.0
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b1
 make | 4.4.1-3
 patch | 2.8-2
@@ -797,7 +797,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 9.53.0
+intel-sde* | 10.7.0
 jq | 1.8.1-4+b1
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.1.16
@@ -983,7 +983,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.8-5
 gpg-agent | 2.4.8-5
-intel-sde* | 9.53.0
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b1
 make | 4.4.1-3
 patch | 2.8-2
@@ -1036,7 +1036,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 9.53.0
+intel-sde* | 10.7.0
 jq | 1.8.1-4+b1
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.1.16
