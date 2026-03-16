@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20260223
 ccache | 4.12.3-1
 cmake | 4.2.3-2
-curl | 8.19.0\~rc3-1
+curl | 8.19.0-1
 g++-15 | 15.2.0-15
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -47,7 +47,7 @@ cmake-data | 4.2.3-2
 coreutils | 9.7-3
 cpp-15 | 15.2.0-15
 cpp-15-x86-64-linux-gnu | 15.2.0-15
-curl | 8.19.0\~rc3-1
+curl | 8.19.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -101,8 +101,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0\~rc3-1
-libcurl4t64 | 8.19.0\~rc3-1
+libcurl3t64-gnutls | 8.19.0-1
+libcurl4t64 | 8.19.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -111,7 +111,7 @@ libffi8 | 3.5.2-3+b1
 libfmt10 | 10.1.1+ds1-4+b1
 libgcc-15-dev | 15.2.0-15
 libgcc-s1 | 16-20260308-1
-libgcrypt20 | 1.11.2-3+b1
+libgcrypt20 | 1.12.1-2
 libgdbm-compat4t64 | 1.26-1+b1
 libgdbm6t64 | 1.26-1+b1
 libgmp10 | 2:6.3.0+dfsg-5+b1
@@ -133,7 +133,7 @@ libk5crypto3 | 1.22.1-2
 libkeyutils1 | 1.6.3-6+b1
 libkrb5-3 | 1.22.1-2
 libkrb5support0 | 1.22.1-2
-libksba8 | 1.6.7-2+b2
+libksba8 | 1.6.8-2
 libldap2 | 2.6.10+dfsg-1+b1
 liblsan0 | 16-20260308-1
 liblz4-1 | 1.10.0-6
@@ -178,7 +178,7 @@ libsframe3 | 2.46-3
 libsmartcols1 | 2.41.3-4
 libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
-libssl3t64 | 3.5.5-1
+libssl3t64 | 3.6.1-2
 libstdc++-15-dev | 15.2.0-15
 libstdc++6 | 16-20260308-1
 libsystemd0 | 259.1-1
@@ -195,7 +195,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.6-1
+linux-libc-dev | 6.19.8-1
 login | 1:4.16.0-2+really2.41.3-4
 login.defs | 1:4.19.2-1
 make | 4.4.1-3
@@ -205,8 +205,8 @@ mount | 2.41.3-4
 ncurses-base | 6.6+20251231-1
 ncurses-bin | 6.6+20251231-1
 netbase | 6.5
-openssl | 3.5.5-1
-openssl-provider-legacy | 3.5.5-1
+openssl | 3.6.1-2
+openssl-provider-legacy | 3.6.1-2
 passwd | 1:4.19.2-1
 patch | 2.8-2
 perl | 5.40.1-7
@@ -252,7 +252,7 @@ Package | Version
 ca-certificates | 20260223
 ccache | 4.12.3-1
 cmake | 4.2.3-2
-curl | 8.19.0\~rc3-1
+curl | 8.19.0-1
 g++-14 | 14.3.0-12
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -290,7 +290,7 @@ cmake-data | 4.2.3-2
 coreutils | 9.7-3
 cpp-14 | 14.3.0-12
 cpp-14-x86-64-linux-gnu | 14.3.0-12
-curl | 8.19.0\~rc3-1
+curl | 8.19.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -345,8 +345,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0\~rc3-1
-libcurl4t64 | 8.19.0\~rc3-1
+libcurl3t64-gnutls | 8.19.0-1
+libcurl4t64 | 8.19.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -355,7 +355,7 @@ libffi8 | 3.5.2-3+b1
 libfmt10 | 10.1.1+ds1-4+b1
 libgcc-14-dev | 14.3.0-12
 libgcc-s1 | 16-20260308-1
-libgcrypt20 | 1.11.2-3+b1
+libgcrypt20 | 1.12.1-2
 libgdbm-compat4t64 | 1.26-1+b1
 libgdbm6t64 | 1.26-1+b1
 libgmp10 | 2:6.3.0+dfsg-5+b1
@@ -377,7 +377,7 @@ libk5crypto3 | 1.22.1-2
 libkeyutils1 | 1.6.3-6+b1
 libkrb5-3 | 1.22.1-2
 libkrb5support0 | 1.22.1-2
-libksba8 | 1.6.7-2+b2
+libksba8 | 1.6.8-2
 libldap2 | 2.6.10+dfsg-1+b1
 liblsan0 | 16-20260308-1
 liblz4-1 | 1.10.0-6
@@ -422,7 +422,7 @@ libsframe3 | 2.46-3
 libsmartcols1 | 2.41.3-4
 libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
-libssl3t64 | 3.5.5-1
+libssl3t64 | 3.6.1-2
 libstdc++-14-dev | 14.3.0-12
 libstdc++6 | 16-20260308-1
 libsystemd0 | 259.1-1
@@ -439,7 +439,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.6-1
+linux-libc-dev | 6.19.8-1
 login | 1:4.16.0-2+really2.41.3-4
 login.defs | 1:4.19.2-1
 make | 4.4.1-3
@@ -449,8 +449,8 @@ mount | 2.41.3-4
 ncurses-base | 6.6+20251231-1
 ncurses-bin | 6.6+20251231-1
 netbase | 6.5
-openssl | 3.5.5-1
-openssl-provider-legacy | 3.5.5-1
+openssl | 3.6.1-2
+openssl-provider-legacy | 3.6.1-2
 passwd | 1:4.19.2-1
 patch | 2.8-2
 perl | 5.40.1-7
@@ -496,7 +496,7 @@ Package | Version
 ca-certificates | 20260223
 ccache | 4.12.3-1
 cmake | 4.2.3-2
-curl | 8.19.0\~rc3-1
+curl | 8.19.0-1
 g++-13 | 13.4.0-6
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -534,7 +534,7 @@ cmake-data | 4.2.3-2
 coreutils | 9.7-3
 cpp-13 | 13.4.0-6
 cpp-13-x86-64-linux-gnu | 13.4.0-6
-curl | 8.19.0\~rc3-1
+curl | 8.19.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -589,8 +589,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0\~rc3-1
-libcurl4t64 | 8.19.0\~rc3-1
+libcurl3t64-gnutls | 8.19.0-1
+libcurl4t64 | 8.19.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -599,7 +599,7 @@ libffi8 | 3.5.2-3+b1
 libfmt10 | 10.1.1+ds1-4+b1
 libgcc-13-dev | 13.4.0-6
 libgcc-s1 | 16-20260308-1
-libgcrypt20 | 1.11.2-3+b1
+libgcrypt20 | 1.12.1-2
 libgdbm-compat4t64 | 1.26-1+b1
 libgdbm6t64 | 1.26-1+b1
 libgmp10 | 2:6.3.0+dfsg-5+b1
@@ -621,7 +621,7 @@ libk5crypto3 | 1.22.1-2
 libkeyutils1 | 1.6.3-6+b1
 libkrb5-3 | 1.22.1-2
 libkrb5support0 | 1.22.1-2
-libksba8 | 1.6.7-2+b2
+libksba8 | 1.6.8-2
 libldap2 | 2.6.10+dfsg-1+b1
 liblsan0 | 16-20260308-1
 liblz4-1 | 1.10.0-6
@@ -666,7 +666,7 @@ libsframe3 | 2.46-3
 libsmartcols1 | 2.41.3-4
 libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
-libssl3t64 | 3.5.5-1
+libssl3t64 | 3.6.1-2
 libstdc++-13-dev | 13.4.0-6
 libstdc++6 | 16-20260308-1
 libsystemd0 | 259.1-1
@@ -683,7 +683,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.6-1
+linux-libc-dev | 6.19.8-1
 login | 1:4.16.0-2+really2.41.3-4
 login.defs | 1:4.19.2-1
 make | 4.4.1-3
@@ -693,8 +693,8 @@ mount | 2.41.3-4
 ncurses-base | 6.6+20251231-1
 ncurses-bin | 6.6+20251231-1
 netbase | 6.5
-openssl | 3.5.5-1
-openssl-provider-legacy | 3.5.5-1
+openssl | 3.6.1-2
+openssl-provider-legacy | 3.6.1-2
 passwd | 1:4.19.2-1
 patch | 2.8-2
 perl | 5.40.1-7
@@ -740,7 +740,7 @@ Package | Version
 ca-certificates | 20260223
 ccache | 4.12.3-1
 cmake | 4.2.3-2
-curl | 8.19.0\~rc3-1
+curl | 8.19.0-1
 g++-12 | 12.5.0-8
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -777,7 +777,7 @@ cmake | 4.2.3-2
 cmake-data | 4.2.3-2
 coreutils | 9.7-3
 cpp-12 | 12.5.0-8
-curl | 8.19.0\~rc3-1
+curl | 8.19.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -830,8 +830,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0\~rc3-1
-libcurl4t64 | 8.19.0\~rc3-1
+libcurl3t64-gnutls | 8.19.0-1
+libcurl4t64 | 8.19.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -840,7 +840,7 @@ libffi8 | 3.5.2-3+b1
 libfmt10 | 10.1.1+ds1-4+b1
 libgcc-12-dev | 12.5.0-8
 libgcc-s1 | 16-20260308-1
-libgcrypt20 | 1.11.2-3+b1
+libgcrypt20 | 1.12.1-2
 libgdbm-compat4t64 | 1.26-1+b1
 libgdbm6t64 | 1.26-1+b1
 libgmp10 | 2:6.3.0+dfsg-5+b1
@@ -861,7 +861,7 @@ libk5crypto3 | 1.22.1-2
 libkeyutils1 | 1.6.3-6+b1
 libkrb5-3 | 1.22.1-2
 libkrb5support0 | 1.22.1-2
-libksba8 | 1.6.7-2+b2
+libksba8 | 1.6.8-2
 libldap2 | 2.6.10+dfsg-1+b1
 liblsan0 | 16-20260308-1
 liblz4-1 | 1.10.0-6
@@ -906,7 +906,7 @@ libsframe3 | 2.46-3
 libsmartcols1 | 2.41.3-4
 libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
-libssl3t64 | 3.5.5-1
+libssl3t64 | 3.6.1-2
 libstdc++-12-dev | 12.5.0-8
 libstdc++6 | 16-20260308-1
 libsystemd0 | 259.1-1
@@ -923,7 +923,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.6-1
+linux-libc-dev | 6.19.8-1
 login | 1:4.16.0-2+really2.41.3-4
 login.defs | 1:4.19.2-1
 make | 4.4.1-3
@@ -933,8 +933,8 @@ mount | 2.41.3-4
 ncurses-base | 6.6+20251231-1
 ncurses-bin | 6.6+20251231-1
 netbase | 6.5
-openssl | 3.5.5-1
-openssl-provider-legacy | 3.5.5-1
+openssl | 3.6.1-2
+openssl-provider-legacy | 3.6.1-2
 passwd | 1:4.19.2-1
 patch | 2.8-2
 perl | 5.40.1-7
@@ -980,7 +980,7 @@ Package | Version
 ca-certificates | 20260223
 ccache | 4.12.3-1
 cmake | 4.2.3-2
-curl | 8.19.0\~rc3-1
+curl | 8.19.0-1
 g++-11 | 11.5.0-10
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -1017,7 +1017,7 @@ cmake | 4.2.3-2
 cmake-data | 4.2.3-2
 coreutils | 9.7-3
 cpp-11 | 11.5.0-10
-curl | 8.19.0\~rc3-1
+curl | 8.19.0-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -1070,8 +1070,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0\~rc3-1
-libcurl4t64 | 8.19.0\~rc3-1
+libcurl3t64-gnutls | 8.19.0-1
+libcurl4t64 | 8.19.0-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -1080,7 +1080,7 @@ libffi8 | 3.5.2-3+b1
 libfmt10 | 10.1.1+ds1-4+b1
 libgcc-11-dev | 11.5.0-10
 libgcc-s1 | 16-20260308-1
-libgcrypt20 | 1.11.2-3+b1
+libgcrypt20 | 1.12.1-2
 libgdbm-compat4t64 | 1.26-1+b1
 libgdbm6t64 | 1.26-1+b1
 libgmp10 | 2:6.3.0+dfsg-5+b1
@@ -1101,7 +1101,7 @@ libk5crypto3 | 1.22.1-2
 libkeyutils1 | 1.6.3-6+b1
 libkrb5-3 | 1.22.1-2
 libkrb5support0 | 1.22.1-2
-libksba8 | 1.6.7-2+b2
+libksba8 | 1.6.8-2
 libldap2 | 2.6.10+dfsg-1+b1
 liblsan0 | 16-20260308-1
 liblz4-1 | 1.10.0-6
@@ -1146,7 +1146,7 @@ libsframe3 | 2.46-3
 libsmartcols1 | 2.41.3-4
 libsqlite3-0 | 3.46.1-9+b1
 libssh2-1t64 | 1.11.1-1+b1
-libssl3t64 | 3.5.5-1
+libssl3t64 | 3.6.1-2
 libstdc++-11-dev | 11.5.0-10
 libstdc++6 | 16-20260308-1
 libsystemd0 | 259.1-1
@@ -1163,7 +1163,7 @@ libxslt1.1 | 1.1.43-0.3
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.6-1
+linux-libc-dev | 6.19.8-1
 login | 1:4.16.0-2+really2.41.3-4
 login.defs | 1:4.19.2-1
 make | 4.4.1-3
@@ -1173,8 +1173,8 @@ mount | 2.41.3-4
 ncurses-base | 6.6+20251231-1
 ncurses-bin | 6.6+20251231-1
 netbase | 6.5
-openssl | 3.5.5-1
-openssl-provider-legacy | 3.5.5-1
+openssl | 3.6.1-2
+openssl-provider-legacy | 3.6.1-2
 passwd | 1:4.19.2-1
 patch | 2.8-2
 perl | 5.40.1-7
