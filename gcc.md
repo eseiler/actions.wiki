@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20260223
 ccache | 4.13.2-1
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 g++-15 | 15.2.0-16
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -46,7 +46,7 @@ cmake | 4.3.1-1
 coreutils | 9.10-1
 cpp-15 | 15.2.0-16
 cpp-15-x86-64-linux-gnu | 15.2.0-16
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -99,8 +99,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -164,7 +164,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -193,7 +192,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 login | 1:4.16.0-2+really2.42-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -250,7 +249,7 @@ Package | Version
 ca-certificates | 20260223
 ccache | 4.13.2-1
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 g++-14 | 14.3.0-14
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -287,7 +286,7 @@ cmake | 4.3.1-1
 coreutils | 9.10-1
 cpp-14 | 14.3.0-14
 cpp-14-x86-64-linux-gnu | 14.3.0-14
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -340,8 +339,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -405,7 +404,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -434,7 +432,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 login | 1:4.16.0-2+really2.42-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -491,7 +489,7 @@ Package | Version
 ca-certificates | 20260223
 ccache | 4.13.2-1
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 g++-13 | 13.4.0-10
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -528,7 +526,7 @@ cmake | 4.3.1-1
 coreutils | 9.10-1
 cpp-13 | 13.4.0-10
 cpp-13-x86-64-linux-gnu | 13.4.0-10
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -581,8 +579,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -646,7 +644,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -675,7 +672,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 login | 1:4.16.0-2+really2.42-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -732,7 +729,7 @@ Package | Version
 ca-certificates | 20260223
 ccache | 4.13.2-1
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 g++-12 | 12.5.0-9
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -768,7 +765,7 @@ ccache | 4.13.2-1
 cmake | 4.3.1-1
 coreutils | 9.10-1
 cpp-12 | 12.5.0-9
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -819,8 +816,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -883,7 +880,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -912,7 +908,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 login | 1:4.16.0-2+really2.42-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -969,7 +965,7 @@ Package | Version
 ca-certificates | 20260223
 ccache | 4.13.2-1
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 g++-11 | 11.5.0-11
 gcovr | 7.2+really-2
 gh | 2.46.0-4
@@ -1005,7 +1001,7 @@ ccache | 4.13.2-1
 cmake | 4.3.1-1
 coreutils | 9.10-1
 cpp-11 | 11.5.0-11
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -1056,8 +1052,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 liberror-perl | 0.17030-1
@@ -1120,7 +1116,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -1149,7 +1144,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b1
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 login | 1:4.16.0-2+really2.42-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3

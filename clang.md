@@ -12,7 +12,7 @@ clang-22 | 1:22.1.3\~++20260402073121+4250a0fc5de9-1\~exp1\~20260402073307.67
 clang-format-22 | 1:22.1.3\~++20260402073121+4250a0fc5de9-1\~exp1\~20260402073307.67
 clang-tidy-22 | 1:22.1.3\~++20260402073121+4250a0fc5de9-1\~exp1\~20260402073307.67
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
@@ -58,7 +58,7 @@ clang-tidy-22 | 1:22.1.3\~++20260402073121+4250a0fc5de9-1\~exp1\~20260402073307.
 clang-tools-22 | 1:22.1.3\~++20260402073121+4250a0fc5de9-1\~exp1\~20260402073307.67
 cmake | 4.3.1-1
 coreutils | 9.10-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -118,8 +118,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 libedit2 | 3.1-20251016-1
@@ -193,7 +193,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -225,7 +224,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b1
 libz3-dev | 4.13.3-1+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 lld-22 | 1:22.1.3\~++20260402073121+4250a0fc5de9-1\~exp1\~20260402073307.67
 llvm-22 | 1:22.1.3\~++20260402073121+4250a0fc5de9-1\~exp1\~20260402073307.67
 llvm-22-dev | 1:22.1.3\~++20260402073121+4250a0fc5de9-1\~exp1\~20260402073307.67
@@ -291,7 +290,7 @@ clang-21 | 1:21.1.8\~++20251221033102+2078da43e25a-1\~exp1\~20251221153232.76
 clang-format-21 | 1:21.1.8\~++20251221033102+2078da43e25a-1\~exp1\~20251221153232.76
 clang-tidy-21 | 1:21.1.8\~++20251221033102+2078da43e25a-1\~exp1\~20251221153232.76
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
@@ -337,7 +336,7 @@ clang-tidy-21 | 1:21.1.8\~++20251221033102+2078da43e25a-1\~exp1\~20251221153232.
 clang-tools-21 | 1:21.1.8\~++20251221033102+2078da43e25a-1\~exp1\~20251221153232.76
 cmake | 4.3.1-1
 coreutils | 9.10-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -397,8 +396,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 libedit2 | 3.1-20251016-1
@@ -472,7 +471,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -504,7 +502,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b1
 libz3-dev | 4.13.3-1+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 lld-21 | 1:21.1.8\~++20251221033102+2078da43e25a-1\~exp1\~20251221153232.76
 llvm-21 | 1:21.1.8\~++20251221033102+2078da43e25a-1\~exp1\~20251221153232.76
 llvm-21-dev | 1:21.1.8\~++20251221033102+2078da43e25a-1\~exp1\~20251221153232.76
@@ -570,7 +568,7 @@ clang-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 clang-format-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 clang-tidy-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
@@ -616,7 +614,7 @@ clang-tidy-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.
 clang-tools-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 cmake | 4.3.1-1
 coreutils | 9.10-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -676,8 +674,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 libedit2 | 3.1-20251016-1
@@ -751,7 +749,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -786,7 +783,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b1
 libz3-dev | 4.13.3-1+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 lld-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -853,7 +850,7 @@ clang-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 clang-format-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 clang-tidy-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
@@ -899,7 +896,7 @@ clang-tidy-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.
 clang-tools-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 cmake | 4.3.1-1
 coreutils | 9.10-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -959,8 +956,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 libedit2 | 3.1-20251016-1
@@ -1034,7 +1031,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -1069,7 +1065,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b1
 libz3-dev | 4.13.3-1+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 lld-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 llvm-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 llvm-19-dev | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
@@ -1136,7 +1132,7 @@ clang-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 clang-format-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 clang-tidy-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
@@ -1182,7 +1178,7 @@ clang-tidy-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.
 clang-tools-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 cmake | 4.3.1-1
 coreutils | 9.10-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -1242,8 +1238,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 libedit2 | 3.1-20251016-1
@@ -1317,7 +1313,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -1352,7 +1347,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b1
 libz3-dev | 4.13.3-1+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 lld-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 llvm-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 llvm-18-dev | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
@@ -1418,7 +1413,7 @@ clang-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 clang-format-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 clang-tidy-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
@@ -1464,7 +1459,7 @@ clang-tidy-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.
 clang-tools-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 cmake | 4.3.1-1
 coreutils | 9.10-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -1521,8 +1516,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 libedit2 | 3.1-20251016-1
@@ -1596,7 +1591,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -1631,7 +1625,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b1
 libz3-dev | 4.13.3-1+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 lld-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 llvm-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 llvm-17-dev | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
@@ -1697,7 +1691,7 @@ clang-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 clang-format-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 clang-tidy-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
@@ -1743,7 +1737,7 @@ clang-tidy-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.
 clang-tools-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 cmake | 4.3.1-1
 coreutils | 9.10-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -1803,8 +1797,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 libedit2 | 3.1-20251016-1
@@ -1878,7 +1872,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -1913,7 +1906,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b1
 libz3-dev | 4.13.3-1+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 lld-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -1979,7 +1972,7 @@ clang-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 clang-format-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 clang-tidy-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 cmake | 4.3.1-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
@@ -2025,7 +2018,7 @@ clang-tidy-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.
 clang-tools-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 cmake | 4.3.1-1
 coreutils | 9.10-1
-curl | 8.19.0-3
+curl | 8.20.0\~rc2-1
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -2085,8 +2078,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.19.0-3
-libcurl4t64 | 8.19.0-3
+libcurl3t64-gnutls | 8.20.0\~rc2-1
+libcurl4t64 | 8.20.0\~rc2-1
 libdb5.3t64 | 5.3.28+dfsg2-11
 libdebconfclient0 | 0.282+b2
 libedit2 | 3.1-20251016-1
@@ -2160,7 +2153,6 @@ libpython3.13-stdlib | 3.13.12-1
 libquadmath0 | 16-20260322-1
 libreadline8t64 | 8.3-4
 librhash1 | 1.4.6-1.1
-librtmp1 | 2.6-1
 libsasl2-2 | 2.1.28+dfsg1-11
 libsasl2-modules-db | 2.1.28+dfsg1-11
 libseccomp2 | 2.6.0-2+b1
@@ -2195,7 +2187,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b1
 libz3-dev | 4.13.3-1+b1
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.11-1
+linux-libc-dev | 6.19.12-1
 lld-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
