@@ -135,7 +135,7 @@ libgcrypt20 | 1.12.2-1
 libgdbm-compat4t64 | 1.26-1+b2
 libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-3
+libgnutls30t64 | 3.8.13-1
 libgomp1 | 16-20260425-1
 libgpg-error0 | 1.59-4
 libgprofng0 | 2.46-3
@@ -224,7 +224,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b2
 libz3-dev | 4.13.3-1+b2
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.14-1
+linux-libc-dev | 7.0.3-1
 lld-22 | 1:22.1.5\~++20260429123150+f3ce7a7db0dc-1\~exp1\~20260429003311.80
 llvm-22 | 1:22.1.5\~++20260429123150+f3ce7a7db0dc-1\~exp1\~20260429003311.80
 llvm-22-dev | 1:22.1.5\~++20260429123150+f3ce7a7db0dc-1\~exp1\~20260429003311.80
@@ -413,7 +413,7 @@ libgcrypt20 | 1.12.2-1
 libgdbm-compat4t64 | 1.26-1+b2
 libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-3
+libgnutls30t64 | 3.8.13-1
 libgomp1 | 16-20260425-1
 libgpg-error0 | 1.59-4
 libgprofng0 | 2.46-3
@@ -502,7 +502,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b2
 libz3-dev | 4.13.3-1+b2
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.14-1
+linux-libc-dev | 7.0.3-1
 lld-21 | 1:21.1.8\~++20251221033102+2078da43e25a-1\~exp1\~20251221153232.76
 llvm-21 | 1:21.1.8\~++20251221033102+2078da43e25a-1\~exp1\~20251221153232.76
 llvm-21-dev | 1:21.1.8\~++20251221033102+2078da43e25a-1\~exp1\~20251221153232.76
@@ -691,7 +691,7 @@ libgcrypt20 | 1.12.2-1
 libgdbm-compat4t64 | 1.26-1+b2
 libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-3
+libgnutls30t64 | 3.8.13-1
 libgomp1 | 16-20260425-1
 libgpg-error0 | 1.59-4
 libgprofng0 | 2.46-3
@@ -783,7 +783,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b2
 libz3-dev | 4.13.3-1+b2
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.14-1
+linux-libc-dev | 7.0.3-1
 lld-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -973,7 +973,7 @@ libgcrypt20 | 1.12.2-1
 libgdbm-compat4t64 | 1.26-1+b2
 libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-3
+libgnutls30t64 | 3.8.13-1
 libgomp1 | 16-20260425-1
 libgpg-error0 | 1.59-4
 libgprofng0 | 2.46-3
@@ -1065,7 +1065,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b2
 libz3-dev | 4.13.3-1+b2
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.14-1
+linux-libc-dev | 7.0.3-1
 lld-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 llvm-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 llvm-19-dev | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
@@ -1255,7 +1255,7 @@ libgcrypt20 | 1.12.2-1
 libgdbm-compat4t64 | 1.26-1+b2
 libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-3
+libgnutls30t64 | 3.8.13-1
 libgomp1 | 16-20260425-1
 libgpg-error0 | 1.59-4
 libgprofng0 | 2.46-3
@@ -1347,7 +1347,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b2
 libz3-dev | 4.13.3-1+b2
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.14-1
+linux-libc-dev | 7.0.3-1
 lld-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 llvm-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 llvm-18-dev | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
@@ -1533,7 +1533,7 @@ libgcrypt20 | 1.12.2-1
 libgdbm-compat4t64 | 1.26-1+b2
 libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-3
+libgnutls30t64 | 3.8.13-1
 libgomp1 | 16-20260425-1
 libgpg-error0 | 1.59-4
 libgprofng0 | 2.46-3
@@ -1625,7 +1625,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b2
 libz3-dev | 4.13.3-1+b2
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.14-1
+linux-libc-dev | 7.0.3-1
 lld-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 llvm-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 llvm-17-dev | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
@@ -1814,7 +1814,7 @@ libgcrypt20 | 1.12.2-1
 libgdbm-compat4t64 | 1.26-1+b2
 libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-3
+libgnutls30t64 | 3.8.13-1
 libgomp1 | 16-20260425-1
 libgpg-error0 | 1.59-4
 libgprofng0 | 2.46-3
@@ -1906,7 +1906,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b2
 libz3-dev | 4.13.3-1+b2
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.14-1
+linux-libc-dev | 7.0.3-1
 lld-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -2096,7 +2096,7 @@ libgcrypt20 | 1.12.2-1
 libgdbm-compat4t64 | 1.26-1+b2
 libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b1
-libgnutls30t64 | 3.8.12-3
+libgnutls30t64 | 3.8.13-1
 libgomp1 | 16-20260425-1
 libgpg-error0 | 1.59-4
 libgprofng0 | 2.46-3
@@ -2187,7 +2187,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1+b2
 libz3-dev | 4.13.3-1+b2
 libzstd1 | 1.5.7+dfsg-3+b1
-linux-libc-dev | 6.19.14-1
+linux-libc-dev | 7.0.3-1
 lld-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
