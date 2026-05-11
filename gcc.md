@@ -1,5 +1,18 @@
 `*` denotes packages that are available in the image, but have not been installed by a package manager (for example, Intel's SDE).
 
+# GCC 16
+<details><summary>Manually Installed Packages</summary>
+
+<!-- CONTENT:START (./gcc-16/manually_installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
+
+<details><summary>All Installed Packages</summary>
+
+<!-- CONTENT:START (./gcc-16/installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
+
 # GCC 15
 <details><summary>Manually Installed Packages</summary>
 
