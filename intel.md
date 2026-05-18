@@ -9,7 +9,7 @@ Package | Version
 ca-certificates | 20260223
 ccache | 4.13.6-1
 cmake | 4.3.2-1
-curl | 8.20.0-1
+curl | 8.20.0-2
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
@@ -24,7 +24,7 @@ make | 4.4.1-3
 patch | 2.8-2
 wget | 1.25.0-2
 xz-utils | 5.8.3-1
-yq | 3.4.3-2
+yq | 3.4.3-3
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:END -->
 </details>
@@ -50,7 +50,7 @@ cpp | 4:15.2.0-5+b1
 cpp-15 | 15.2.0-17
 cpp-15-x86-64-linux-gnu | 15.2.0-17
 cpp-x86-64-linux-gnu | 4:15.2.0-5+b1
-curl | 8.20.0-1
+curl | 8.20.0-2
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -107,7 +107,7 @@ intel-oneapi-tbb-devel-2022.0 | 2022.0.0-402
 intel-oneapi-tcm-1.2 | 1.2.0-589
 intel-oneapi-umf-0.9 | 0.9.1-6
 intel-sde* | 10.7.0
-jq | 1.8.1-5
+jq | 1.8.1-6
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.0
 libarchive13t64 | 3.8.7-1
@@ -134,8 +134,8 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.20.0-1
-libcurl4t64 | 8.20.0-1
+libcurl3t64-gnutls | 8.20.0-2
+libcurl4t64 | 8.20.0-2
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.282+b3
 liberror-perl | 0.17030-1
@@ -150,22 +150,22 @@ libgdbm6t64 | 1.26-1+b2
 libgmp10 | 2:6.3.0+dfsg-5+b2
 libgnutls30t64 | 3.8.13-1
 libgomp1 | 16.1.0-1
-libgpg-error0 | 1.59-4
+libgpg-error0 | 1.61-2
 libgprofng0 | 2.46-3
-libgssapi-krb5-2 | 1.22.1-2+b1
+libgssapi-krb5-2 | 1.22.1-2.1
 libhiredis1.1.0 | 1.2.0-6+b4
 libhogweed6t64 | 3.10.2-1+b1
 libhwasan0 | 16.1.0-1
-libidn2-0 | 2.3.8-4+b2
+libidn2-0 | 2.3.8-5
 libisl23 | 0.27-2
 libitm1 | 16.1.0-1
 libjansson4 | 2.14-2+b4
-libjq1 | 1.8.1-5
+libjq1 | 1.8.1-6
 libjsoncpp26 | 1.9.7-2
-libk5crypto3 | 1.22.1-2+b1
+libk5crypto3 | 1.22.1-2.1
 libkeyutils1 | 1.6.3-6+b2
-libkrb5-3 | 1.22.1-2+b1
-libkrb5support0 | 1.22.1-2+b1
+libkrb5-3 | 1.22.1-2.1
+libkrb5support0 | 1.22.1-2.1
 libksba8 | 1.6.8-2
 libldap2 | 2.6.10+dfsg-1+b2
 liblsan0 | 16.1.0-1
@@ -227,7 +227,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.0.4-1
+linux-libc-dev | 7.0.7-1
 login | 1:4.16.0-2+really2.42-5
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -269,7 +269,7 @@ tzdata | 2026b-1
 util-linux | 2.42-5
 wget | 1.25.0-2
 xz-utils | 5.8.3-1
-yq | 3.4.3-2
+yq | 3.4.3-3
 zlib1g | 1:1.3.dfsg+really1.3.2-3
 zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:END -->
