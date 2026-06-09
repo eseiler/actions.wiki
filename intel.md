@@ -6,18 +6,19 @@
 <!-- CONTENT:START (./intel/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 cmake | 4.3.3-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
 intel-oneapi-compiler-dpcpp-cpp-2025.0 | 2025.0.4-1519
 intel-oneapi-compiler-fpga | 2025.0.4-1519
-intel-sde* | 10.7.0
+intel-sde* | 
 libbz2-dev | 1.0.8-6+b2
 libstdc++-15-dev | 15.2.0-17
 make | 4.4.1-3
@@ -42,7 +43,7 @@ binutils | 2.46-3
 binutils-common | 2.46-3
 binutils-x86-64-linux-gnu | 2.46-3
 bsdutils | 1:2.42-6
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 cmake | 4.3.3-1
 coreutils | 9.10-1
@@ -50,7 +51,7 @@ cpp | 4:15.2.0-5+b1
 cpp-15 | 15.2.0-17
 cpp-15-x86-64-linux-gnu | 15.2.0-17
 cpp-x86-64-linux-gnu | 4:15.2.0-5+b1
-curl | 8.20.0-3
+curl | 8.20.0-5
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -71,6 +72,7 @@ gcc-x86-64-linux-gnu | 4:15.2.0-5+b1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -106,7 +108,7 @@ intel-oneapi-tbb-2022.0 | 2022.0.0-402
 intel-oneapi-tbb-devel-2022.0 | 2022.0.0-402
 intel-oneapi-tcm-1.2 | 1.2.0-589
 intel-oneapi-umf-0.9 | 0.9.1-6
-intel-sde* | 10.7.0
+intel-sde* | 
 jq | 1.8.1-7
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.0
@@ -134,9 +136,9 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.20.0-3
-libcurl4-gnutls | 8.20.0-3
-libcurl4t64 | 8.20.0-3
+libcurl3t64-gnutls | 8.20.0-5
+libcurl4-gnutls | 8.20.0-5
+libcurl4t64 | 8.20.0-5
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 liberror-perl | 0.17030-1
@@ -191,7 +193,7 @@ libpam-modules-bin | 1.7.0-5+b2
 libpam-runtime | 1.7.0-5
 libpam0g | 1.7.0-5+b2
 libpcre2-8-0 | 10.46-1+b2
-libperl5.40 | 5.40.1-7+b1
+libperl5.40 | 5.40.1-8
 libproc2-0 | 2:4.0.4-9+b2
 libpsl5t64 | 0.21.5-1
 libpython3-stdlib | 3.13.9-3+b1
@@ -223,7 +225,7 @@ libudev1 | 260.1-1
 libunistring5 | 1.4.2-1
 libuuid1 | 2.42-6
 libuv1t64 | 1.52.1-4
-libxml2-16 | 2.15.2+dfsg-0.1
+libxml2-16 | 2.15.3+dfsg-1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
@@ -242,9 +244,9 @@ openssl | 3.6.2-1
 openssl-provider-legacy | 3.6.2-1
 passwd | 1:4.19.3-2
 patch | 2.8-2
-perl | 5.40.1-7+b1
-perl-base | 5.40.1-7+b1
-perl-modules-5.40 | 5.40.1-7
+perl | 5.40.1-8
+perl-base | 5.40.1-8
+perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
 procps | 2:4.0.4-9+b2
 python3 | 3.13.9-3+b1

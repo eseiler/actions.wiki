@@ -6,19 +6,20 @@
 <!-- CONTENT:START (./clang-22/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-22 | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
 clang-format-22 | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
 clang-tidy-22 | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
 cmake | 4.3.3-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 10.7.0
+intel-sde* | 
 libbz2-dev | 1.0.8-6+b2
 libc++-22-dev | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
 libc++abi-22-dev | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
@@ -50,7 +51,7 @@ binutils | 2.46-3
 binutils-common | 2.46-3
 binutils-x86-64-linux-gnu | 2.46-3
 bsdutils | 1:2.42-6
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-22 | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
 clang-format-22 | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
@@ -58,7 +59,7 @@ clang-tidy-22 | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.
 clang-tools-22 | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
 cmake | 4.3.3-1
 coreutils | 9.10-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -71,6 +72,7 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -79,7 +81,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 
 jq | 1.8.1-7
 lib32gcc-s1 | 16.1.0-1
 lib32stdc++6 | 16.1.0-1
@@ -118,9 +120,9 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.20.0-3
-libcurl4-gnutls | 8.20.0-3
-libcurl4t64 | 8.20.0-3
+libcurl3t64-gnutls | 8.20.0-5
+libcurl4-gnutls | 8.20.0-5
+libcurl4t64 | 8.20.0-5
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -183,7 +185,7 @@ libpam-modules-bin | 1.7.0-5+b2
 libpam-runtime | 1.7.0-5
 libpam0g | 1.7.0-5+b2
 libpcre2-8-0 | 10.46-1+b2
-libperl5.40 | 5.40.1-7+b1
+libperl5.40 | 5.40.1-8
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-0 | 2:4.0.4-9+b2
 libpsl5t64 | 0.21.5-1
@@ -217,8 +219,8 @@ libudev1 | 260.1-1
 libunistring5 | 1.4.2-1
 libuuid1 | 2.42-6
 libuv1t64 | 1.52.1-4
-libxml2-16 | 2.15.2+dfsg-0.1
-libxml2-dev | 2.15.2+dfsg-0.1
+libxml2-16 | 2.15.3+dfsg-1
+libxml2-dev | 2.15.3+dfsg-1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
@@ -245,9 +247,9 @@ openssl | 3.6.2-1
 openssl-provider-legacy | 3.6.2-1
 passwd | 1:4.19.3-2
 patch | 2.8-2
-perl | 5.40.1-7+b1
-perl-base | 5.40.1-7+b1
-perl-modules-5.40 | 5.40.1-7
+perl | 5.40.1-8
+perl-base | 5.40.1-8
+perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
 procps | 2:4.0.4-9+b2
 python3 | 3.13.9-3+b1
@@ -285,19 +287,20 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-21/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 clang-format-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 clang-tidy-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 cmake | 4.3.3-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 10.7.0
+intel-sde* | 
 libbz2-dev | 1.0.8-6+b2
 libc++-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 libc++abi-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
@@ -329,7 +332,7 @@ binutils | 2.46-3
 binutils-common | 2.46-3
 binutils-x86-64-linux-gnu | 2.46-3
 bsdutils | 1:2.42-6
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 clang-format-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
@@ -337,7 +340,7 @@ clang-tidy-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.
 clang-tools-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 cmake | 4.3.3-1
 coreutils | 9.10-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -350,6 +353,7 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -358,7 +362,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 
 jq | 1.8.1-7
 lib32gcc-s1 | 16.1.0-1
 lib32stdc++6 | 16.1.0-1
@@ -378,9 +382,9 @@ libbsd0 | 0.12.2-2+b2
 libbz2-1.0 | 1.0.8-6+b2
 libbz2-dev | 1.0.8-6+b2
 libc++-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
-libc++1 | 1:22.1.6-1
+libc++1 | 1:22.1.7-1
 libc++abi-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
-libc++abi1 | 1:22.1.6-1
+libc++abi1 | 1:22.1.7-1
 libc-bin | 2.42-16
 libc-dev-bin | 2.42-16
 libc-gconv-modules-extra | 2.42-16
@@ -397,9 +401,9 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.20.0-3
-libcurl4-gnutls | 8.20.0-3
-libcurl4t64 | 8.20.0-3
+libcurl3t64-gnutls | 8.20.0-5
+libcurl4-gnutls | 8.20.0-5
+libcurl4t64 | 8.20.0-5
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -454,7 +458,7 @@ libnpth0t64 | 1.8-3+b2
 libobjc-15-dev | 15.2.0-17
 libobjc4 | 16.1.0-1
 libomp-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
-libomp5 | 1:22.1.6-1
+libomp5 | 1:22.1.7-1
 libonig5 | 6.9.10-1+b1
 libp11-kit0 | 0.26.2-2
 libpam-modules | 1.7.0-5+b2
@@ -462,7 +466,7 @@ libpam-modules-bin | 1.7.0-5+b2
 libpam-runtime | 1.7.0-5
 libpam0g | 1.7.0-5+b2
 libpcre2-8-0 | 10.46-1+b2
-libperl5.40 | 5.40.1-7+b1
+libperl5.40 | 5.40.1-8
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-0 | 2:4.0.4-9+b2
 libpsl5t64 | 0.21.5-1
@@ -496,8 +500,8 @@ libudev1 | 260.1-1
 libunistring5 | 1.4.2-1
 libuuid1 | 2.42-6
 libuv1t64 | 1.52.1-4
-libxml2-16 | 2.15.2+dfsg-0.1
-libxml2-dev | 2.15.2+dfsg-0.1
+libxml2-16 | 2.15.3+dfsg-1
+libxml2-dev | 2.15.3+dfsg-1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
@@ -524,9 +528,9 @@ openssl | 3.6.2-1
 openssl-provider-legacy | 3.6.2-1
 passwd | 1:4.19.3-2
 patch | 2.8-2
-perl | 5.40.1-7+b1
-perl-base | 5.40.1-7+b1
-perl-modules-5.40 | 5.40.1-7
+perl | 5.40.1-8
+perl-base | 5.40.1-8
+perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
 procps | 2:4.0.4-9+b2
 python3 | 3.13.9-3+b1
@@ -564,19 +568,20 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-20/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 clang-format-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 clang-tidy-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 cmake | 4.3.3-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 10.7.0
+intel-sde* | 
 libbz2-dev | 1.0.8-6+b2
 libc++-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libc++abi-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -608,7 +613,7 @@ binutils | 2.46-3
 binutils-common | 2.46-3
 binutils-x86-64-linux-gnu | 2.46-3
 bsdutils | 1:2.42-6
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 clang-format-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -616,7 +621,7 @@ clang-tidy-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.
 clang-tools-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 cmake | 4.3.3-1
 coreutils | 9.10-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -629,6 +634,7 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -637,7 +643,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 
 jq | 1.8.1-7
 lib32gcc-s1 | 16.1.0-1
 lib32stdc++6 | 16.1.0-1
@@ -676,9 +682,9 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.20.0-3
-libcurl4-gnutls | 8.20.0-3
-libcurl4t64 | 8.20.0-3
+libcurl3t64-gnutls | 8.20.0-5
+libcurl4-gnutls | 8.20.0-5
+libcurl4t64 | 8.20.0-5
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -741,7 +747,7 @@ libpam-modules-bin | 1.7.0-5+b2
 libpam-runtime | 1.7.0-5
 libpam0g | 1.7.0-5+b2
 libpcre2-8-0 | 10.46-1+b2
-libperl5.40 | 5.40.1-7+b1
+libperl5.40 | 5.40.1-8
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-0 | 2:4.0.4-9+b2
 libpsl5t64 | 0.21.5-1
@@ -777,9 +783,9 @@ libunwind | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libunwind-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libuuid1 | 2.42-6
 libuv1t64 | 1.52.1-4
-libxml2 | 2.12.7+dfsg+really2.9.14-2.3+b1
-libxml2-16 | 2.15.2+dfsg-0.1
-libxml2-dev | 2.15.2+dfsg-0.1
+libxml2 | 2.12.7+dfsg+really2.9.14-2.4
+libxml2-16 | 2.15.3+dfsg-1
+libxml2-dev | 2.15.3+dfsg-1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
@@ -806,9 +812,9 @@ openssl | 3.6.2-1
 openssl-provider-legacy | 3.6.2-1
 passwd | 1:4.19.3-2
 patch | 2.8-2
-perl | 5.40.1-7+b1
-perl-base | 5.40.1-7+b1
-perl-modules-5.40 | 5.40.1-7
+perl | 5.40.1-8
+perl-base | 5.40.1-8
+perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
 procps | 2:4.0.4-9+b2
 python3 | 3.13.9-3+b1
@@ -847,19 +853,20 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-19/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 clang-format-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 clang-tidy-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 cmake | 4.3.3-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 10.7.0
+intel-sde* | 
 libbz2-dev | 1.0.8-6+b2
 libc++-19-dev | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 libc++abi-19-dev | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
@@ -891,7 +898,7 @@ binutils | 2.46-3
 binutils-common | 2.46-3
 binutils-x86-64-linux-gnu | 2.46-3
 bsdutils | 1:2.42-6
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 clang-format-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
@@ -899,7 +906,7 @@ clang-tidy-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.
 clang-tools-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 cmake | 4.3.3-1
 coreutils | 9.10-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -912,6 +919,7 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -920,7 +928,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 
 jq | 1.8.1-7
 lib32gcc-s1 | 16.1.0-1
 lib32stdc++6 | 16.1.0-1
@@ -959,9 +967,9 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.20.0-3
-libcurl4-gnutls | 8.20.0-3
-libcurl4t64 | 8.20.0-3
+libcurl3t64-gnutls | 8.20.0-5
+libcurl4-gnutls | 8.20.0-5
+libcurl4t64 | 8.20.0-5
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -1024,7 +1032,7 @@ libpam-modules-bin | 1.7.0-5+b2
 libpam-runtime | 1.7.0-5
 libpam0g | 1.7.0-5+b2
 libpcre2-8-0 | 10.46-1+b2
-libperl5.40 | 5.40.1-7+b1
+libperl5.40 | 5.40.1-8
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-0 | 2:4.0.4-9+b2
 libpsl5t64 | 0.21.5-1
@@ -1060,9 +1068,9 @@ libunwind-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.8
 libunwind-19-dev | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 libuuid1 | 2.42-6
 libuv1t64 | 1.52.1-4
-libxml2 | 2.12.7+dfsg+really2.9.14-2.3+b1
-libxml2-16 | 2.15.2+dfsg-0.1
-libxml2-dev | 2.15.2+dfsg-0.1
+libxml2 | 2.12.7+dfsg+really2.9.14-2.4
+libxml2-16 | 2.15.3+dfsg-1
+libxml2-dev | 2.15.3+dfsg-1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
@@ -1089,9 +1097,9 @@ openssl | 3.6.2-1
 openssl-provider-legacy | 3.6.2-1
 passwd | 1:4.19.3-2
 patch | 2.8-2
-perl | 5.40.1-7+b1
-perl-base | 5.40.1-7+b1
-perl-modules-5.40 | 5.40.1-7
+perl | 5.40.1-8
+perl-base | 5.40.1-8
+perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
 procps | 2:4.0.4-9+b2
 python3 | 3.13.9-3+b1
@@ -1130,19 +1138,20 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-18/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 clang-format-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 clang-tidy-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 cmake | 4.3.3-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 10.7.0
+intel-sde* | 
 libbz2-dev | 1.0.8-6+b2
 libc++-18-dev | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 libc++abi-18-dev | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
@@ -1174,7 +1183,7 @@ binutils | 2.46-3
 binutils-common | 2.46-3
 binutils-x86-64-linux-gnu | 2.46-3
 bsdutils | 1:2.42-6
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 clang-format-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
@@ -1182,7 +1191,7 @@ clang-tidy-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.
 clang-tools-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 cmake | 4.3.3-1
 coreutils | 9.10-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -1195,6 +1204,7 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -1203,7 +1213,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 
 jq | 1.8.1-7
 lib32gcc-s1 | 16.1.0-1
 lib32stdc++6 | 16.1.0-1
@@ -1242,9 +1252,9 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.20.0-3
-libcurl4-gnutls | 8.20.0-3
-libcurl4t64 | 8.20.0-3
+libcurl3t64-gnutls | 8.20.0-5
+libcurl4-gnutls | 8.20.0-5
+libcurl4t64 | 8.20.0-5
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -1307,7 +1317,7 @@ libpam-modules-bin | 1.7.0-5+b2
 libpam-runtime | 1.7.0-5
 libpam0g | 1.7.0-5+b2
 libpcre2-8-0 | 10.46-1+b2
-libperl5.40 | 5.40.1-7+b1
+libperl5.40 | 5.40.1-8
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-0 | 2:4.0.4-9+b2
 libpsl5t64 | 0.21.5-1
@@ -1343,9 +1353,9 @@ libunwind-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.1
 libunwind-18-dev | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 libuuid1 | 2.42-6
 libuv1t64 | 1.52.1-4
-libxml2 | 2.12.7+dfsg+really2.9.14-2.3+b1
-libxml2-16 | 2.15.2+dfsg-0.1
-libxml2-dev | 2.15.2+dfsg-0.1
+libxml2 | 2.12.7+dfsg+really2.9.14-2.4
+libxml2-16 | 2.15.3+dfsg-1
+libxml2-dev | 2.15.3+dfsg-1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
@@ -1372,9 +1382,9 @@ openssl | 3.6.2-1
 openssl-provider-legacy | 3.6.2-1
 passwd | 1:4.19.3-2
 patch | 2.8-2
-perl | 5.40.1-7+b1
-perl-base | 5.40.1-7+b1
-perl-modules-5.40 | 5.40.1-7
+perl | 5.40.1-8
+perl-base | 5.40.1-8
+perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
 procps | 2:4.0.4-9+b2
 python3 | 3.13.9-3+b1
@@ -1412,19 +1422,20 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-17/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 clang-format-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 clang-tidy-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 cmake | 4.3.3-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 10.7.0
+intel-sde* | 
 libbz2-dev | 1.0.8-6+b2
 libc++-17-dev | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 libc++abi-17-dev | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
@@ -1456,7 +1467,7 @@ binutils | 2.46-3
 binutils-common | 2.46-3
 binutils-x86-64-linux-gnu | 2.46-3
 bsdutils | 1:2.42-6
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 clang-format-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
@@ -1464,7 +1475,7 @@ clang-tidy-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.
 clang-tools-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 cmake | 4.3.3-1
 coreutils | 9.10-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -1477,6 +1488,7 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -1485,7 +1497,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 
 jq | 1.8.1-7
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.0
@@ -1521,9 +1533,9 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.20.0-3
-libcurl4-gnutls | 8.20.0-3
-libcurl4t64 | 8.20.0-3
+libcurl3t64-gnutls | 8.20.0-5
+libcurl4-gnutls | 8.20.0-5
+libcurl4t64 | 8.20.0-5
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -1586,7 +1598,7 @@ libpam-modules-bin | 1.7.0-5+b2
 libpam-runtime | 1.7.0-5
 libpam0g | 1.7.0-5+b2
 libpcre2-8-0 | 10.46-1+b2
-libperl5.40 | 5.40.1-7+b1
+libperl5.40 | 5.40.1-8
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-0 | 2:4.0.4-9+b2
 libpsl5t64 | 0.21.5-1
@@ -1622,9 +1634,9 @@ libunwind-17-dev | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~202403082024
 libunwind-17t64 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 libuuid1 | 2.42-6
 libuv1t64 | 1.52.1-4
-libxml2 | 2.12.7+dfsg+really2.9.14-2.3+b1
-libxml2-16 | 2.15.2+dfsg-0.1
-libxml2-dev | 2.15.2+dfsg-0.1
+libxml2 | 2.12.7+dfsg+really2.9.14-2.4
+libxml2-16 | 2.15.3+dfsg-1
+libxml2-dev | 2.15.3+dfsg-1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
@@ -1651,9 +1663,9 @@ openssl | 3.6.2-1
 openssl-provider-legacy | 3.6.2-1
 passwd | 1:4.19.3-2
 patch | 2.8-2
-perl | 5.40.1-7+b1
-perl-base | 5.40.1-7+b1
-perl-modules-5.40 | 5.40.1-7
+perl | 5.40.1-8
+perl-base | 5.40.1-8
+perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
 procps | 2:4.0.4-9+b2
 python3 | 3.13.9-3+b1
@@ -1691,19 +1703,20 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-16/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 clang-format-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 clang-tidy-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 cmake | 4.3.3-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 10.7.0
+intel-sde* | 
 libbz2-dev | 1.0.8-6+b2
 libc++-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 libc++abi-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -1735,7 +1748,7 @@ binutils | 2.46-3
 binutils-common | 2.46-3
 binutils-x86-64-linux-gnu | 2.46-3
 bsdutils | 1:2.42-6
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 clang-format-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -1743,7 +1756,7 @@ clang-tidy-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.
 clang-tools-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 cmake | 4.3.3-1
 coreutils | 9.10-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -1756,6 +1769,7 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -1764,7 +1778,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 
 jq | 1.8.1-7
 lib32gcc-s1 | 16.1.0-1
 lib32stdc++6 | 16.1.0-1
@@ -1803,9 +1817,9 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.20.0-3
-libcurl4-gnutls | 8.20.0-3
-libcurl4t64 | 8.20.0-3
+libcurl3t64-gnutls | 8.20.0-5
+libcurl4-gnutls | 8.20.0-5
+libcurl4t64 | 8.20.0-5
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -1868,7 +1882,7 @@ libpam-modules-bin | 1.7.0-5+b2
 libpam-runtime | 1.7.0-5
 libpam0g | 1.7.0-5+b2
 libpcre2-8-0 | 10.46-1+b2
-libperl5.40 | 5.40.1-7+b1
+libperl5.40 | 5.40.1-8
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-0 | 2:4.0.4-9+b2
 libpsl5t64 | 0.21.5-1
@@ -1904,9 +1918,9 @@ libunwind-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.1
 libunwind-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 libuuid1 | 2.42-6
 libuv1t64 | 1.52.1-4
-libxml2 | 2.12.7+dfsg+really2.9.14-2.3+b1
-libxml2-16 | 2.15.2+dfsg-0.1
-libxml2-dev | 2.15.2+dfsg-0.1
+libxml2 | 2.12.7+dfsg+really2.9.14-2.4
+libxml2-16 | 2.15.3+dfsg-1
+libxml2-dev | 2.15.3+dfsg-1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
@@ -1933,9 +1947,9 @@ openssl | 3.6.2-1
 openssl-provider-legacy | 3.6.2-1
 passwd | 1:4.19.3-2
 patch | 2.8-2
-perl | 5.40.1-7+b1
-perl-base | 5.40.1-7+b1
-perl-modules-5.40 | 5.40.1-7
+perl | 5.40.1-8
+perl-base | 5.40.1-8
+perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
 procps | 2:4.0.4-9+b2
 python3 | 3.13.9-3+b1
@@ -1973,19 +1987,20 @@ zlib1g-dev | 1:1.3.dfsg+really1.3.2-3
 <!-- CONTENT:START (./clang-15/manually_installed_packages.version) -->
 Package | Version
 --- | ---
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 clang-format-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 clang-tidy-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 cmake | 4.3.3-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 10.7.0
+intel-sde* | 
 libbz2-dev | 1.0.8-6+b2
 libc++-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 libc++abi-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
@@ -2017,7 +2032,7 @@ binutils | 2.46-3
 binutils-common | 2.46-3
 binutils-x86-64-linux-gnu | 2.46-3
 bsdutils | 1:2.42-6
-ca-certificates | 20260223
+ca-certificates | 20260601
 ccache | 4.13.6-1
 clang-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 clang-format-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
@@ -2025,7 +2040,7 @@ clang-tidy-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.
 clang-tools-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 cmake | 4.3.3-1
 coreutils | 9.10-1
-curl | 8.20.0-3
+curl | 8.20.0-5
 dash | 0.5.12-12
 debconf | 1.5.92
 debian-archive-keyring | 2025.1
@@ -2038,6 +2053,7 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
+git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -2046,7 +2062,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 
 jq | 1.8.1-7
 lib32gcc-s1 | 16.1.0-1
 lib32stdc++6 | 16.1.0-1
@@ -2085,9 +2101,9 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.46-3
 libctf0 | 2.46-3
-libcurl3t64-gnutls | 8.20.0-3
-libcurl4-gnutls | 8.20.0-3
-libcurl4t64 | 8.20.0-3
+libcurl3t64-gnutls | 8.20.0-5
+libcurl4-gnutls | 8.20.0-5
+libcurl4t64 | 8.20.0-5
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
 libdebconfclient0 | 0.283
 libedit2 | 3.1-20260512-1
@@ -2151,7 +2167,7 @@ libpam-modules-bin | 1.7.0-5+b2
 libpam-runtime | 1.7.0-5
 libpam0g | 1.7.0-5+b2
 libpcre2-8-0 | 10.46-1+b2
-libperl5.40 | 5.40.1-7+b1
+libperl5.40 | 5.40.1-8
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-0 | 2:4.0.4-9+b2
 libpsl5t64 | 0.21.5-1
@@ -2186,9 +2202,9 @@ libunwind-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.1
 libunwind-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 libuuid1 | 2.42-6
 libuv1t64 | 1.52.1-4
-libxml2 | 2.12.7+dfsg+really2.9.14-2.3+b1
-libxml2-16 | 2.15.2+dfsg-0.1
-libxml2-dev | 2.15.2+dfsg-0.1
+libxml2 | 2.12.7+dfsg+really2.9.14-2.4
+libxml2-16 | 2.15.3+dfsg-1
+libxml2-dev | 2.15.3+dfsg-1
 libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
@@ -2215,9 +2231,9 @@ openssl | 3.6.2-1
 openssl-provider-legacy | 3.6.2-1
 passwd | 1:4.19.3-2
 patch | 2.8-2
-perl | 5.40.1-7+b1
-perl-base | 5.40.1-7+b1
-perl-modules-5.40 | 5.40.1-7
+perl | 5.40.1-8
+perl-base | 5.40.1-8
+perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
 procps | 2:4.0.4-9+b2
 python3 | 3.13.9-3+b1
