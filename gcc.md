@@ -14,11 +14,11 @@ g++-16 | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b2
+libc6-i386 | 2.42-16
 make | 4.4.1-3
 patch | 2.8-2
 wget | 1.25.0-2
@@ -63,7 +63,6 @@ gcc-16-x86-64-linux-gnu | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -72,7 +71,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 
+intel-sde* | 10.7.0
 jq | 1.8.1-7
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.0
@@ -94,6 +93,7 @@ libc-dev-bin | 2.42-16
 libc-gconv-modules-extra | 2.42-16
 libc6 | 2.42-16
 libc6-dev | 2.42-16
+libc6-i386 | 2.42-16
 libcap-ng0 | 0.9.3-1
 libcc1-0 | 16.1.0-1
 libcom-err2 | 1.47.4-1
@@ -256,11 +256,11 @@ g++-15 | 15.2.0-17
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b2
+libc6-i386 | 2.42-16
 make | 4.4.1-3
 patch | 2.8-2
 wget | 1.25.0-2
@@ -306,7 +306,6 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -315,7 +314,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 
+intel-sde* | 10.7.0
 jq | 1.8.1-7
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.0
@@ -337,6 +336,7 @@ libc-dev-bin | 2.42-16
 libc-gconv-modules-extra | 2.42-16
 libc6 | 2.42-16
 libc6-dev | 2.42-16
+libc6-i386 | 2.42-16
 libcap-ng0 | 0.9.3-1
 libcc1-0 | 16.1.0-1
 libcom-err2 | 1.47.4-1
@@ -499,11 +499,11 @@ g++-14 | 14.3.0-14
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b2
+libc6-i386 | 2.42-16
 make | 4.4.1-3
 patch | 2.8-2
 wget | 1.25.0-2
@@ -549,7 +549,6 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -558,7 +557,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 
+intel-sde* | 10.7.0
 jq | 1.8.1-7
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.0
@@ -580,6 +579,7 @@ libc-dev-bin | 2.42-16
 libc-gconv-modules-extra | 2.42-16
 libc6 | 2.42-16
 libc6-dev | 2.42-16
+libc6-i386 | 2.42-16
 libcap-ng0 | 0.9.3-1
 libcc1-0 | 16.1.0-1
 libcom-err2 | 1.47.4-1
@@ -742,11 +742,11 @@ g++-13 | 13.4.0-10
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b2
+libc6-i386 | 2.42-16
 make | 4.4.1-3
 patch | 2.8-2
 wget | 1.25.0-2
@@ -792,7 +792,6 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -801,7 +800,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 
+intel-sde* | 10.7.0
 jq | 1.8.1-7
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.0
@@ -823,6 +822,7 @@ libc-dev-bin | 2.42-16
 libc-gconv-modules-extra | 2.42-16
 libc6 | 2.42-16
 libc6-dev | 2.42-16
+libc6-i386 | 2.42-16
 libcap-ng0 | 0.9.3-1
 libcc1-0 | 16.1.0-1
 libcom-err2 | 1.47.4-1
@@ -985,11 +985,11 @@ g++-12 | 12.5.0-9
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b2
+libc6-i386 | 2.42-16
 make | 4.4.1-3
 patch | 2.8-2
 wget | 1.25.0-2
@@ -1032,7 +1032,6 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -1041,7 +1040,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 
+intel-sde* | 10.7.0
 jq | 1.8.1-7
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.0
@@ -1063,6 +1062,7 @@ libc-dev-bin | 2.42-16
 libc-gconv-modules-extra | 2.42-16
 libc6 | 2.42-16
 libc6-dev | 2.42-16
+libc6-i386 | 2.42-16
 libcap-ng0 | 0.9.3-1
 libcc1-0 | 16.1.0-1
 libcom-err2 | 1.47.4-1
@@ -1224,11 +1224,11 @@ g++-11 | 11.5.0-11
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
-intel-sde* | 
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b2
+libc6-i386 | 2.42-16
 make | 4.4.1-3
 patch | 2.8-2
 wget | 1.25.0-2
@@ -1271,7 +1271,6 @@ gcc-16-base | 16.1.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -1280,7 +1279,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 
+intel-sde* | 10.7.0
 jq | 1.8.1-7
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.0
@@ -1302,6 +1301,7 @@ libc-dev-bin | 2.42-16
 libc-gconv-modules-extra | 2.42-16
 libc6 | 2.42-16
 libc6-dev | 2.42-16
+libc6-i386 | 2.42-16
 libcap-ng0 | 0.9.3-1
 libcc1-0 | 16.1.0-1
 libcom-err2 | 1.47.4-1

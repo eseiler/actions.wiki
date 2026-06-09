@@ -13,13 +13,13 @@ curl | 8.20.0-5
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
 intel-oneapi-compiler-dpcpp-cpp-2025.0 | 2025.0.4-1519
 intel-oneapi-compiler-fpga | 2025.0.4-1519
-intel-sde* | 
+intel-sde* | 10.7.0
 libbz2-dev | 1.0.8-6+b2
+libc6-i386 | 2.42-16
 libstdc++-15-dev | 15.2.0-17
 make | 4.4.1-3
 patch | 2.8-2
@@ -72,7 +72,6 @@ gcc-x86-64-linux-gnu | 4:15.2.0-5+b1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
 git | 1:2.53.0-1
-git-lfs | 3.7.1-1
 git-man | 1:2.53.0-1
 gpg | 2.4.9-4
 gpg-agent | 2.4.9-4
@@ -108,7 +107,7 @@ intel-oneapi-tbb-2022.0 | 2022.0.0-402
 intel-oneapi-tbb-devel-2022.0 | 2022.0.0-402
 intel-oneapi-tcm-1.2 | 1.2.0-589
 intel-oneapi-umf-0.9 | 0.9.1-6
-intel-sde* | 
+intel-sde* | 10.7.0
 jq | 1.8.1-7
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.0
@@ -130,6 +129,7 @@ libc-dev-bin | 2.42-16
 libc-gconv-modules-extra | 2.42-16
 libc6 | 2.42-16
 libc6-dev | 2.42-16
+libc6-i386 | 2.42-16
 libcap-ng0 | 0.9.3-1
 libcc1-0 | 16.1.0-1
 libcom-err2 | 1.47.4-1
