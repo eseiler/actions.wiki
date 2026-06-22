@@ -164,7 +164,7 @@ libisl23 | 0.27-2
 libitm1 | 16.1.0-2
 libjansson4 | 2.15.0-1
 libjq1 | 1.8.1-8
-libjsoncpp26 | 1.9.7-2
+libjsoncpp26 | 1.9.7-4
 libk5crypto3 | 1.22.1-3
 libkeyutils1 | 1.6.3-6+b2
 libkrb5-3 | 1.22.1-3
