@@ -128,7 +128,7 @@ libisl23 | 0.27-2
 libitm1 | 16.1.0-2
 libjansson4 | 2.15.0-1
 libjq1 | 1.8.2-1
-libjsoncpp26 | 1.9.7-4
+libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
 libkeyutils1 | 1.6.3-6+b2
 libkrb5-3 | 1.22.1-3
@@ -158,7 +158,7 @@ libpam-runtime | 1.7.0-6
 libpam0g | 1.7.0-6
 libpcre2-8-0 | 10.46-1+b2
 libperl5.40 | 5.40.1-8
-libproc2-0 | 2:4.0.4-9+b2
+libproc2-1 | 2:4.0.6-2
 libpsl5t64 | 0.22.0-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
@@ -212,7 +212,7 @@ perl | 5.40.1-8
 perl-base | 5.40.1-8
 perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
-procps | 2:4.0.4-9+b2
+procps | 2:4.0.6-2
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
@@ -222,7 +222,7 @@ python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
 python3-pygments | 2.19.2+dfsg-1
 python3-tomlkit | 0.13.3-3
-python3-xmltodict | 0.13.0-1
+python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
 python3.14 | 3.14.6-1
 python3.14-minimal | 3.14.6-1
@@ -371,7 +371,7 @@ libisl23 | 0.27-2
 libitm1 | 16.1.0-2
 libjansson4 | 2.15.0-1
 libjq1 | 1.8.2-1
-libjsoncpp26 | 1.9.7-4
+libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
 libkeyutils1 | 1.6.3-6+b2
 libkrb5-3 | 1.22.1-3
@@ -401,7 +401,7 @@ libpam-runtime | 1.7.0-6
 libpam0g | 1.7.0-6
 libpcre2-8-0 | 10.46-1+b2
 libperl5.40 | 5.40.1-8
-libproc2-0 | 2:4.0.4-9+b2
+libproc2-1 | 2:4.0.6-2
 libpsl5t64 | 0.22.0-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
@@ -455,7 +455,7 @@ perl | 5.40.1-8
 perl-base | 5.40.1-8
 perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
-procps | 2:4.0.4-9+b2
+procps | 2:4.0.6-2
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
@@ -465,7 +465,7 @@ python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
 python3-pygments | 2.19.2+dfsg-1
 python3-tomlkit | 0.13.3-3
-python3-xmltodict | 0.13.0-1
+python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
 python3.14 | 3.14.6-1
 python3.14-minimal | 3.14.6-1
@@ -614,7 +614,7 @@ libisl23 | 0.27-2
 libitm1 | 16.1.0-2
 libjansson4 | 2.15.0-1
 libjq1 | 1.8.2-1
-libjsoncpp26 | 1.9.7-4
+libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
 libkeyutils1 | 1.6.3-6+b2
 libkrb5-3 | 1.22.1-3
@@ -644,7 +644,7 @@ libpam-runtime | 1.7.0-6
 libpam0g | 1.7.0-6
 libpcre2-8-0 | 10.46-1+b2
 libperl5.40 | 5.40.1-8
-libproc2-0 | 2:4.0.4-9+b2
+libproc2-1 | 2:4.0.6-2
 libpsl5t64 | 0.22.0-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
@@ -698,7 +698,7 @@ perl | 5.40.1-8
 perl-base | 5.40.1-8
 perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
-procps | 2:4.0.4-9+b2
+procps | 2:4.0.6-2
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
@@ -708,7 +708,7 @@ python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
 python3-pygments | 2.19.2+dfsg-1
 python3-tomlkit | 0.13.3-3
-python3-xmltodict | 0.13.0-1
+python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
 python3.14 | 3.14.6-1
 python3.14-minimal | 3.14.6-1
@@ -857,7 +857,7 @@ libisl23 | 0.27-2
 libitm1 | 16.1.0-2
 libjansson4 | 2.15.0-1
 libjq1 | 1.8.2-1
-libjsoncpp26 | 1.9.7-4
+libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
 libkeyutils1 | 1.6.3-6+b2
 libkrb5-3 | 1.22.1-3
@@ -887,7 +887,7 @@ libpam-runtime | 1.7.0-6
 libpam0g | 1.7.0-6
 libpcre2-8-0 | 10.46-1+b2
 libperl5.40 | 5.40.1-8
-libproc2-0 | 2:4.0.4-9+b2
+libproc2-1 | 2:4.0.6-2
 libpsl5t64 | 0.22.0-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
@@ -941,7 +941,7 @@ perl | 5.40.1-8
 perl-base | 5.40.1-8
 perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
-procps | 2:4.0.4-9+b2
+procps | 2:4.0.6-2
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
@@ -951,7 +951,7 @@ python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
 python3-pygments | 2.19.2+dfsg-1
 python3-tomlkit | 0.13.3-3
-python3-xmltodict | 0.13.0-1
+python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
 python3.14 | 3.14.6-1
 python3.14-minimal | 3.14.6-1
@@ -1096,7 +1096,7 @@ libisl23 | 0.27-2
 libitm1 | 16.1.0-2
 libjansson4 | 2.15.0-1
 libjq1 | 1.8.2-1
-libjsoncpp26 | 1.9.7-4
+libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
 libkeyutils1 | 1.6.3-6+b2
 libkrb5-3 | 1.22.1-3
@@ -1126,7 +1126,7 @@ libpam-runtime | 1.7.0-6
 libpam0g | 1.7.0-6
 libpcre2-8-0 | 10.46-1+b2
 libperl5.40 | 5.40.1-8
-libproc2-0 | 2:4.0.4-9+b2
+libproc2-1 | 2:4.0.6-2
 libpsl5t64 | 0.22.0-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
@@ -1180,7 +1180,7 @@ perl | 5.40.1-8
 perl-base | 5.40.1-8
 perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
-procps | 2:4.0.4-9+b2
+procps | 2:4.0.6-2
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
@@ -1190,7 +1190,7 @@ python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
 python3-pygments | 2.19.2+dfsg-1
 python3-tomlkit | 0.13.3-3
-python3-xmltodict | 0.13.0-1
+python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
 python3.14 | 3.14.6-1
 python3.14-minimal | 3.14.6-1
@@ -1335,7 +1335,7 @@ libisl23 | 0.27-2
 libitm1 | 16.1.0-2
 libjansson4 | 2.15.0-1
 libjq1 | 1.8.2-1
-libjsoncpp26 | 1.9.7-4
+libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
 libkeyutils1 | 1.6.3-6+b2
 libkrb5-3 | 1.22.1-3
@@ -1365,7 +1365,7 @@ libpam-runtime | 1.7.0-6
 libpam0g | 1.7.0-6
 libpcre2-8-0 | 10.46-1+b2
 libperl5.40 | 5.40.1-8
-libproc2-0 | 2:4.0.4-9+b2
+libproc2-1 | 2:4.0.6-2
 libpsl5t64 | 0.22.0-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
@@ -1419,7 +1419,7 @@ perl | 5.40.1-8
 perl-base | 5.40.1-8
 perl-modules-5.40 | 5.40.1-8
 pinentry-curses | 1.3.2-4
-procps | 2:4.0.4-9+b2
+procps | 2:4.0.6-2
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
@@ -1429,7 +1429,7 @@ python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
 python3-pygments | 2.19.2+dfsg-1
 python3-tomlkit | 0.13.3-3
-python3-xmltodict | 0.13.0-1
+python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
 python3.14 | 3.14.6-1
 python3.14-minimal | 3.14.6-1
