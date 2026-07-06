@@ -86,7 +86,7 @@ lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.7-1
+libarchive13t64 | 3.8.8-1
 libasan8 | 16.1.0-2
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-2
@@ -147,7 +147,7 @@ libhogweed6t64 | 3.10.2-1+b1
 libhwasan0 | 16.1.0-2
 libidn2-0 | 2.3.8-5
 libitm1 | 16.1.0-2
-libjansson4 | 2.15.0-1
+libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
@@ -163,9 +163,9 @@ liblzma-dev | 5.8.3-1
 liblzma5 | 5.8.3-1
 libmd0 | 1.2.0-2
 libmount1 | 2.42.2-1
-libncurses-dev | 6.6+20251231-1+b1
-libncurses6 | 6.6+20251231-1+b1
-libncursesw6 | 6.6+20251231-1+b1
+libncurses-dev | 6.6+20260608-2
+libncurses6 | 6.6+20260608-2
+libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
 libnghttp2-14 | 1.69.0-1
 libnghttp3-9 | 1.15.0-1
@@ -213,7 +213,7 @@ libstdc++-15-dev | 15.3.0-1
 libstdc++6 | 16.1.0-2
 libsystemd0 | 261-1
 libtasn1-6 | 4.21.0-2+b1
-libtinfo6 | 6.6+20251231-1+b1
+libtinfo6 | 6.6+20260608-2
 libtsan2 | 16.1.0-2
 libubsan1 | 16.1.0-2
 libudev1 | 261-1
@@ -228,7 +228,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.0.13-1
+linux-libc-dev | 7.1.3-1
 lld-22 | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
 llvm-22 | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
 llvm-22-dev | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
@@ -241,8 +241,8 @@ make | 4.4.1-3
 mawk | 1.3.4.20260302-1
 media-types | 14.0.0
 mount | 2.42.2-1
-ncurses-base | 6.6+20251231-1
-ncurses-bin | 6.6+20251231-1+b1
+ncurses-base | 6.6+20260608-2
+ncurses-bin | 6.6+20260608-2
 netbase | 6.5
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
@@ -260,7 +260,7 @@ python3-jinja2 | 3.1.6-3
 python3-lxml | 6.1.0-1
 python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
-python3-pygments | 2.19.2+dfsg-1
+python3-pygments | 2.20.0+dfsg-1
 python3-tomlkit | 0.13.3-3
 python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
@@ -368,7 +368,7 @@ lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.7-1
+libarchive13t64 | 3.8.8-1
 libasan8 | 16.1.0-2
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-2
@@ -429,7 +429,7 @@ libhogweed6t64 | 3.10.2-1+b1
 libhwasan0 | 16.1.0-2
 libidn2-0 | 2.3.8-5
 libitm1 | 16.1.0-2
-libjansson4 | 2.15.0-1
+libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
@@ -445,9 +445,9 @@ liblzma-dev | 5.8.3-1
 liblzma5 | 5.8.3-1
 libmd0 | 1.2.0-2
 libmount1 | 2.42.2-1
-libncurses-dev | 6.6+20251231-1+b1
-libncurses6 | 6.6+20251231-1+b1
-libncursesw6 | 6.6+20251231-1+b1
+libncurses-dev | 6.6+20260608-2
+libncurses6 | 6.6+20260608-2
+libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
 libnghttp2-14 | 1.69.0-1
 libnghttp3-9 | 1.15.0-1
@@ -495,7 +495,7 @@ libstdc++-15-dev | 15.3.0-1
 libstdc++6 | 16.1.0-2
 libsystemd0 | 261-1
 libtasn1-6 | 4.21.0-2+b1
-libtinfo6 | 6.6+20251231-1+b1
+libtinfo6 | 6.6+20260608-2
 libtsan2 | 16.1.0-2
 libubsan1 | 16.1.0-2
 libudev1 | 261-1
@@ -510,7 +510,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.0.13-1
+linux-libc-dev | 7.1.3-1
 lld-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 llvm-21 | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 llvm-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
@@ -523,8 +523,8 @@ make | 4.4.1-3
 mawk | 1.3.4.20260302-1
 media-types | 14.0.0
 mount | 2.42.2-1
-ncurses-base | 6.6+20251231-1
-ncurses-bin | 6.6+20251231-1+b1
+ncurses-base | 6.6+20260608-2
+ncurses-bin | 6.6+20260608-2
 netbase | 6.5
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
@@ -542,7 +542,7 @@ python3-jinja2 | 3.1.6-3
 python3-lxml | 6.1.0-1
 python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
-python3-pygments | 2.19.2+dfsg-1
+python3-pygments | 2.20.0+dfsg-1
 python3-tomlkit | 0.13.3-3
 python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
@@ -650,7 +650,7 @@ lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.7-1
+libarchive13t64 | 3.8.8-1
 libasan8 | 16.1.0-2
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-2
@@ -711,7 +711,7 @@ libhogweed6t64 | 3.10.2-1+b1
 libhwasan0 | 16.1.0-2
 libidn2-0 | 2.3.8-5
 libitm1 | 16.1.0-2
-libjansson4 | 2.15.0-1
+libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
@@ -727,9 +727,9 @@ liblzma-dev | 5.8.3-1
 liblzma5 | 5.8.3-1
 libmd0 | 1.2.0-2
 libmount1 | 2.42.2-1
-libncurses-dev | 6.6+20251231-1+b1
-libncurses6 | 6.6+20251231-1+b1
-libncursesw6 | 6.6+20251231-1+b1
+libncurses-dev | 6.6+20260608-2
+libncurses6 | 6.6+20260608-2
+libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
 libnghttp2-14 | 1.69.0-1
 libnghttp3-9 | 1.15.0-1
@@ -777,7 +777,7 @@ libstdc++-14-dev | 14.4.0-1
 libstdc++6 | 16.1.0-2
 libsystemd0 | 261-1
 libtasn1-6 | 4.21.0-2+b1
-libtinfo6 | 6.6+20251231-1+b1
+libtinfo6 | 6.6+20260608-2
 libtsan2 | 16.1.0-2
 libubsan1 | 16.1.0-2
 libudev1 | 261-1
@@ -795,7 +795,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.0.13-1
+linux-libc-dev | 7.1.3-1
 lld-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20 | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 llvm-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -808,8 +808,8 @@ make | 4.4.1-3
 mawk | 1.3.4.20260302-1
 media-types | 14.0.0
 mount | 2.42.2-1
-ncurses-base | 6.6+20251231-1
-ncurses-bin | 6.6+20251231-1+b1
+ncurses-base | 6.6+20260608-2
+ncurses-bin | 6.6+20260608-2
 netbase | 6.5
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
@@ -827,7 +827,7 @@ python3-jinja2 | 3.1.6-3
 python3-lxml | 6.1.0-1
 python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
-python3-pygments | 2.19.2+dfsg-1
+python3-pygments | 2.20.0+dfsg-1
 python3-tomlkit | 0.13.3-3
 python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
@@ -936,7 +936,7 @@ lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.7-1
+libarchive13t64 | 3.8.8-1
 libasan8 | 16.1.0-2
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-2
@@ -997,7 +997,7 @@ libhogweed6t64 | 3.10.2-1+b1
 libhwasan0 | 16.1.0-2
 libidn2-0 | 2.3.8-5
 libitm1 | 16.1.0-2
-libjansson4 | 2.15.0-1
+libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
@@ -1013,9 +1013,9 @@ liblzma-dev | 5.8.3-1
 liblzma5 | 5.8.3-1
 libmd0 | 1.2.0-2
 libmount1 | 2.42.2-1
-libncurses-dev | 6.6+20251231-1+b1
-libncurses6 | 6.6+20251231-1+b1
-libncursesw6 | 6.6+20251231-1+b1
+libncurses-dev | 6.6+20260608-2
+libncurses6 | 6.6+20260608-2
+libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
 libnghttp2-14 | 1.69.0-1
 libnghttp3-9 | 1.15.0-1
@@ -1063,7 +1063,7 @@ libstdc++-14-dev | 14.4.0-1
 libstdc++6 | 16.1.0-2
 libsystemd0 | 261-1
 libtasn1-6 | 4.21.0-2+b1
-libtinfo6 | 6.6+20251231-1+b1
+libtinfo6 | 6.6+20260608-2
 libtsan2 | 16.1.0-2
 libubsan1 | 16.1.0-2
 libudev1 | 261-1
@@ -1081,7 +1081,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.0.13-1
+linux-libc-dev | 7.1.3-1
 lld-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 llvm-19 | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 llvm-19-dev | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
@@ -1094,8 +1094,8 @@ make | 4.4.1-3
 mawk | 1.3.4.20260302-1
 media-types | 14.0.0
 mount | 2.42.2-1
-ncurses-base | 6.6+20251231-1
-ncurses-bin | 6.6+20251231-1+b1
+ncurses-base | 6.6+20260608-2
+ncurses-bin | 6.6+20260608-2
 netbase | 6.5
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
@@ -1113,7 +1113,7 @@ python3-jinja2 | 3.1.6-3
 python3-lxml | 6.1.0-1
 python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
-python3-pygments | 2.19.2+dfsg-1
+python3-pygments | 2.20.0+dfsg-1
 python3-tomlkit | 0.13.3-3
 python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
@@ -1222,7 +1222,7 @@ lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.7-1
+libarchive13t64 | 3.8.8-1
 libasan8 | 16.1.0-2
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-2
@@ -1283,7 +1283,7 @@ libhogweed6t64 | 3.10.2-1+b1
 libhwasan0 | 16.1.0-2
 libidn2-0 | 2.3.8-5
 libitm1 | 16.1.0-2
-libjansson4 | 2.15.0-1
+libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
@@ -1299,9 +1299,9 @@ liblzma-dev | 5.8.3-1
 liblzma5 | 5.8.3-1
 libmd0 | 1.2.0-2
 libmount1 | 2.42.2-1
-libncurses-dev | 6.6+20251231-1+b1
-libncurses6 | 6.6+20251231-1+b1
-libncursesw6 | 6.6+20251231-1+b1
+libncurses-dev | 6.6+20260608-2
+libncurses6 | 6.6+20260608-2
+libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
 libnghttp2-14 | 1.69.0-1
 libnghttp3-9 | 1.15.0-1
@@ -1347,7 +1347,7 @@ libstdc++-14-dev | 14.4.0-1
 libstdc++6 | 16.1.0-2
 libsystemd0 | 261-1
 libtasn1-6 | 4.21.0-2+b1
-libtinfo6 | 6.6+20251231-1+b1
+libtinfo6 | 6.6+20260608-2
 libtsan2 | 16.1.0-2
 libubsan1 | 16.1.0-2
 libudev1 | 261-1
@@ -1365,7 +1365,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.0.13-1
+linux-libc-dev | 7.1.3-1
 lld-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 llvm-18 | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 llvm-18-dev | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
@@ -1378,8 +1378,8 @@ make | 4.4.1-3
 mawk | 1.3.4.20260302-1
 media-types | 14.0.0
 mount | 2.42.2-1
-ncurses-base | 6.6+20251231-1
-ncurses-bin | 6.6+20251231-1+b1
+ncurses-base | 6.6+20260608-2
+ncurses-bin | 6.6+20260608-2
 netbase | 6.5
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
@@ -1397,7 +1397,7 @@ python3-jinja2 | 3.1.6-3
 python3-lxml | 6.1.0-1
 python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
-python3-pygments | 2.19.2+dfsg-1
+python3-pygments | 2.20.0+dfsg-1
 python3-tomlkit | 0.13.3-3
 python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
@@ -1503,7 +1503,7 @@ intel-sde* | 10.7.0
 jq | 1.8.2-1
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.7-1
+libarchive13t64 | 3.8.8-1
 libasan8 | 16.1.0-2
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-2
@@ -1564,7 +1564,7 @@ libhogweed6t64 | 3.10.2-1+b1
 libhwasan0 | 16.1.0-2
 libidn2-0 | 2.3.8-5
 libitm1 | 16.1.0-2
-libjansson4 | 2.15.0-1
+libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
@@ -1580,9 +1580,9 @@ liblzma-dev | 5.8.3-1
 liblzma5 | 5.8.3-1
 libmd0 | 1.2.0-2
 libmount1 | 2.42.2-1
-libncurses-dev | 6.6+20251231-1+b1
-libncurses6 | 6.6+20251231-1+b1
-libncursesw6 | 6.6+20251231-1+b1
+libncurses-dev | 6.6+20260608-2
+libncurses6 | 6.6+20260608-2
+libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
 libnghttp2-14 | 1.69.0-1
 libnghttp3-9 | 1.15.0-1
@@ -1628,7 +1628,7 @@ libstdc++-13-dev | 13.4.0-11
 libstdc++6 | 16.1.0-2
 libsystemd0 | 261-1
 libtasn1-6 | 4.21.0-2+b1
-libtinfo6 | 6.6+20251231-1+b1
+libtinfo6 | 6.6+20260608-2
 libtsan2 | 16.1.0-2
 libubsan1 | 16.1.0-2
 libudev1 | 261-1
@@ -1646,7 +1646,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.0.13-1
+linux-libc-dev | 7.1.3-1
 lld-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 llvm-17 | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 llvm-17-dev | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
@@ -1659,8 +1659,8 @@ make | 4.4.1-3
 mawk | 1.3.4.20260302-1
 media-types | 14.0.0
 mount | 2.42.2-1
-ncurses-base | 6.6+20251231-1
-ncurses-bin | 6.6+20251231-1+b1
+ncurses-base | 6.6+20260608-2
+ncurses-bin | 6.6+20260608-2
 netbase | 6.5
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
@@ -1678,7 +1678,7 @@ python3-jinja2 | 3.1.6-3
 python3-lxml | 6.1.0-1
 python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
-python3-pygments | 2.19.2+dfsg-1
+python3-pygments | 2.20.0+dfsg-1
 python3-tomlkit | 0.13.3-3
 python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
@@ -1786,7 +1786,7 @@ lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.7-1
+libarchive13t64 | 3.8.8-1
 libasan8 | 16.1.0-2
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-2
@@ -1847,7 +1847,7 @@ libhogweed6t64 | 3.10.2-1+b1
 libhwasan0 | 16.1.0-2
 libidn2-0 | 2.3.8-5
 libitm1 | 16.1.0-2
-libjansson4 | 2.15.0-1
+libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
@@ -1863,9 +1863,9 @@ liblzma-dev | 5.8.3-1
 liblzma5 | 5.8.3-1
 libmd0 | 1.2.0-2
 libmount1 | 2.42.2-1
-libncurses-dev | 6.6+20251231-1+b1
-libncurses6 | 6.6+20251231-1+b1
-libncursesw6 | 6.6+20251231-1+b1
+libncurses-dev | 6.6+20260608-2
+libncurses6 | 6.6+20260608-2
+libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
 libnghttp2-14 | 1.69.0-1
 libnghttp3-9 | 1.15.0-1
@@ -1911,7 +1911,7 @@ libstdc++-13-dev | 13.4.0-11
 libstdc++6 | 16.1.0-2
 libsystemd0 | 261-1
 libtasn1-6 | 4.21.0-2+b1
-libtinfo6 | 6.6+20251231-1+b1
+libtinfo6 | 6.6+20260608-2
 libtsan2 | 16.1.0-2
 libubsan1 | 16.1.0-2
 libudev1 | 261-1
@@ -1929,7 +1929,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.0.13-1
+linux-libc-dev | 7.1.3-1
 lld-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16 | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 llvm-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -1942,8 +1942,8 @@ make | 4.4.1-3
 mawk | 1.3.4.20260302-1
 media-types | 14.0.0
 mount | 2.42.2-1
-ncurses-base | 6.6+20251231-1
-ncurses-bin | 6.6+20251231-1+b1
+ncurses-base | 6.6+20260608-2
+ncurses-bin | 6.6+20260608-2
 netbase | 6.5
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
@@ -1961,7 +1961,7 @@ python3-jinja2 | 3.1.6-3
 python3-lxml | 6.1.0-1
 python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
-python3-pygments | 2.19.2+dfsg-1
+python3-pygments | 2.20.0+dfsg-1
 python3-tomlkit | 0.13.3-3
 python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
@@ -2069,7 +2069,7 @@ lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.7-1
+libarchive13t64 | 3.8.8-1
 libasan8 | 16.1.0-2
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-2
@@ -2131,7 +2131,7 @@ libhogweed6t64 | 3.10.2-1+b1
 libhwasan0 | 16.1.0-2
 libidn2-0 | 2.3.8-5
 libitm1 | 16.1.0-2
-libjansson4 | 2.15.0-1
+libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
@@ -2147,9 +2147,9 @@ liblzma-dev | 5.8.3-1
 liblzma5 | 5.8.3-1
 libmd0 | 1.2.0-2
 libmount1 | 2.42.2-1
-libncurses-dev | 6.6+20251231-1+b1
-libncurses6 | 6.6+20251231-1+b1
-libncursesw6 | 6.6+20251231-1+b1
+libncurses-dev | 6.6+20260608-2
+libncurses6 | 6.6+20260608-2
+libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
 libnghttp2-14 | 1.69.0-1
 libnghttp3-9 | 1.15.0-1
@@ -2194,7 +2194,7 @@ libstdc++-13-dev | 13.4.0-11
 libstdc++6 | 16.1.0-2
 libsystemd0 | 261-1
 libtasn1-6 | 4.21.0-2+b1
-libtinfo6 | 6.6+20251231-1+b1
+libtinfo6 | 6.6+20260608-2
 libtsan2 | 16.1.0-2
 libubsan1 | 16.1.0-2
 libudev1 | 261-1
@@ -2212,7 +2212,7 @@ libyaml-0-2 | 0.2.5-2+b1
 libz3-4 | 4.13.3-1.1
 libz3-dev | 4.13.3-1.1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.0.13-1
+linux-libc-dev | 7.1.3-1
 lld-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15 | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 llvm-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
@@ -2225,8 +2225,8 @@ make | 4.4.1-3
 mawk | 1.3.4.20260302-1
 media-types | 14.0.0
 mount | 2.42.2-1
-ncurses-base | 6.6+20251231-1
-ncurses-bin | 6.6+20251231-1+b1
+ncurses-base | 6.6+20260608-2
+ncurses-bin | 6.6+20260608-2
 netbase | 6.5
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
@@ -2244,7 +2244,7 @@ python3-jinja2 | 3.1.6-3
 python3-lxml | 6.1.0-1
 python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
-python3-pygments | 2.19.2+dfsg-1
+python3-pygments | 2.20.0+dfsg-1
 python3-tomlkit | 0.13.3-3
 python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1

@@ -111,7 +111,7 @@ intel-sde* | 10.7.0
 jq | 1.8.2-1
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.7-1
+libarchive13t64 | 3.8.8-1
 libasan8 | 16.1.0-2
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-2
@@ -162,7 +162,7 @@ libhwasan0 | 16.1.0-2
 libidn2-0 | 2.3.8-5
 libisl23 | 0.27-2
 libitm1 | 16.1.0-2
-libjansson4 | 2.15.0-1
+libjansson4 | 2.15.1-1
 libjq1 | 1.8.2-1
 libjsoncpp26 | 1.9.8-1
 libk5crypto3 | 1.22.1-3
@@ -178,7 +178,7 @@ libmd0 | 1.2.0-2
 libmount1 | 2.42.2-1
 libmpc3 | 1.3.1-3
 libmpfr6 | 4.2.2-3
-libncursesw6 | 6.6+20251231-1+b1
+libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
 libnghttp2-14 | 1.69.0-1
 libnghttp3-9 | 1.15.0-1
@@ -218,7 +218,7 @@ libstdc++-15-dev | 15.3.0-1
 libstdc++6 | 16.1.0-2
 libsystemd0 | 261-1
 libtasn1-6 | 4.21.0-2+b1
-libtinfo6 | 6.6+20251231-1+b1
+libtinfo6 | 6.6+20260608-2
 libtsan2 | 16.1.0-2
 libubsan1 | 16.1.0-2
 libudev1 | 261-1
@@ -230,15 +230,15 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.0.13-1
+linux-libc-dev | 7.1.3-1
 login | 1:4.16.0-2+really2.42.2-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
 mawk | 1.3.4.20260302-1
 media-types | 14.0.0
 mount | 2.42.2-1
-ncurses-base | 6.6+20251231-1
-ncurses-bin | 6.6+20251231-1+b1
+ncurses-base | 6.6+20260608-2
+ncurses-bin | 6.6+20260608-2
 netbase | 6.5
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
@@ -256,7 +256,7 @@ python3-jinja2 | 3.1.6-3
 python3-lxml | 6.1.0-1
 python3-markupsafe | 3.0.3-1+b1
 python3-minimal | 3.14.6-1
-python3-pygments | 2.19.2+dfsg-1
+python3-pygments | 2.20.0+dfsg-1
 python3-tomlkit | 0.13.3-3
 python3-xmltodict | 0.13.0-1.1
 python3-yaml | 6.0.3-1
