@@ -18,7 +18,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.9-5
 gpg-agent | 2.4.9-5
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc++-22-dev | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
 libc++abi-22-dev | 1:22.1.7\~++20260522060928+81c69e140401-1\~exp1\~20260522180949.85
@@ -80,7 +80,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 jq | 1.8.2-1
 lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
@@ -300,7 +300,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.9-5
 gpg-agent | 2.4.9-5
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc++-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
 libc++abi-21-dev | 1:21.1.8\~++20260528060742+2078da43e25a-1\~exp1\~20260528180759.79
@@ -362,7 +362,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 jq | 1.8.2-1
 lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
@@ -582,7 +582,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.9-5
 gpg-agent | 2.4.9-5
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc++-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
 libc++abi-20-dev | 1:20.1.8\~++20250708063603+0c9f909b7976-1\~exp1\~20250708183704.139
@@ -644,7 +644,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 jq | 1.8.2-1
 lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
@@ -868,7 +868,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.9-5
 gpg-agent | 2.4.9-5
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc++-19-dev | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
 libc++abi-19-dev | 1:19.1.7\~++20250114103027+cd708029e0b2-1\~exp1\~20250114103145.84
@@ -930,7 +930,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 jq | 1.8.2-1
 lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
@@ -1154,7 +1154,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.9-5
 gpg-agent | 2.4.9-5
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc++-18-dev | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
 libc++abi-18-dev | 1:18.1.8\~++20240731024517+3b5b5c1ec4a3-1\~exp1\~20240731144612.160
@@ -1216,7 +1216,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 jq | 1.8.2-1
 lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
@@ -1437,7 +1437,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.9-5
 gpg-agent | 2.4.9-5
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc++-17-dev | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
 libc++abi-17-dev | 1:17.0.6\~++20240308082353+6009708b4367-1\~exp1\~20240308202409.77
@@ -1499,7 +1499,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.1
@@ -1718,7 +1718,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.9-5
 gpg-agent | 2.4.9-5
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc++-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
 libc++abi-16-dev | 1:16.0.6\~++20231112112722+7cbf1a259152-1\~exp1\~20231112112735.116
@@ -1780,7 +1780,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 jq | 1.8.2-1
 lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2
@@ -2001,7 +2001,7 @@ gh | 2.46.0-4
 git | 1:2.53.0-1
 gpg | 2.4.9-5
 gpg-agent | 2.4.9-5
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc++-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
 libc++abi-15-dev | 1:15.0.7\~++20231019083342+8dfdcc7b7bf6-1\~exp1\~20231019203418.130
@@ -2063,7 +2063,7 @@ grep | 3.12-1
 gzip | 1.13-1
 hostname | 3.25
 init-system-helpers | 1.69
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 jq | 1.8.2-1
 lib32gcc-s1 | 16.1.0-2
 lib32stdc++6 | 16.1.0-2

@@ -17,7 +17,7 @@ gpg | 2.4.9-5
 gpg-agent | 2.4.9-5
 intel-oneapi-compiler-dpcpp-cpp-2025.0 | 2025.0.4-1519
 intel-oneapi-compiler-fpga | 2025.0.4-1519
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc6-i386 | 2.42-17
 libstdc++-15-dev | 15.3.0-1
@@ -107,7 +107,7 @@ intel-oneapi-tbb-2022.0 | 2022.0.0-402
 intel-oneapi-tbb-devel-2022.0 | 2022.0.0-402
 intel-oneapi-tcm-1.2 | 1.2.0-589
 intel-oneapi-umf-0.9 | 0.9.1-6
-intel-sde* | 10.7.0
+intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.3.2-3
 libapt-pkg7.0 | 3.3.1
