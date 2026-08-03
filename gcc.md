@@ -13,7 +13,7 @@ curl | 8.21.0-2
 g++-16 | 16.1.0-3
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
+git | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 intel-sde* | 10.8.0
@@ -62,8 +62,8 @@ gcc-16-base | 16.1.0-3
 gcc-16-x86-64-linux-gnu | 16.1.0-3
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
-git-man | 1:2.53.0-1
+git | 1:2.55.0-1
+git-man | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 gpgconf | 2.4.9-7
@@ -75,7 +75,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.8-2
+libarchive13t64 | 3.8.9-1
 libasan8 | 16.1.0-3
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-3
@@ -100,7 +100,6 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.47-2
 libctf0 | 2.47-2
-libcurl3t64-gnutls | 8.21.0-2
 libcurl4-gnutls | 8.21.0-2
 libcurl4t64 | 8.21.0-2
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
@@ -144,7 +143,7 @@ libmpc3 | 1.3.1-3
 libmpfr6 | 4.2.2-3
 libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
-libnghttp2-14 | 1.69.0-1
+libnghttp2-14 | 1.70.0-1
 libnghttp3-9 | 1.17.0-1
 libngtcp2-16 | 1.24.0-1
 libngtcp2-crypto-gnutls8 | 1.24.0-1
@@ -158,8 +157,8 @@ libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
 libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
-libproc2-1 | 2:4.0.6-2
-libpsl5t64 | 0.23.0-1
+libproc2-1 | 2:4.0.6-3
+libpsl5t64 | 0.23.1-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
 libpython3.14-stdlib | 3.14.6-1
@@ -175,8 +174,8 @@ libsemanage2 | 3.11-1
 libsepol2 | 3.11-1
 libsframe3 | 2.47-2
 libsmartcols1 | 2.42.2-1
-libsqlite3-0 | 3.53.4-1
-libssh2-1t64 | 1.11.1-4
+libsqlite3-0 | 3.53.4-2
+libssh2-1t64 | 1.11.1-5
 libssl3t64 | 3.6.3-1
 libstdc++-16-dev | 16.1.0-3
 libstdc++6 | 16.1.0-3
@@ -194,7 +193,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.1.4-1
+linux-libc-dev | 7.1.5-1
 login | 1:4.16.0-2+really2.42.2-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -212,7 +211,7 @@ perl | 5.42.2-3
 perl-base | 5.42.2-3
 perl-modules-5.42 | 5.42.2-3
 pinentry-curses | 1.3.3-2
-procps | 2:4.0.6-2
+procps | 2:4.0.6-3
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
@@ -255,7 +254,7 @@ curl | 8.21.0-2
 g++-15 | 15.3.0-2
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
+git | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 intel-sde* | 10.8.0
@@ -305,8 +304,8 @@ gcc-15-x86-64-linux-gnu | 15.3.0-2
 gcc-16-base | 16.1.0-3
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
-git-man | 1:2.53.0-1
+git | 1:2.55.0-1
+git-man | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 gpgconf | 2.4.9-7
@@ -318,7 +317,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.8-2
+libarchive13t64 | 3.8.9-1
 libasan8 | 16.1.0-3
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-3
@@ -343,7 +342,6 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.47-2
 libctf0 | 2.47-2
-libcurl3t64-gnutls | 8.21.0-2
 libcurl4-gnutls | 8.21.0-2
 libcurl4t64 | 8.21.0-2
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
@@ -387,7 +385,7 @@ libmpc3 | 1.3.1-3
 libmpfr6 | 4.2.2-3
 libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
-libnghttp2-14 | 1.69.0-1
+libnghttp2-14 | 1.70.0-1
 libnghttp3-9 | 1.17.0-1
 libngtcp2-16 | 1.24.0-1
 libngtcp2-crypto-gnutls8 | 1.24.0-1
@@ -401,8 +399,8 @@ libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
 libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
-libproc2-1 | 2:4.0.6-2
-libpsl5t64 | 0.23.0-1
+libproc2-1 | 2:4.0.6-3
+libpsl5t64 | 0.23.1-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
 libpython3.14-stdlib | 3.14.6-1
@@ -418,8 +416,8 @@ libsemanage2 | 3.11-1
 libsepol2 | 3.11-1
 libsframe3 | 2.47-2
 libsmartcols1 | 2.42.2-1
-libsqlite3-0 | 3.53.4-1
-libssh2-1t64 | 1.11.1-4
+libsqlite3-0 | 3.53.4-2
+libssh2-1t64 | 1.11.1-5
 libssl3t64 | 3.6.3-1
 libstdc++-15-dev | 15.3.0-2
 libstdc++6 | 16.1.0-3
@@ -437,7 +435,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.1.4-1
+linux-libc-dev | 7.1.5-1
 login | 1:4.16.0-2+really2.42.2-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -455,7 +453,7 @@ perl | 5.42.2-3
 perl-base | 5.42.2-3
 perl-modules-5.42 | 5.42.2-3
 pinentry-curses | 1.3.3-2
-procps | 2:4.0.6-2
+procps | 2:4.0.6-3
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
@@ -498,7 +496,7 @@ curl | 8.21.0-2
 g++-14 | 14.4.0-1
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
+git | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 intel-sde* | 10.8.0
@@ -548,8 +546,8 @@ gcc-14-x86-64-linux-gnu | 14.4.0-1
 gcc-16-base | 16.1.0-3
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
-git-man | 1:2.53.0-1
+git | 1:2.55.0-1
+git-man | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 gpgconf | 2.4.9-7
@@ -561,7 +559,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.8-2
+libarchive13t64 | 3.8.9-1
 libasan8 | 16.1.0-3
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-3
@@ -586,7 +584,6 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.47-2
 libctf0 | 2.47-2
-libcurl3t64-gnutls | 8.21.0-2
 libcurl4-gnutls | 8.21.0-2
 libcurl4t64 | 8.21.0-2
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
@@ -630,7 +627,7 @@ libmpc3 | 1.3.1-3
 libmpfr6 | 4.2.2-3
 libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
-libnghttp2-14 | 1.69.0-1
+libnghttp2-14 | 1.70.0-1
 libnghttp3-9 | 1.17.0-1
 libngtcp2-16 | 1.24.0-1
 libngtcp2-crypto-gnutls8 | 1.24.0-1
@@ -644,8 +641,8 @@ libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
 libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
-libproc2-1 | 2:4.0.6-2
-libpsl5t64 | 0.23.0-1
+libproc2-1 | 2:4.0.6-3
+libpsl5t64 | 0.23.1-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
 libpython3.14-stdlib | 3.14.6-1
@@ -661,8 +658,8 @@ libsemanage2 | 3.11-1
 libsepol2 | 3.11-1
 libsframe3 | 2.47-2
 libsmartcols1 | 2.42.2-1
-libsqlite3-0 | 3.53.4-1
-libssh2-1t64 | 1.11.1-4
+libsqlite3-0 | 3.53.4-2
+libssh2-1t64 | 1.11.1-5
 libssl3t64 | 3.6.3-1
 libstdc++-14-dev | 14.4.0-1
 libstdc++6 | 16.1.0-3
@@ -680,7 +677,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.1.4-1
+linux-libc-dev | 7.1.5-1
 login | 1:4.16.0-2+really2.42.2-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -698,7 +695,7 @@ perl | 5.42.2-3
 perl-base | 5.42.2-3
 perl-modules-5.42 | 5.42.2-3
 pinentry-curses | 1.3.3-2
-procps | 2:4.0.6-2
+procps | 2:4.0.6-3
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
@@ -741,7 +738,7 @@ curl | 8.21.0-2
 g++-13 | 13.4.0-11
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
+git | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 intel-sde* | 10.8.0
@@ -791,8 +788,8 @@ gcc-13-x86-64-linux-gnu | 13.4.0-11
 gcc-16-base | 16.1.0-3
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
-git-man | 1:2.53.0-1
+git | 1:2.55.0-1
+git-man | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 gpgconf | 2.4.9-7
@@ -804,7 +801,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.8-2
+libarchive13t64 | 3.8.9-1
 libasan8 | 16.1.0-3
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-3
@@ -829,7 +826,6 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.47-2
 libctf0 | 2.47-2
-libcurl3t64-gnutls | 8.21.0-2
 libcurl4-gnutls | 8.21.0-2
 libcurl4t64 | 8.21.0-2
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
@@ -873,7 +869,7 @@ libmpc3 | 1.3.1-3
 libmpfr6 | 4.2.2-3
 libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
-libnghttp2-14 | 1.69.0-1
+libnghttp2-14 | 1.70.0-1
 libnghttp3-9 | 1.17.0-1
 libngtcp2-16 | 1.24.0-1
 libngtcp2-crypto-gnutls8 | 1.24.0-1
@@ -887,8 +883,8 @@ libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
 libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
-libproc2-1 | 2:4.0.6-2
-libpsl5t64 | 0.23.0-1
+libproc2-1 | 2:4.0.6-3
+libpsl5t64 | 0.23.1-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
 libpython3.14-stdlib | 3.14.6-1
@@ -904,8 +900,8 @@ libsemanage2 | 3.11-1
 libsepol2 | 3.11-1
 libsframe3 | 2.47-2
 libsmartcols1 | 2.42.2-1
-libsqlite3-0 | 3.53.4-1
-libssh2-1t64 | 1.11.1-4
+libsqlite3-0 | 3.53.4-2
+libssh2-1t64 | 1.11.1-5
 libssl3t64 | 3.6.3-1
 libstdc++-13-dev | 13.4.0-11
 libstdc++6 | 16.1.0-3
@@ -923,7 +919,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.1.4-1
+linux-libc-dev | 7.1.5-1
 login | 1:4.16.0-2+really2.42.2-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -941,7 +937,7 @@ perl | 5.42.2-3
 perl-base | 5.42.2-3
 perl-modules-5.42 | 5.42.2-3
 pinentry-curses | 1.3.3-2
-procps | 2:4.0.6-2
+procps | 2:4.0.6-3
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
@@ -984,7 +980,7 @@ curl | 8.21.0-2
 g++-12 | 12.5.0-9
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
+git | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 intel-sde* | 10.8.0
@@ -1031,8 +1027,8 @@ gcc-12-base | 12.5.0-9
 gcc-16-base | 16.1.0-3
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
-git-man | 1:2.53.0-1
+git | 1:2.55.0-1
+git-man | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 gpgconf | 2.4.9-7
@@ -1044,7 +1040,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.8-2
+libarchive13t64 | 3.8.9-1
 libasan8 | 16.1.0-3
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-3
@@ -1069,7 +1065,6 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.47-2
 libctf0 | 2.47-2
-libcurl3t64-gnutls | 8.21.0-2
 libcurl4-gnutls | 8.21.0-2
 libcurl4t64 | 8.21.0-2
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
@@ -1112,7 +1107,7 @@ libmpc3 | 1.3.1-3
 libmpfr6 | 4.2.2-3
 libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
-libnghttp2-14 | 1.69.0-1
+libnghttp2-14 | 1.70.0-1
 libnghttp3-9 | 1.17.0-1
 libngtcp2-16 | 1.24.0-1
 libngtcp2-crypto-gnutls8 | 1.24.0-1
@@ -1126,8 +1121,8 @@ libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
 libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
-libproc2-1 | 2:4.0.6-2
-libpsl5t64 | 0.23.0-1
+libproc2-1 | 2:4.0.6-3
+libpsl5t64 | 0.23.1-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
 libpython3.14-stdlib | 3.14.6-1
@@ -1143,8 +1138,8 @@ libsemanage2 | 3.11-1
 libsepol2 | 3.11-1
 libsframe3 | 2.47-2
 libsmartcols1 | 2.42.2-1
-libsqlite3-0 | 3.53.4-1
-libssh2-1t64 | 1.11.1-4
+libsqlite3-0 | 3.53.4-2
+libssh2-1t64 | 1.11.1-5
 libssl3t64 | 3.6.3-1
 libstdc++-12-dev | 12.5.0-9
 libstdc++6 | 16.1.0-3
@@ -1162,7 +1157,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.1.4-1
+linux-libc-dev | 7.1.5-1
 login | 1:4.16.0-2+really2.42.2-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -1180,7 +1175,7 @@ perl | 5.42.2-3
 perl-base | 5.42.2-3
 perl-modules-5.42 | 5.42.2-3
 pinentry-curses | 1.3.3-2
-procps | 2:4.0.6-2
+procps | 2:4.0.6-3
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
@@ -1223,7 +1218,7 @@ curl | 8.21.0-2
 g++-11 | 11.5.0-11
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
+git | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 intel-sde* | 10.8.0
@@ -1270,8 +1265,8 @@ gcc-11-base | 11.5.0-11
 gcc-16-base | 16.1.0-3
 gcovr | 7.2+really-2
 gh | 2.46.0-4
-git | 1:2.53.0-1
-git-man | 1:2.53.0-1
+git | 1:2.55.0-1
+git-man | 1:2.55.0-1
 gpg | 2.4.9-7
 gpg-agent | 2.4.9-7
 gpgconf | 2.4.9-7
@@ -1283,7 +1278,7 @@ intel-sde* | 10.8.0
 jq | 1.8.2-1
 libacl1 | 2.4.0-1
 libapt-pkg7.0 | 3.3.1
-libarchive13t64 | 3.8.8-2
+libarchive13t64 | 3.8.9-1
 libasan6 | 11.5.0-11
 libassuan9 | 3.0.2-2+b2
 libatomic1 | 16.1.0-3
@@ -1308,7 +1303,6 @@ libcom-err2 | 1.47.4-1
 libcrypt1 | 1:4.5.1-1+b1
 libctf-nobfd0 | 2.47-2
 libctf0 | 2.47-2
-libcurl3t64-gnutls | 8.21.0-2
 libcurl4-gnutls | 8.21.0-2
 libcurl4t64 | 8.21.0-2
 libdb5.3t64 | 5.3.28+dfsg2-11+b1
@@ -1351,7 +1345,7 @@ libmpc3 | 1.3.1-3
 libmpfr6 | 4.2.2-3
 libncursesw6 | 6.6+20260608-2
 libnettle8t64 | 3.10.2-1+b1
-libnghttp2-14 | 1.69.0-1
+libnghttp2-14 | 1.70.0-1
 libnghttp3-9 | 1.17.0-1
 libngtcp2-16 | 1.24.0-1
 libngtcp2-crypto-gnutls8 | 1.24.0-1
@@ -1365,8 +1359,8 @@ libpam-runtime | 1.7.0-8
 libpam0g | 1.7.0-8
 libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
-libproc2-1 | 2:4.0.6-2
-libpsl5t64 | 0.23.0-1
+libproc2-1 | 2:4.0.6-3
+libpsl5t64 | 0.23.1-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.6-1
 libpython3.14-stdlib | 3.14.6-1
@@ -1382,8 +1376,8 @@ libsemanage2 | 3.11-1
 libsepol2 | 3.11-1
 libsframe3 | 2.47-2
 libsmartcols1 | 2.42.2-1
-libsqlite3-0 | 3.53.4-1
-libssh2-1t64 | 1.11.1-4
+libsqlite3-0 | 3.53.4-2
+libssh2-1t64 | 1.11.1-5
 libssl3t64 | 3.6.3-1
 libstdc++-11-dev | 11.5.0-11
 libstdc++6 | 16.1.0-3
@@ -1401,7 +1395,7 @@ libxslt1.1 | 1.1.45-0.1
 libxxhash0 | 0.8.3-2+b2
 libyaml-0-2 | 0.2.5-2+b1
 libzstd1 | 1.5.7+dfsg-3+b2
-linux-libc-dev | 7.1.4-1
+linux-libc-dev | 7.1.5-1
 login | 1:4.16.0-2+really2.42.2-1
 login.defs | 1:4.19.3-2
 make | 4.4.1-3
@@ -1419,7 +1413,7 @@ perl | 5.42.2-3
 perl-base | 5.42.2-3
 perl-modules-5.42 | 5.42.2-3
 pinentry-curses | 1.3.3-2
-procps | 2:4.0.6-2
+procps | 2:4.0.6-3
 python3 | 3.14.6-1
 python3-argcomplete | 3.6.3-1
 python3-colorlog | 6.10.1-1
