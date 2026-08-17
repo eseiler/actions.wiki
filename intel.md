@@ -196,7 +196,7 @@ libpam0g | 1.7.0-8
 libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
 libproc2-1 | 2:4.0.7-1
-libpsl5t64 | 0.23.2-1
+libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.7-1
 libpython3.14-stdlib | 3.14.7-1

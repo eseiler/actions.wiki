@@ -186,7 +186,7 @@ libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-1 | 2:4.0.7-1
-libpsl5t64 | 0.23.2-1
+libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14 | 3.14.7-1
 libpython3.14-minimal | 3.14.7-1
@@ -466,7 +466,7 @@ libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-1 | 2:4.0.7-1
-libpsl5t64 | 0.23.2-1
+libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.6-1
 libpython3.13 | 3.13.15-1
 libpython3.13-minimal | 3.13.15-1
@@ -748,7 +748,7 @@ libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-1 | 2:4.0.7-1
-libpsl5t64 | 0.23.2-1
+libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.6-1
 libpython3.13 | 3.13.15-1
 libpython3.13-minimal | 3.13.15-1
@@ -1034,7 +1034,7 @@ libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-1 | 2:4.0.7-1
-libpsl5t64 | 0.23.2-1
+libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.6-1
 libpython3.13 | 3.13.15-1
 libpython3.13-minimal | 3.13.15-1
@@ -1320,7 +1320,7 @@ libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-1 | 2:4.0.7-1
-libpsl5t64 | 0.23.2-1
+libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14 | 3.14.7-1
 libpython3.14-minimal | 3.14.7-1
@@ -1601,7 +1601,7 @@ libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-1 | 2:4.0.7-1
-libpsl5t64 | 0.23.2-1
+libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14 | 3.14.7-1
 libpython3.14-minimal | 3.14.7-1
@@ -1884,7 +1884,7 @@ libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-1 | 2:4.0.7-1
-libpsl5t64 | 0.23.2-1
+libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14 | 3.14.7-1
 libpython3.14-minimal | 3.14.7-1
@@ -2168,7 +2168,7 @@ libpcre2-8-0 | 10.46-1+b2
 libperl5.42 | 5.42.2-3
 libpfm4 | 4.13.0+git106-g3e4031b-1+b2
 libproc2-1 | 2:4.0.7-1
-libpsl5t64 | 0.23.2-1
+libpsl5t64 | 0.23.3-1
 libpython3-stdlib | 3.14.6-1
 libpython3.14-minimal | 3.14.7-1
 libpython3.14-stdlib | 3.14.7-1
