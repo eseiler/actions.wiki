@@ -20,6 +20,7 @@ intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc6-i386 | 2.43-3
 make | 4.4.1-3
+ninja-build | 1.13.2-1
 patch | 2.8-2
 wget | 1.25.0-3
 xz-utils | 5.8.3-1
@@ -203,6 +204,7 @@ mount | 2.42.2-2
 ncurses-base | 6.6+20260608-2
 ncurses-bin | 6.6+20260608-2
 netbase | 6.5
+ninja-build | 1.13.2-1
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
 passwd | 1:4.19.3-2
@@ -260,6 +262,7 @@ intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc6-i386 | 2.43-3
 make | 4.4.1-3
+ninja-build | 1.13.2-1
 patch | 2.8-2
 wget | 1.25.0-3
 xz-utils | 5.8.3-1
@@ -444,6 +447,7 @@ mount | 2.42.2-2
 ncurses-base | 6.6+20260608-2
 ncurses-bin | 6.6+20260608-2
 netbase | 6.5
+ninja-build | 1.13.2-1
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
 passwd | 1:4.19.3-2
@@ -501,6 +505,7 @@ intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc6-i386 | 2.43-3
 make | 4.4.1-3
+ninja-build | 1.13.2-1
 patch | 2.8-2
 wget | 1.25.0-3
 xz-utils | 5.8.3-1
@@ -685,6 +690,7 @@ mount | 2.42.2-2
 ncurses-base | 6.6+20260608-2
 ncurses-bin | 6.6+20260608-2
 netbase | 6.5
+ninja-build | 1.13.2-1
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
 passwd | 1:4.19.3-2
@@ -742,6 +748,7 @@ intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc6-i386 | 2.43-3
 make | 4.4.1-3
+ninja-build | 1.13.2-1
 patch | 2.8-2
 wget | 1.25.0-3
 xz-utils | 5.8.3-1
@@ -926,6 +933,7 @@ mount | 2.42.2-2
 ncurses-base | 6.6+20260608-2
 ncurses-bin | 6.6+20260608-2
 netbase | 6.5
+ninja-build | 1.13.2-1
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
 passwd | 1:4.19.3-2
@@ -983,6 +991,7 @@ intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc6-i386 | 2.43-3
 make | 4.4.1-3
+ninja-build | 1.13.2-1
 patch | 2.8-2
 wget | 1.25.0-3
 xz-utils | 5.8.3-1
@@ -1163,6 +1172,7 @@ mount | 2.42.2-2
 ncurses-base | 6.6+20260608-2
 ncurses-bin | 6.6+20260608-2
 netbase | 6.5
+ninja-build | 1.13.2-1
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
 passwd | 1:4.19.3-2
@@ -1220,6 +1230,7 @@ intel-sde* | 10.8.0
 libbz2-dev | 1.0.8-6+b2
 libc6-i386 | 2.43-3
 make | 4.4.1-3
+ninja-build | 1.13.2-1
 patch | 2.8-2
 wget | 1.25.0-3
 xz-utils | 5.8.3-1
@@ -1400,6 +1411,7 @@ mount | 2.42.2-2
 ncurses-base | 6.6+20260608-2
 ncurses-bin | 6.6+20260608-2
 netbase | 6.5
+ninja-build | 1.13.2-1
 openssl | 3.6.3-1
 openssl-provider-legacy | 3.6.3-1
 passwd | 1:4.19.3-2
