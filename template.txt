@@ -1,0 +1,31 @@
+# Clang XX
+<details><summary>Manually Installed Packages</summary>
+
+<!-- CONTENT:START (./clang-XX/manually_installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
+
+<details><summary>All Installed Packages</summary>
+
+<!-- CONTENT:START (./clang-XX/installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
+
+# Clang XY
+
+---
+
+# GCC XX
+<details><summary>Manually Installed Packages</summary>
+
+<!-- CONTENT:START (./gcc-XX/manually_installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
+
+<details><summary>All Installed Packages</summary>
+
+<!-- CONTENT:START (./gcc-XX/installed_packages.version) -->
+<!-- CONTENT:END -->
+</details>
+
+# GCC XY
